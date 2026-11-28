@@ -46,7 +46,9 @@ describe("courseLessons", () => {
       "b1-30",
       "b1-31",
       "b1-32",
-      "b1-33"
+      "b1-33",
+      "b1-34",
+      "b1-35"
     ]);
 
     for (const lesson of courseLessons) {
@@ -110,9 +112,9 @@ describe("courseLessons", () => {
     }
   });
 
-  test("names all 38 verified lessons and preserves the unmatched lesson", () => {
-    expect(Object.keys(courseMetadata)).toHaveLength(38);
-    expect(courseLessons.filter((lesson) => lesson.courseMetadata)).toHaveLength(38);
+  test("names all verified lessons and preserves the unmatched lesson", () => {
+    expect(Object.keys(courseMetadata)).toHaveLength(40);
+    expect(courseLessons.filter((lesson) => lesson.courseMetadata)).toHaveLength(40);
     expect(courseLessons.filter((lesson) => !lesson.courseMetadata).map((lesson) => lesson.id))
       .toEqual(["b1-15"]);
     expect(courseLessons.find((lesson) => lesson.id === "b1-15").label).toBe("初級1-15");

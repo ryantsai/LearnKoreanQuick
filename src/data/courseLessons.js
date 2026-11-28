@@ -7,6 +7,7 @@ import { newLateLessons } from "./newLateLessons.js";
 import { novemberLessons } from "./novemberLessons.js";
 import { midNovemberLessons } from "./midNovemberLessons.js";
 import { lesson1123 } from "./lesson1123.js";
+import { lesson1130, lesson1202 } from "./lessons1130And1202.js";
 import { courseMetadata } from "./courseMetadata.js";
 import { applyCourseMetadata } from "../utils/courseLabel.js";
 import { assetPath } from "../utils/assets.js";
@@ -2391,5 +2392,7 @@ export const courseLessons = [
   ...newLateLessons,
   ...novemberLessons,
   ...midNovemberLessons,
-  lesson1123
+  lesson1123,
+  lesson1130,
+  lesson1202
 ].map((lesson) => applyCourseMetadata(lesson, courseMetadata[lesson.id]));

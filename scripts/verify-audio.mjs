@@ -16,7 +16,11 @@ if (manifest.voiceVariants) for (const lesson of [...courseLessons, ...specialCo
 }
 const missing = required.filter(entry => {
   const clip = manifest.clips[entry.key];
-  if (!clip || !/^(?:chirp3-hd\/)?[a-f0-9]{24}\.mp3$/.test(clip.file) || !existsSync(new URL(clip.file, root)) || statSync(new URL(clip.file, root)).size < 500 || !(clip.duration > 0)) return true;
+  if (!clip || !/^(?:(?:chirp3-hd|elevenlabs)\/)?[a-f0-9]{24}\.mp3$/.test(clip.file) || !existsSync(new URL(clip.file, root)) || statSync(new URL(clip.file, root)).size < 500 || !(clip.duration > 0)) return true;
+  if (clip.file.startsWith('elevenlabs/')) {
+    return clip.provider !== 'ElevenLabs' || !clip.voice || !clip.model
+      || createHash('sha256').update(readFileSync(new URL(clip.file, root))).digest('hex') !== clip.sha256;
+  }
   if (manifest.voiceVariants && entry.lang === 'ko-KR') return clip.voice !== entry.voice || !clip.file.startsWith('chirp3-hd/')
     || createHash('sha256').update(readFileSync(new URL(clip.file, root))).digest('hex') !== clip.sha256;
   return clip.file !== entry.file;
