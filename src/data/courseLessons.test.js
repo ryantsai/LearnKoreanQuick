@@ -48,7 +48,9 @@ describe("courseLessons", () => {
       "b1-32",
       "b1-33",
       "b1-34",
-      "b1-35"
+      "b1-35",
+      "b1-36",
+      "b1-37"
     ]);
 
     for (const lesson of courseLessons) {
@@ -113,11 +115,23 @@ describe("courseLessons", () => {
   });
 
   test("names all verified lessons and preserves the unmatched lesson", () => {
-    expect(Object.keys(courseMetadata)).toHaveLength(40);
-    expect(courseLessons.filter((lesson) => lesson.courseMetadata)).toHaveLength(40);
+    expect(Object.keys(courseMetadata)).toHaveLength(42);
+    expect(courseLessons.filter((lesson) => lesson.courseMetadata)).toHaveLength(42);
     expect(courseLessons.filter((lesson) => !lesson.courseMetadata).map((lesson) => lesson.id))
       .toEqual(["b1-15"]);
     expect(courseLessons.find((lesson) => lesson.id === "b1-15").label).toBe("初級1-15");
+  });
+
+  test.each([
+    ["b1-36", "3/6堂-20261207(一)", "1207", "열심히 공부하겠어요.", "민준"],
+    ["b1-37", "4/6堂-20261209(三)", "1209", "한국에서 디자인을 공부하고 싶어요.", "정희"],
+  ])("registers %s with its scheduled title, handout and speakers", (id, session, pdf, title, speaker) => {
+    const lesson = courseLessons.find((item) => item.id === id);
+    expect(lesson.label).toBe(`韓語1級主修會話(七)-${session}`);
+    expect(lesson.sourcePdf).toBe(`docs/lessons/new/${pdf}.pdf`);
+    expect(lesson.titleKo).toBe(title);
+    expect([...new Set(lesson.dialogues[0].lines.map((line) => line.speaker))]).toEqual([speaker, "관우"]);
+    expect(lesson.guide.practice.prompts).toHaveLength(16);
   });
 
   test("preserves official session ordering where legacy lesson numbers differ", () => {

@@ -42,4 +42,6 @@ export const courseMetadata = {
   "b1-33": {"name": "韓語1級主修會話(六)", "sessionNumber": 6, "sessionCount": 6, "date": "20261123"},
   "b1-34": {"name": "韓語1級主修會話(七)", "sessionNumber": 1, "sessionCount": 6, "date": "20261130"},
   "b1-35": {"name": "韓語1級主修會話(七)", "sessionNumber": 2, "sessionCount": 6, "date": "20261202"},
+  "b1-36": {"name": "韓語1級主修會話(七)", "sessionNumber": 3, "sessionCount": 6, "date": "20261207"},
+  "b1-37": {"name": "韓語1級主修會話(七)", "sessionNumber": 4, "sessionCount": 6, "date": "20261209"},
 };

@@ -21,7 +21,7 @@ Measured on this RTX 5080: about 4.4 GB peak allocated GPU memory for the initia
 
 ## Voice consistency
 
-The November 30 and December 2 lessons reuse existing recordings where available. Their new MP3s are in `public/audio/elevenlabs/` and use ElevenLabs `eleven_v4`. Korean vocabulary, titles and drills use `XfOUWwmaVeeoarsTYigF`, 민준 uses `p2xZkzkFxWKwxEX7emTj`, 관우 uses `MpbDJfQJUYUnp0i1QvOZ`, and Mandarin uses `1PsAgGF7PrAQFbHcsrWk`. The playback keys retain the app's existing role mapping. Each ElevenLabs manifest entry records the actual voice ID, duration and content hash.
+The November 30, December 2, December 7 and December 9 lessons reuse existing recordings where available. Their new MP3s are in `public/audio/elevenlabs/` and use ElevenLabs `eleven_v4`. Korean vocabulary, titles, drills and 정희 use `XfOUWwmaVeeoarsTYigF`, 민준 uses `p2xZkzkFxWKwxEX7emTj`, 관우 uses `MpbDJfQJUYUnp0i1QvOZ`, and Mandarin uses `1PsAgGF7PrAQFbHcsrWk`. The playback keys retain the app's existing role mapping. Each ElevenLabs manifest entry records the actual voice ID, duration and content hash.
 
 The `speaker` field selects a fixed Korean dialogue voice. Vocabulary, alphabet and narration always use Kore. Existing Chinese clips keep Serena; only the 64 new additions use Meijia. Review new role names before synthesis. Stable base text keys stay unchanged; Charon sentence keys append `|voice=ko-KR-Chirp3-HD-Charon`. Legacy manifests retain the original Korean fallback during preparation. A completed role-aware manifest requires each voice variant and cannot silently fall back to another voice.
 

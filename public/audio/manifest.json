@@ -1,7 +1,7 @@
 {
   "version": 2,
   "model": "Google Chirp 3 HD, local Chinese speech and ElevenLabs",
-  "fingerprint": "6f14b0a1684fd9083a541df4eb898d419ea4c12ce232539671f730939c786778",
+  "fingerprint": "28dc0a4a93701de915795afffcfea0f43061411bb13cfec155b433ceb7e028e5",
   "speakers": {
     "ko-KR": "ko-KR-Chirp3-HD-Kore",
     "zh-TW": "Serena"
@@ -63832,6 +63832,2031 @@
       "voice": "XfOUWwmaVeeoarsTYigF",
       "sha256": "22ed2af60942480016db93e5506a1bdabc1e10f4546e0700cbed435cf28e0a10",
       "revision": "22ed2af609424800"
+    },
+    "ko-KR:번": {
+      "file": "elevenlabs/6ff27b7f866b6c415b6aa2ed.mp3",
+      "duration": 0.8,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "ff4df5fab8a6a7592ee7c3e4a98f69338f4dba0fb9871ae0a044dd6d0ff1fdc8",
+      "revision": "ff4df5fab8a6a759"
+    },
+    "ko-KR:냄새": {
+      "file": "elevenlabs/dfedd1dee7052be1a3f4ef9d.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "c9e0de18e24cf6739fc113ac620bda3873f259c74fe53f8950a410bb1ff96a35",
+      "revision": "c9e0de18e24cf673"
+    },
+    "ko-KR:뵙다": {
+      "file": "elevenlabs/64785e141a0f7f01bd81995d.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "221adc4b7e36706032eb148a225ab628128316c5c262a9dd8969d82f33d1847f",
+      "revision": "221adc4b7e367060"
+    },
+    "ko-KR:성적": {
+      "file": "elevenlabs/086e4bb87d3bb0f4a1e0c68d.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "de7cf906ac838a98da2a9d781b27051570566ae1729af4dcc775e9e4c7ac1483",
+      "revision": "de7cf906ac838a98"
+    },
+    "ko-KR:전공": {
+      "file": "elevenlabs/c23f06016ec1979e29bda97f.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "68bb3b51f7f6e86d3a576b5d220e587244534e1e6d2f7044a2a6dff63919517d",
+      "revision": "68bb3b51f7f6e86d"
+    },
+    "ko-KR:파티": {
+      "file": "elevenlabs/e23b47895cd921e7a34f91d2.mp3",
+      "duration": 0.8,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "14395a1f3835daedd56ae1763c1fdf7eefd1024752ea3ca327d46e25de5ea16b",
+      "revision": "14395a1f3835daed"
+    },
+    "ko-KR:경제학": {
+      "file": "elevenlabs/ee4edc979b6f948ddd1a201f.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "fbf381d404ec3cf2bb54f2a2c98eea0d6f5d439f589a717a12677b1ad8d5932c",
+      "revision": "fbf381d404ec3cf2"
+    },
+    "ko-KR:과장님": {
+      "file": "elevenlabs/975cb79065933c43052e7e59.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "c8d509dcc30243334db4ecc5dddfbadd286d35fc18448634eb0cf21403dc22ed",
+      "revision": "c8d509dcc3024333"
+    },
+    "ko-KR:드시다": {
+      "file": "elevenlabs/21321340678e2981816783d0.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8afff72e4f634bfd9fa5401e42529e2bff66288261e02f43f9e1b1eabc1cd3f6",
+      "revision": "8afff72e4f634bfd"
+    },
+    "ko-KR:법학과": {
+      "file": "elevenlabs/97a92db1048f0cb08829c3c5.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "90a026a0aacd3fccb5c5eceee38ebe84a07efb47810984c4102fd743b73463ce",
+      "revision": "90a026a0aacd3fcc"
+    },
+    "ko-KR:봤어요": {
+      "file": "elevenlabs/585490f669714482f194c313.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "22de9b447503577d4896c499549286504b1e82d8feb5360ce57b77512d7b78ca",
+      "revision": "22de9b447503577d"
+    },
+    "ko-KR:봤지만": {
+      "file": "elevenlabs/7841225bd27594851d82418e.mp3",
+      "duration": 1.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "768eb5e07ae833891549b28d5efaceef9c97b77d1a12b55532becb133531659c",
+      "revision": "768eb5e07ae83389"
+    },
+    "ko-KR:수학과": {
+      "file": "elevenlabs/477efd97a684997275db33b4.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "f5099df3f65a0c634b8fffa68e0f914e3810e35a76f8d5d6611f451c41aa6be1",
+      "revision": "f5099df3f65a0c63"
+    },
+    "ko-KR:의학과": {
+      "file": "elevenlabs/797236821d45e4836eea34fb.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8a333bced18543f3a437a95ce59ef1414c7b7b4ba07ae738554c89d2e7700fd3",
+      "revision": "8a333bced18543f3"
+    },
+    "ko-KR:작년에": {
+      "file": "elevenlabs/64ee1a47832641460c3f1581.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "9c5a5e6381910ac3cb0b9ef129010ec7fea17e8a1691199c5d0e8a5f57dbbe36",
+      "revision": "9c5a5e6381910ac3"
+    },
+    "ko-KR:전공이": {
+      "file": "elevenlabs/c7dc5c28083f912a66c7b7ae.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "6cbd00986e4da22eb1cc0d4602548f8636c65573508f9fa410dbdd98ac771e19",
+      "revision": "6cbd00986e4da22e"
+    },
+    "ko-KR:하와이": {
+      "file": "elevenlabs/82c16bb609934e83af5abee0.mp3",
+      "duration": 0.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8ab470be742f96e1827875df486ee08e6d3b0d2f4461d5b29bf146a63a9cef44",
+      "revision": "8ab470be742f96e1"
+    },
+    "ko-KR:화학과": {
+      "file": "elevenlabs/5428c276da8cf986e694fc26.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "1070ff135f4e208572af0c67f65822ac7ccb4b4269b634a944b639f11fb3230e",
+      "revision": "1070ff135f4e2085"
+    },
+    "ko-KR:경영학과": {
+      "file": "elevenlabs/ce03f271039f72730c4b5abc.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b0896bcce4bb8f2666f199b9e301b21f45f607eca699c9ec5bb6beba4253d16a",
+      "revision": "b0896bcce4bb8f26"
+    },
+    "ko-KR:경제학과": {
+      "file": "elevenlabs/5a6b3562f5bce6f1cfabaed0.mp3",
+      "duration": 1.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "7aa4c9426f6477b5ef017f72c7add98199748d4cc1c3b4cb3522b1f4866789b5",
+      "revision": "7aa4c9426f6477b5"
+    },
+    "ko-KR:경제학을": {
+      "file": "elevenlabs/632d749e3d887fc6a6ba66df.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "6a5f07136f8b212a45fcca05e7611c090b8473e5bbc9b86fa47360aadd2958f2",
+      "revision": "6a5f07136f8b212a"
+    },
+    "ko-KR:교육학과": {
+      "file": "elevenlabs/83fdac66e8420645021030ae.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "f3385af356491509552e77a01863108b6ec8b02ecc5fcbba96ead7a698df26f5",
+      "revision": "f3385af356491509"
+    },
+    "ko-KR:물리학과": {
+      "file": "elevenlabs/695df3046049df2bd6402b23.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "259d60b8b55b4f3d7b80918081de0fb3836f28ba3e4e40964c68d2f35af47fbd",
+      "revision": "259d60b8b55b4f3d"
+    },
+    "ko-KR:체육학과": {
+      "file": "elevenlabs/df8342e808717ff278e1a60c.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b317d359a0d11219e2b7f1d089155c88fce1fd2791b1df720fc94ea0210739a4",
+      "revision": "b317d359a0d11219"
+    },
+    "ko-KR:통과하다": {
+      "file": "elevenlabs/01b10c133bfeaccace176008.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "ef0957d9cd53392a6860295c7c8d0d59d4749d09e527b8e0c04b33bcf7aba6d9",
+      "revision": "ef0957d9cd53392a"
+    },
+    "ko-KR:통과하지": {
+      "file": "elevenlabs/020bee8540803c88c6786e23.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b9437a58b6775d75754028c2cc31aeacc7d4e1820657d1cf320d8540462d82aa",
+      "revision": "b9437a58b6775d75"
+    },
+    "ko-KR:가겠습니다": {
+      "file": "elevenlabs/abfb5e91a215ecd345954745.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "fe23c96088589cd05dc682c32160fc3530ce4e20c7d926bce5a55d2ed86a05d0",
+      "revision": "fe23c96088589cd0"
+    },
+    "ko-KR:공부하세요": {
+      "file": "elevenlabs/92f08306e1c45e33c887fade.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8579a9e5ff3bd1522d7c0c19d6d20e7349e28dc2d0cf7f5faf9d13df393a474b",
+      "revision": "8579a9e5ff3bd152"
+    },
+    "ko-KR:공부했어요": {
+      "file": "elevenlabs/05a10088a7e7702702f88c1d.mp3",
+      "duration": 1.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "40939ec189c005fd6b06e13fafb6c0389c83ee878186868aed779f387c5b70a0",
+      "revision": "40939ec189c005fd"
+    },
+    "ko-KR:맛있겠어요": {
+      "file": "elevenlabs/42d430253ac034c105148fd2.mp3",
+      "duration": 1.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "cbe3760b6111f3d6e4ed4d93c8ec157adac3853177828c74a02644b31340633a",
+      "revision": "cbe3760b6111f3d6"
+    },
+    "ko-KR:먹겠습니다": {
+      "file": "elevenlabs/11e37cb49f9e9ea7a67ff36c.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "38f39ba6a49e8c276c63374cc8a2d993a98bb4122db5594b1cfeb968d119bdc1",
+      "revision": "38f39ba6a49e8c27"
+    },
+    "ko-KR:먹고 싶다": {
+      "file": "elevenlabs/e5630a0fb1b8f97e9987f406.mp3",
+      "duration": 1.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "d1cc532c1ed174cd867832d9ea23fba3d887b6def18fe940bc06a46869ef489e",
+      "revision": "d1cc532c1ed174cd"
+    },
+    "ko-KR:뵙겠습니다": {
+      "file": "elevenlabs/1d0b1738d37fb417164d0b2b.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "a2b855911df145e5fa756baee2776bcf14dbcd1a11f6734df0968dc8ae75f8a9",
+      "revision": "a2b855911df145e5"
+    },
+    "ko-KR:아프겠어요": {
+      "file": "elevenlabs/2e2c527a51ef94181dd2c27c.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "9b2f8b0d5c4cd8a2222c5f363e9508a1e1de6adc0962c190f86579490f37c2d5",
+      "revision": "9b2f8b0d5c4cd8a2"
+    },
+    "ko-KR:영어영문과": {
+      "file": "elevenlabs/8c5fcc7cbb96d2d98f4ff1cf.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "c49c7832b63ff4311dc06702bbaa62977e8bb78c24a9d3b60263c398f29f18ba",
+      "revision": "c49c7832b63ff431"
+    },
+    "ko-KR:오겠습니다": {
+      "file": "elevenlabs/ed5d1c385a64f57617a96348.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "a9e3391504d40e0c20aa13ac640262145892cc004c1c52abe90f65c6674274f7",
+      "revision": "a9e3391504d40e0c"
+    },
+    "ko-KR:읽고 싶다": {
+      "file": "elevenlabs/3529d9fecca1c65930039d7d.mp3",
+      "duration": 1.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "bec0d17c45c2a4d32680029774b43c95d964c947ebbd44e063e9a6d6030f368a",
+      "revision": "bec0d17c45c2a4d3"
+    },
+    "ko-KR:좋겠습니다": {
+      "file": "elevenlabs/bd22d1b738ed963957762b37.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "21049e364ad0b72030ee8a27b9bcace64f33cd1fa95533783bdaf264a7d62ae6",
+      "revision": "21049e364ad0b720"
+    },
+    "ko-KR:중어중문과": {
+      "file": "elevenlabs/4f81592d40870a11279abc6c.mp3",
+      "duration": 1.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "ebf1e61467e002b07f992bd76b08181800d45e1ff7624c53b8c398eb5791484a",
+      "revision": "ebf1e61467e002b0"
+    },
+    "ko-KR:공부하겠어요": {
+      "file": "elevenlabs/8ee9dd6ad8d5f576ec34c135.mp3",
+      "duration": 1.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "0b73776736c04c46052783a387ae61559c9c2b5bb4ab23c5f2d3df9c67f184fc",
+      "revision": "0b73776736c04c46"
+    },
+    "ko-KR:사귀고 싶다": {
+      "file": "elevenlabs/110ee396a770f67bcc0e29e8.mp3",
+      "duration": 1.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b013c2775e746fcdcf080d8cc5da71b287960834a696e7e1810c718492900303",
+      "revision": "b013c2775e746fcd"
+    },
+    "ko-KR:시험을 보다": {
+      "file": "elevenlabs/165b1271cb754f26676f3f7d.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "a9d48cb4c5eeb712f2de8dedaee8b789b2e9f73ec0bc723ab474b06f02459bd6",
+      "revision": "a9d48cb4c5eeb712"
+    },
+    "ko-KR:고백하고 싶다": {
+      "file": "elevenlabs/fdcd288c1dd1f7c24876768d.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "d06168527b9be046d31ccf4939937cb8e7cb54d6aee682c119bc348af6bf9618",
+      "revision": "d06168527b9be046"
+    },
+    "ko-KR:공부하겠습니다": {
+      "file": "elevenlabs/38dd61508d119fb8504cc8b7.mp3",
+      "duration": 1.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "e06d6fd59f074ae77d4984f5d2fd4bed0aa15bc90b2d8edefa2b79d1a134a2ae",
+      "revision": "e06d6fd59f074ae7"
+    },
+    "ko-KR:다녀오겠습니다": {
+      "file": "elevenlabs/67002ce9fa8b58e3ae638a38.mp3",
+      "duration": 1.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "01cf13b03e0cb62e679208316ce77ad42bd5284920b73b41a4e8fb1387cfa3e4",
+      "revision": "01cf13b03e0cb62e"
+    },
+    "ko-KR:쓸고 싶어하다": {
+      "file": "elevenlabs/d5a72be4d772f2e75d282711.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "d0a24e73108f4949b655769cbad92d96971cfc2ac513234b02f1543580b4ff97",
+      "revision": "d0a24e73108f4949"
+    },
+    "ko-KR:잘 먹겠습니다": {
+      "file": "elevenlabs/b005e302771db1d0e6409f53.mp3",
+      "duration": 1.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "356dc6d4d54194613c24af359b0d3bc5e267c986a19ceda75d5682e9959e4afd",
+      "revision": "356dc6d4d5419461"
+    },
+    "ko-KR:컴퓨터 공학과": {
+      "file": "elevenlabs/1e4c24fc193ed84e5ddf008e.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "cf6ffece7eb9343441e182d2f7cf703c9470cc97e656c8ab1f405e75c1bc64f8",
+      "revision": "cf6ffece7eb93434"
+    },
+    "ko-KR:피곤하겠습니다": {
+      "file": "elevenlabs/8dd8da91406f2c2cd88560a5.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "3ea4f15bdd0b998e8af2075de9a635f0902f73eea9112fd84f54f1fdcc1826c2",
+      "revision": "3ea4f15bdd0b998e"
+    },
+    "ko-KR:한국어능력시험": {
+      "file": "elevenlabs/10853f14964dad0b90cbcb66.mp3",
+      "duration": 1.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "e186a25d4b71e4cb870fe0626eab5ad3618ba99b4ab301d6c6027d2da5e6c3df",
+      "revision": "e186a25d4b71e4cb"
+    },
+    "ko-KR:헤어지고 싶다": {
+      "file": "elevenlabs/99f709725bbc6e94f9ea4726.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "afe895a18611f442b10175c1c0518f89dee18ff0e21379dd716bbf3e7e045b20",
+      "revision": "afe895a18611f442"
+    },
+    "ko-KR:보내고 싶어하다": {
+      "file": "elevenlabs/e7d7b2e184a07cbf2de54315.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "31b2c0a6ecc00044d58921503d81af41e99815679672f8da868d6c6c8120c17f",
+      "revision": "31b2c0a6ecc00044"
+    },
+    "ko-KR:춤추고 싶어하다": {
+      "file": "elevenlabs/ab56bed29032a72c1b66834f.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "f4d51428cb6dd7ef6389fad9d10e761012c3e3af9693d2744d165d1a62eb7242",
+      "revision": "f4d51428cb6dd7ef"
+    },
+    "ko-KR:한국어능력시험을": {
+      "file": "elevenlabs/0ac33bc600239893243d781c.mp3",
+      "duration": 1.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "e5bed63cdbd79a7f499f8ee833adf1692dd4fde2fd2cf3df7d776b38b509153b",
+      "revision": "e5bed63cdbd79a7f"
+    },
+    "ko-KR:토론하고 싶어하다": {
+      "file": "elevenlabs/d6f8d373f9c468d0f74d62c7.mp3",
+      "duration": 1.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "1c0da3ed499ff2c9555800753fe1b153f6ed3baf0619b1942ff205848f1437c9",
+      "revision": "1c0da3ed499ff2c9"
+    },
+    "ko-KR:말씀 좀 묻겠습니다": {
+      "file": "elevenlabs/036eb1be104a96ade0721fc8.mp3",
+      "duration": 1.84,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "2f83f220475c16ad4cc8af16e63b331caa34eb39f5d3d0649b218eb9d8274fc7",
+      "revision": "2f83f220475c16ad"
+    },
+    "ko-KR:먼저 실례하겠습니다": {
+      "file": "elevenlabs/45729d11cfa7449a738c7aa1.mp3",
+      "duration": 2.08,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "513cd0fd0d83aae15e1bbc7ee39314790f6b6ffe15e8d67eb541befab10363a0",
+      "revision": "513cd0fd0d83aae1"
+    },
+    "ko-KR:열심히 공부하세요.": {
+      "file": "elevenlabs/b00301e3fc11bc0feb3241da.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "p2xZkzkFxWKwxEX7emTj",
+      "sha256": "340df10d81a82f94a78c9ce03604c83b6d5d09a0327c652c21c15f9c5b3a1fb7",
+      "revision": "340df10d81a82f94"
+    },
+    "ko-KR:열심히 공부하겠어요.": {
+      "file": "elevenlabs/4cf351e11f7a60ff7ea508c3.mp3",
+      "duration": 1.92,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "59dea5ade754524bacab4bbd57e0e62abdda39aeee9a538627f5a5437da41df7",
+      "revision": "59dea5ade754524b"
+    },
+    "ko-KR:노래를 부르고 싶어하다": {
+      "file": "elevenlabs/ffe545f35d9e614f34e03c84.mp3",
+      "duration": 1.92,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b6ca8811047096d5c995584893e55326995b35aacb932c562330449243655ba1",
+      "revision": "b6ca8811047096d5"
+    },
+    "ko-KR:전 경제학을 공부했어요.": {
+      "file": "elevenlabs/beefdebd19de9dded21d8010.mp3",
+      "duration": 2.16,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "MpbDJfQJUYUnp0i1QvOZ",
+      "sha256": "917a01a49ad7fa8b794617a0b48b59ed4641962732b538ea66010c176435993f",
+      "revision": "917a01a49ad7fa8b"
+    },
+    "ko-KR:전 경제학을 공부했어요.|voice=ko-KR-Chirp3-HD-Charon": {
+      "file": "elevenlabs/beefdebd19de9dded21d8010.mp3",
+      "duration": 2.16,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "MpbDJfQJUYUnp0i1QvOZ",
+      "sha256": "917a01a49ad7fa8b794617a0b48b59ed4641962732b538ea66010c176435993f",
+      "revision": "917a01a49ad7fa8b"
+    },
+    "ko-KR:관우 씨, 전공이 뭐예요?": {
+      "file": "elevenlabs/acf9790791de6cef78809364.mp3",
+      "duration": 2.24,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "a18da74a587d44a568429a056827eefa830d45fc212e8ccfb8fbee651832b3ce",
+      "revision": "a18da74a587d44a5"
+    },
+    "ko-KR:그래요? 그러면 올해 다시 봐요?": {
+      "file": "elevenlabs/f35164fe9257193a971cbb79.mp3",
+      "duration": 2.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "p2xZkzkFxWKwxEX7emTj",
+      "sha256": "1bcd7cb53214edd7619bea53d62cddce074144b17a84cee30323f8f5b4d5f987",
+      "revision": "1bcd7cb53214edd7"
+    },
+    "ko-KR:관우 씨, 한국어능력시험을 봤어요?": {
+      "file": "elevenlabs/23909a88b6af5435d56fdfdc.mp3",
+      "duration": 2.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "p2xZkzkFxWKwxEX7emTj",
+      "sha256": "90018562471d9fff776209559234a6cf593a59ae2832b4e6289c61c526c07658",
+      "revision": "90018562471d9fff"
+    },
+    "ko-KR:한국에서 디자인을 공부하고 싶어요.": {
+      "file": "elevenlabs/f4e219ba3fa7b89db747683f.mp3",
+      "duration": 2.72,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8a47d2dbe3a6e5847c74dff7c225884adaa7b7d66cfe3c7e34e614aec532fec2",
+      "revision": "8a47d2dbe3a6e584"
+    },
+    "ko-KR:아니요, 한국에서 디자인을 공부하고 싶어요.": {
+      "file": "elevenlabs/9352390835e4ecbe4e2d6ff2.mp3",
+      "duration": 3.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "MpbDJfQJUYUnp0i1QvOZ",
+      "sha256": "da2a595e8eeab9c207b37c4f8b0bd160c39202085dd803eab0247506ebd2639b",
+      "revision": "da2a595e8eeab9c2"
+    },
+    "ko-KR:아니요, 한국에서 디자인을 공부하고 싶어요.|voice=ko-KR-Chirp3-HD-Charon": {
+      "file": "elevenlabs/9352390835e4ecbe4e2d6ff2.mp3",
+      "duration": 3.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "MpbDJfQJUYUnp0i1QvOZ",
+      "sha256": "da2a595e8eeab9c207b37c4f8b0bd160c39202085dd803eab0247506ebd2639b",
+      "revision": "da2a595e8eeab9c2"
+    },
+    "ko-KR:네, 다시 보려고 해요. 열심히 공부하겠어요.": {
+      "file": "elevenlabs/4905c65882954ad642b1734d.mp3",
+      "duration": 3.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "MpbDJfQJUYUnp0i1QvOZ",
+      "sha256": "a849afac57a354183a8b65dbbcdfcc6b3e2d9441cc742ea4bfce7e8e611bb76f",
+      "revision": "a849afac57a35418"
+    },
+    "ko-KR:네, 다시 보려고 해요. 열심히 공부하겠어요.|voice=ko-KR-Chirp3-HD-Charon": {
+      "file": "elevenlabs/4905c65882954ad642b1734d.mp3",
+      "duration": 3.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "MpbDJfQJUYUnp0i1QvOZ",
+      "sha256": "a849afac57a354183a8b65dbbcdfcc6b3e2d9441cc742ea4bfce7e8e611bb76f",
+      "revision": "a849afac57a35418"
+    },
+    "ko-KR:네, 작년에 한 번 봤지만 통과하지 못했어요.": {
+      "file": "elevenlabs/0d6e465c305b72a09002b360.mp3",
+      "duration": 3.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "MpbDJfQJUYUnp0i1QvOZ",
+      "sha256": "6b1fa169ecf4bc90874b65093bfc83effb7382f73556a692afb4efa7f0d8e647",
+      "revision": "6b1fa169ecf4bc90"
+    },
+    "ko-KR:네, 작년에 한 번 봤지만 통과하지 못했어요.|voice=ko-KR-Chirp3-HD-Charon": {
+      "file": "elevenlabs/0d6e465c305b72a09002b360.mp3",
+      "duration": 3.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "MpbDJfQJUYUnp0i1QvOZ",
+      "sha256": "6b1fa169ecf4bc90874b65093bfc83effb7382f73556a692afb4efa7f0d8e647",
+      "revision": "6b1fa169ecf4bc90"
+    },
+    "ko-KR:그래요? 그러면 나중에 한국 가면 계속 경제학을 공부해요?": {
+      "file": "elevenlabs/dcb7f1719397598de9cf59ec.mp3",
+      "duration": 4.8,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "749413e9fa848c7e88b71192452e5d2e83c3293bb2bd685703984759b6881995",
+      "revision": "749413e9fa848c7e"
+    },
+    "zh-TW:先": {
+      "file": "elevenlabs/d1a15c4eb2e23c0ea363a528.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "6af0aa0e99ee6abdff8f7f67c2f14b83249957b4d83d56861304461f7a59b98b",
+      "revision": "6af0aa0e99ee6abd"
+    },
+    "zh-TW:主修": {
+      "file": "elevenlabs/a8d3222f9c3dc5b99bce5a24.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "6e260212b9c61bc5f3fb112e5d41a177dec2c082269ac08401019025b7552f24",
+      "revision": "6e260212b9c61bc5"
+    },
+    "zh-TW:想吃": {
+      "file": "elevenlabs/3ef85b63310d2277784b559d.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "4a8ef4efbc419d7729b0c79292698e7cedef21f302631a01ac5c297369f8ad6a",
+      "revision": "4a8ef4efbc419d77"
+    },
+    "zh-TW:想讀": {
+      "file": "elevenlabs/3a175ab121bacf090d8d4387.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "cd123d47254d6a4bbd3aaf3cf12f4ae88292e1190f4c4d0d270ec5e0001cf1ff",
+      "revision": "cd123d47254d6a4b"
+    },
+    "zh-TW:成績": {
+      "file": "elevenlabs/01b755be249c00f1ad06cad4.mp3",
+      "duration": 0.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "ba11430673e9188b9280b44100f41de370ffc5319840ea7535b716b36b0998b8",
+      "revision": "ba11430673e9188b"
+    },
+    "zh-TW:氣味": {
+      "file": "elevenlabs/02e0510b8e70179055f5e447.mp3",
+      "duration": 0.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "f3658b1d5f12e95754446565c0f293fb0b6b4cab5d5b11ac1a21e0fb800e70ce",
+      "revision": "f3658b1d5f12e957"
+    },
+    "zh-TW:派對": {
+      "file": "elevenlabs/545c023f101d1d7a70d9a398.mp3",
+      "duration": 0.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "597e01cb22772fcf468ba54e980912e6fe0a326b15c30f19c8c4ff26c850642e",
+      "revision": "597e01cb22772fcf"
+    },
+    "zh-TW:疲累": {
+      "file": "elevenlabs/9dd02ebe11e9282c6d94c645.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "2f0f79c57151a7fa165e71bf1f659b7115255a4b67fb855d3a9235675ce08647",
+      "revision": "2f0f79c57151a7fa"
+    },
+    "zh-TW:課長": {
+      "file": "elevenlabs/0e9311a1fecca80a27d1a641.mp3",
+      "duration": 0.8,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "6288adff63186998fe304e46f99de378288194347d4b0936a479ac7da0b86fdf",
+      "revision": "6288adff63186998"
+    },
+    "zh-TW:通過": {
+      "file": "elevenlabs/b78b3c851e8fb65ac9653f0a.mp3",
+      "duration": 0.8,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "67786e93d2557c411c99d1791542ae0311a316cbf0b4933b803acf6db2e04572",
+      "revision": "67786e93d2557c41"
+    },
+    "zh-TW:中文系": {
+      "file": "elevenlabs/152d62e5f2b288b0d7013eca.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "697b151ebb3556c4385e5461546b6e6af35357fd788cb19afe10a6f1aa8572a1",
+      "revision": "697b151ebb3556c4"
+    },
+    "zh-TW:企管系": {
+      "file": "elevenlabs/d024a63d18400d5bd9e4e4b8.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "e86ddda12efa1a43a1494fc357f59f74cbe4e548233ae7f03687b1dfbcbf6ea6",
+      "revision": "e86ddda12efa1a43"
+    },
+    "zh-TW:努力地": {
+      "file": "elevenlabs/4bcfbf52799f07c2b1639ac5.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "7d51f76454d50ba2c82f0b503bb014ca981fd6a534e88a1c587d12275af749ec",
+      "revision": "7d51f76454d50ba2"
+    },
+    "zh-TW:化學系": {
+      "file": "elevenlabs/7f8955ad08372505c035b683.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "6151d80581481785ef5f465592c2b8eb7100f645018d342c8597a48521b9d0cc",
+      "revision": "6151d80581481785"
+    },
+    "zh-TW:夏威夷": {
+      "file": "elevenlabs/e3f2bfdb6e8d3ea11ab69ad4.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "c42d2631243b77e36325e641cf42c894cef43ebdb3deb09bd25ae873d1fd0f09",
+      "revision": "c42d2631243b77e3"
+    },
+    "zh-TW:想交往": {
+      "file": "elevenlabs/f48834bb5d0f2a3c8ba3498f.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "33e9989ffb797958277442ab48252db358fbe4206a1f0ea795aa3c9380a288d0",
+      "revision": "33e9989ffb797958"
+    },
+    "zh-TW:想分手": {
+      "file": "elevenlabs/875587bba831ef0b38a5247f.mp3",
+      "duration": 1.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "adca79dc4197ba5c1820995567e6a3eefb69937d1baac639f331f5ff8adf2ea9",
+      "revision": "adca79dc4197ba5c"
+    },
+    "zh-TW:想告白": {
+      "file": "elevenlabs/a0fd35c92692247b4c0d5628.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "b852f8861204ffb8cb70c4a7e26b206ee23ab3b98fa8ba68c73cf46ef43705e5",
+      "revision": "b852f8861204ffb8"
+    },
+    "zh-TW:想唱歌": {
+      "file": "elevenlabs/7e285683d85b4f3c94164aa8.mp3",
+      "duration": 1.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "0d43659be16a648e0e1b149351f4884d6feb60551c3b217c668cb5599418e765",
+      "revision": "0d43659be16a648e"
+    },
+    "zh-TW:想打掃": {
+      "file": "elevenlabs/740009fab45db3fc04d861fd.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "e5ea61936bd5e27e81bacaea7ed54079ff0d68fc00fb3ef41417e18de7f415d9",
+      "revision": "e5ea61936bd5e27e"
+    },
+    "zh-TW:想討論": {
+      "file": "elevenlabs/f622203f0e2980179c3c02f5.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "7f59079207e9a0953bb628c5cbca77adacc87f2cec06f74f513cfd730e10ebd9",
+      "revision": "7f59079207e9a095"
+    },
+    "zh-TW:想跳舞": {
+      "file": "elevenlabs/fb1bf986ef80f02cdcdfa5b9.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "62d432c4f86d14a9edba4f3925e076ee3016401a11656eeed03e11e4de5e6ff1",
+      "revision": "62d432c4f86d14a9"
+    },
+    "zh-TW:我會來": {
+      "file": "elevenlabs/b5e7f6223240c3ab54459e62.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "8356c1dcadf2254020d7d3f6eb34a2018e15e6990484edb54a1fed377a37fe12",
+      "revision": "8356c1dcadf22540"
+    },
+    "zh-TW:我會去": {
+      "file": "elevenlabs/d0ffb9053e4c1196f76dba4d.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "0838dba58627ee8c649bb915caf4f041c3e2e458d06c6a88d397cb9f4373efa4",
+      "revision": "0838dba58627ee8c"
+    },
+    "zh-TW:我要吃": {
+      "file": "elevenlabs/bad920cb85b991416e15bf43.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "53510105e05d1f2d6766e9ef8ef03ee471f4d640a4283254552a6cee154b6010",
+      "revision": "53510105e05d1f2d"
+    },
+    "zh-TW:教育系": {
+      "file": "elevenlabs/2fd28d01de237932c90482d3.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "55651b712cf4214012f8104305fcda657cae4f1b4b4e4f53275b0b79c361cede",
+      "revision": "55651b712cf42140"
+    },
+    "zh-TW:數學系": {
+      "file": "elevenlabs/255d80237b138acf9aefc540.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "1d710b22d817b053ba9163476fd457de854d35916151b49d2bc309a6124a874d",
+      "revision": "1d710b22d817b053"
+    },
+    "zh-TW:法律系": {
+      "file": "elevenlabs/5fa5617d483550e98fc64d68.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "64375ac957b11f9c24b607a3fc57b8fb67b41663a4a2b6778d891f463b973715",
+      "revision": "64375ac957b11f9c"
+    },
+    "zh-TW:物理系": {
+      "file": "elevenlabs/84ff3ca7146cc97411d6eb8e.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "1562317c9c33ed8bfa4a748a33b9682d8bb0014d8129e85cb8059ed5e438c606",
+      "revision": "1562317c9c33ed8b"
+    },
+    "zh-TW:經濟學": {
+      "file": "elevenlabs/d6b3538556de678214773121.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "7cea321e2abeacf4adf1b2a75350d73fe641a7d5a8bb76b49c06a29d31625955",
+      "revision": "7cea321e2abeacf4"
+    },
+    "zh-TW:經濟系": {
+      "file": "elevenlabs/6c091be9d3e5bf861ae77667.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "0014e82caee64c4a17c6f6275c4a08d7c539202c3b4d93cdd48f446cbadda6a0",
+      "revision": "0014e82caee64c4a"
+    },
+    "zh-TW:英文系": {
+      "file": "elevenlabs/e56c11f3de6ec8a79ca5d3ab.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "a365d8b8d9c316b57043f7e39722e8c92439e17fcc1a3c823454a9e3c92e0c42",
+      "revision": "a365d8b8d9c316b5"
+    },
+    "zh-TW:資工系": {
+      "file": "elevenlabs/8fa51059b63bafe8de143f47.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "3cd62339eff21d9c25cc91b236aa2742cd520384547c646f228c619451fe7bfb",
+      "revision": "3cd62339eff21d9c"
+    },
+    "zh-TW:醫學系": {
+      "file": "elevenlabs/fbbc37da99e73232a3159e29.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "97dfccd1ed3426d25d61512a5e6ad1fba43525787a8f93aa2c313d11d413cd74",
+      "revision": "97dfccd1ed3426d2"
+    },
+    "zh-TW:體育系": {
+      "file": "elevenlabs/ee19010262f1fd87fb5abb76.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "f07fc8872e95dd7bf9bd4dc187fb94ddecd7dac4662cb069ead04ac64d45cb91",
+      "revision": "f07fc8872e95dd7b"
+    },
+    "zh-TW:參加考試": {
+      "file": "elevenlabs/b5b90b0058d3619b1e2482e4.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "1de1659047b452bb4d9bb604c780d6f1019651f3f00db0d4e880747000600426",
+      "revision": "1de1659047b452bb"
+    },
+    "zh-TW:想必很好": {
+      "file": "elevenlabs/2f248f33e0b6f92e92647cf6.mp3",
+      "duration": 1.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "82d6526a7090bc52c4dd52ce1b237232ba31aecc72aca1f0b74683b95fbac5b8",
+      "revision": "82d6526a7090bc52"
+    },
+    "zh-TW:想必很累": {
+      "file": "elevenlabs/7371bd3123a0ade4ff3b40e4.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "e70e0208b2ae4ce533ea54295c578734d6b52b024f5b27c325756159c00f28f7",
+      "revision": "e70e0208b2ae4ce5"
+    },
+    "zh-TW:我出門了": {
+      "file": "elevenlabs/4afe68bf6215d73460421fca.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "0ae08f2ad7a709f125259c7e5101f95c3b63bf412b7a265524b9ad2cc78bb97b",
+      "revision": "0ae08f2ad7a709f1"
+    },
+    "zh-TW:我開動了": {
+      "file": "elevenlabs/126cd081ce8b30573e53b631.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "653e5f6bbe0c5a827b9bf1ea43609e937fd10ca01e1c1ae368c25eea3c21d3e6",
+      "revision": "653e5f6bbe0c5a82"
+    },
+    "zh-TW:一定很痛吧": {
+      "file": "elevenlabs/7bc2ea18d944579ecec1f0d6.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "acc6121d634c33d1137ee007f71c1a40dcc80a8aa13a75c9dac2ed4ef8eee50a",
+      "revision": "acc6121d634c33d1"
+    },
+    "zh-TW:我先失陪了": {
+      "file": "elevenlabs/dacf70d1c21a30999ddd4c42.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "6b8d9910cf137f0cf3bce1f36d919909d24f11ea18ebf27aaeb4d7c55ffa2969",
+      "revision": "6b8d9910cf137f0c"
+    },
+    "zh-TW:我會拜見您": {
+      "file": "elevenlabs/f7ccd77c70b7d2e3bb136604.mp3",
+      "duration": 1.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "8c1fef304e2b0fbe39aa29fb5349509b1b20595ae33339c7672914c6753fd202",
+      "revision": "8c1fef304e2b0fbe"
+    },
+    "zh-TW:我會用功讀書": {
+      "file": "elevenlabs/82eae150c0e661cfccd6d382.mp3",
+      "duration": 1.76,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "eb71823327717678d5152213b6d3a498716994b292d225e44129a2d320ace5e8",
+      "revision": "eb71823327717678"
+    },
+    "zh-TW:拜見（長輩）": {
+      "file": "elevenlabs/4273a80455ebdde0775267f4.mp3",
+      "duration": 1.76,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "f7fe18f01cbd921fd822d93eddad989be92fca50b30bc3b76786ab928716bbf4",
+      "revision": "f7fe18f01cbd921f"
+    },
+    "zh-TW:看起來很好吃": {
+      "file": "elevenlabs/3c85148034745f5ec890a9b2.mp3",
+      "duration": 1.84,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "1300dd9de014ce41d2c4087fe17cd0ee3afc1264d52708794d66b8dccd5dce43",
+      "revision": "1300dd9de014ce41"
+    },
+    "zh-TW:韓語能力測驗": {
+      "file": "elevenlabs/fae730ab491a5464234b1af2.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "3c551f8bba6708af0f06cf26b3e2d44d875e3a6f4021d4542878beb20584db88",
+      "revision": "3c551f8bba6708af"
+    },
+    "zh-TW:吃、喝（敬語）": {
+      "file": "elevenlabs/7298c627418d9161bf30b408.mp3",
+      "duration": 2.56,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "a248b2ef0be2b5a7fe713f1796968ba416abccfe4001c1a73da69558a1de8268",
+      "revision": "a248b2ef0be2b5a7"
+    },
+    "zh-TW:想度過、想寄送": {
+      "file": "elevenlabs/5ea79bb4956be881c99ad8b5.mp3",
+      "duration": 2.32,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "b4a5d7001c6b9752f7b59f0210d9a8febbe5549c282fa07546d6ae807e8b0092",
+      "revision": "b4a5d7001c6b9752"
+    },
+    "zh-TW:想請問您一件事": {
+      "file": "elevenlabs/8a6ec5b38ad91ad458c59eab.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "d6f112e1b5441447f2b56aa3e9e42a4ca0eb4ef5b5017f324a308ac14e5a138e",
+      "revision": "d6f112e1b5441447"
+    },
+    "zh-TW:我讀過經濟學。": {
+      "file": "elevenlabs/3a076e8fed54206cf55d6414.mp3",
+      "duration": 1.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "86f543a25e1bec63baf08d3f86f704f1ea00f23e682583523b022e82282c4880",
+      "revision": "86f543a25e1bec63"
+    },
+    "zh-TW:請努力讀書吧。": {
+      "file": "elevenlabs/0612aeb6d7a1576de2f20864.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "b8295e9a8045ec6c018429e0019343a5aa92c8706131a7af14bd7a5f3ae68e79",
+      "revision": "b8295e9a8045ec6c"
+    },
+    "zh-TW:不，我想在韓國讀設計。": {
+      "file": "elevenlabs/6d2468be1342e1bee5a095d3.mp3",
+      "duration": 2.72,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "2a4fff7aa0d3af2eb4662df245700e49e4602060a1367bce5c2d5519561a00d7",
+      "revision": "2a4fff7aa0d3af2e"
+    },
+    "zh-TW:是嗎？那麼今年會再考嗎？": {
+      "file": "elevenlabs/913dc3af3c297cf684abfca5.mp3",
+      "duration": 2.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "ea46498e6780d92dc572f92f1ca8fe3ab7902c3944b0a8c219f53bfa6c49b58d",
+      "revision": "ea46498e6780d92d"
+    },
+    "zh-TW:冠宇先生，你的主修是什麼？": {
+      "file": "elevenlabs/c23ec0002d632d88852bf0d3.mp3",
+      "duration": 2.56,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "7958e0b776d8d9a981df67411cd7228287bd4b7e16657a7e4f7de4261b166c36",
+      "revision": "7958e0b776d8d9a9"
+    },
+    "zh-TW:是，去年考過一次，但沒有通過。": {
+      "file": "elevenlabs/f8bd96ed6658a55e036dd641.mp3",
+      "duration": 3.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "bc0db61b01143c954857a2d41446cf1a9fca44b3c5ba27640bb1dc3c4613451b",
+      "revision": "bc0db61b01143c95"
+    },
+    "zh-TW:是，我打算再考。我會努力讀書。": {
+      "file": "elevenlabs/3f27dce3cbb4ac392e49fffe.mp3",
+      "duration": 3.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "51752a77de745763ec80f7983188352a495df77e89c9a66076d5e1d31f21773c",
+      "revision": "51752a77de745763"
+    },
+    "zh-TW:冠宇先生，你考過韓語能力測驗嗎？": {
+      "file": "elevenlabs/be86bdf6e88084e2e12e5538.mp3",
+      "duration": 3.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "727384de1032f41f1d4ea161eee55959f62eec41f75ed9615a8202e28aa24396",
+      "revision": "727384de1032f41f"
+    },
+    "zh-TW:是嗎？那以後去了韓國，你會繼續讀經濟學嗎？": {
+      "file": "elevenlabs/e655d1ef80b3403f1d28585a.mp3",
+      "duration": 4.32,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "f54df149ac222a209973f2db00c660986e5365f87d2ecd8861d337453369afcd",
+      "revision": "f54df149ac222a20"
+    },
+    "ko-KR:오늘 “가겠습니다” 표현을 연습합니다.": {
+      "file": "elevenlabs/afda5bf40b304da0bc56ad9c.mp3",
+      "duration": 2.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "aa487d6e9a6b200159de4e110db95a2a6309b5a75e4dff2828929d98b9267513",
+      "revision": "aa487d6e9a6b2001"
+    },
+    "ko-KR:경영학과가": {
+      "file": "elevenlabs/42e97b3ae5b7b40178a8524c.mp3",
+      "duration": 1.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8ba5de31963ff7bec610449f4a0c3faa44125de4cf56501fcd66eff15408f8d2",
+      "revision": "8ba5de31963ff7be"
+    },
+    "ko-KR:경영학과만": {
+      "file": "elevenlabs/53dbf15341179282359235f6.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "fc87425a86396b89bbe9707ec0653d7f55466cad5fda05080949f0da6a649bad",
+      "revision": "fc87425a86396b89"
+    },
+    "ko-KR:오늘 “경영학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/367a2265a3407970bd169e68.mp3",
+      "duration": 3.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "7166874eef1ac3afe7daa5809459c0498c64fd256a1279247f6cab91de68d02e",
+      "revision": "7166874eef1ac3af"
+    },
+    "ko-KR:경제학이": {
+      "file": "elevenlabs/f5ba67f7d1c2f0b6ef88f406.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "4cf7f079c4964045598b2dc6a171eaacdba89fb6efd042666a3340d8e3df0771",
+      "revision": "4cf7f079c4964045"
+    },
+    "ko-KR:경제학만": {
+      "file": "elevenlabs/6323c581b44188fabc653c84.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "5f4af3454d1e47d5a29b4b0a2279210c5b08458d86a166e7ab0426424a32a05c",
+      "revision": "5f4af3454d1e47d5"
+    },
+    "ko-KR:경제학하고": {
+      "file": "elevenlabs/1269283c910207a3b47731e1.mp3",
+      "duration": 1.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "6445a89f68338607c11fbf2f72905b8dbcdd996262c16691f8ae1f300ec067ba",
+      "revision": "6445a89f68338607"
+    },
+    "ko-KR:오늘 “경제학” 표현을 연습합니다.": {
+      "file": "elevenlabs/2ffc0a27c176756d0584030c.mp3",
+      "duration": 3.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "5de88267f293ebe1aad70b92f3ab02f66db038bb20eeaf2bc5532ffc7ada7596",
+      "revision": "5de88267f293ebe1"
+    },
+    "ko-KR:경제학과가": {
+      "file": "elevenlabs/7a3de9ecd8e7b096bb083fcc.mp3",
+      "duration": 1.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b834f02faf7e2591f6cc5fd828336fe0393234d2386ea760912395524857fea5",
+      "revision": "b834f02faf7e2591"
+    },
+    "ko-KR:경제학과만": {
+      "file": "elevenlabs/ecc94219a542afe726f67637.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "adda127dddceb1411f9957b2adf1ec51b8c49ea4b3e78f322f50aa9316768583",
+      "revision": "adda127dddceb141"
+    },
+    "ko-KR:오늘 “경제학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/06d189b714c54ba340c4838e.mp3",
+      "duration": 3.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "22c139b884676e88604d93a3189801ad32407848131fb94ff456c21958758755",
+      "revision": "22c139b884676e88"
+    },
+    "zh-TW:經濟學（受詞）": {
+      "file": "elevenlabs/690bd7e71e637d9965167a8c.mp3",
+      "duration": 2.24,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "a7a471ff7956d047db140e76870a76c19bfcb22da6796762589c5f46ea795fd5",
+      "revision": "a7a471ff7956d047"
+    },
+    "ko-KR:오늘 “공부하겠습니다” 표현을 연습합니다.": {
+      "file": "elevenlabs/1be1200aad22e9d9f9caf026.mp3",
+      "duration": 3.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "2cec02340da81a326ce14757551fd4623f66bad601e5ac4f4e3f12feeba8d24e",
+      "revision": "2cec02340da81a32"
+    },
+    "ko-KR:오늘 “공부하겠어요” 표현을 연습합니다.": {
+      "file": "elevenlabs/983e27793655ec6a1b2f8f2b.mp3",
+      "duration": 3.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "1815dfd5a67f03a912fe9bc5ef0655efe6790277ff571f59fe9ab16e0bf2ecea",
+      "revision": "1815dfd5a67f03a9"
+    },
+    "ko-KR:오늘 “공부하세요” 표현을 연습합니다.": {
+      "file": "elevenlabs/62f5e9c85e38e9afc0e35d3b.mp3",
+      "duration": 3.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "60414e5cf223889bce0d431680f7422ff0ebfc7de3a8c953ede9a199f7d0dacf",
+      "revision": "60414e5cf223889b"
+    },
+    "zh-TW:請用功讀書": {
+      "file": "elevenlabs/9e9cb1a88d4ae6e139fb5f52.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "eb1452caedb186c4f242e40c9c6ae538e530bfa88a56623dafae3ae067b1421f",
+      "revision": "eb1452caedb186c4"
+    },
+    "ko-KR:오늘 “공부했어요” 표현을 연습합니다.": {
+      "file": "elevenlabs/93b46ddde1a2908a5dc5aa89.mp3",
+      "duration": 3.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b12080af6fcec58ad943dfe5abb6ba1c6a2c8bc2b63493277d75b42f0f2115dd",
+      "revision": "b12080af6fcec58a"
+    },
+    "zh-TW:學過": {
+      "file": "elevenlabs/739d0588e6e8b9a95206dfaa.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "8f0d66bd0e2e5b9f1c5e7567ad323baadcbc36f195d721153e41e524c8dad812",
+      "revision": "8f0d66bd0e2e5b9f"
+    },
+    "ko-KR:과장님이": {
+      "file": "elevenlabs/b4a9efda519839924a34bc9f.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "5f94207a5be783a3c52a701501030f26048a024124806bacc2243b04fe9099ff",
+      "revision": "5f94207a5be783a3"
+    },
+    "ko-KR:과장님만": {
+      "file": "elevenlabs/43f77067129efc0bc7423ff2.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "0683be1e4f467d43c3cc6c651ed5d9336a15d11d730d8774a68a700b7bcb104d",
+      "revision": "0683be1e4f467d43"
+    },
+    "ko-KR:오늘 “과장님” 표현을 연습합니다.": {
+      "file": "elevenlabs/d9e587e10b2c51ee75eccaeb.mp3",
+      "duration": 3.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "3f5161ad409bda272230b91edabb2c8704d926e3afc46fe0a97c295a4866ef76",
+      "revision": "3f5161ad409bda27"
+    },
+    "ko-KR:교육학과가": {
+      "file": "elevenlabs/c6ec40d1a588a39b84cb6ef3.mp3",
+      "duration": 1.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "06c97524fa785de079fad8673a6288ea472aa825e702cf325cacf9e00e51c9ba",
+      "revision": "06c97524fa785de0"
+    },
+    "ko-KR:교육학과만": {
+      "file": "elevenlabs/7d67b40bfee9f871c05affff.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8aa68bbfe78ecbc7f94814936c669145248df6d9e9efface895799908b44962f",
+      "revision": "8aa68bbfe78ecbc7"
+    },
+    "ko-KR:오늘 “교육학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/c9f981f7e7391c9a02a9825e.mp3",
+      "duration": 3.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "bc0dc689003553bb2c3277510d714e3aaf92a726e8616a754a16d80124ca34a3",
+      "revision": "bc0dc689003553bb"
+    },
+    "ko-KR:냄새만": {
+      "file": "elevenlabs/253694018f10a4127785be64.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "a121b73ee3c435596b54b7470b94cd34901dad9f304b38c6861dfb3d281bcbb8",
+      "revision": "a121b73ee3c43559"
+    },
+    "ko-KR:오늘 “냄새” 표현을 연습합니다.": {
+      "file": "elevenlabs/f563693e3e673dd9be7ed8ae.mp3",
+      "duration": 3.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b52f33bb238822738501f6b63ad51f7655b0ff9917cce0f030fa3bd6d6356060",
+      "revision": "b52f33bb23882273"
+    },
+    "ko-KR:오늘 “다녀오겠습니다” 표현을 연습합니다.": {
+      "file": "elevenlabs/09911459263afefd5fabdc86.mp3",
+      "duration": 3.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "c318737cef5af42545780e403d3c02168d937c1ebf4dbf3170d7d41957a4bac4",
+      "revision": "c318737cef5af425"
+    },
+    "zh-TW:再一次": {
+      "file": "elevenlabs/a664cbf5b5aa602e6d1417fd.mp3",
+      "duration": 0.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "b86579c32f49c2431d44e5eed29a7d9fc773ba4146cd99cd1d0d993841815282",
+      "revision": "b86579c32f49c243"
+    },
+    "ko-KR:오늘 “드시다” 표현을 연습합니다.": {
+      "file": "elevenlabs/a1e4c7b966cdcba29d506973.mp3",
+      "duration": 3.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8bbcb9431ac7466ef0b635245fb809fa52a559f7ec4221aacc11203509bf6dc4",
+      "revision": "8bbcb9431ac7466e"
+    },
+    "ko-KR:오늘 “맛있겠어요” 표현을 연습합니다.": {
+      "file": "elevenlabs/435eb8fae051310d6110e683.mp3",
+      "duration": 3.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "9eb0374723b5677b98d48bdac035a193c07552fe0a9776543ca70be9275bcdfe",
+      "revision": "9eb0374723b5677b"
+    },
+    "ko-KR:오늘 “먹겠습니다” 표현을 연습합니다.": {
+      "file": "elevenlabs/5f9cae78d7035f907ff59e13.mp3",
+      "duration": 2.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b33ce7237c8e6e8749a3f54f8b38ade223431b99f993552c3ad4c6ae58ed9034",
+      "revision": "b33ce7237c8e6e87"
+    },
+    "ko-KR:오늘 “먼저” 표현을 연습합니다.": {
+      "file": "elevenlabs/a58ad1a0085e2939f0d3328b.mp3",
+      "duration": 3.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "66e58f870d3437740d7f36bba8c75bea8009a9382a7589566000c540271b6f8b",
+      "revision": "66e58f870d343774"
+    },
+    "ko-KR:물리학과가": {
+      "file": "elevenlabs/2fa0769ab3fa3937a8ef6056.mp3",
+      "duration": 1.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "049fc0a1357ba71a9115380c343b80da75d0bec658aa02973c704fdd0d9905c9",
+      "revision": "049fc0a1357ba71a"
+    },
+    "ko-KR:물리학과만": {
+      "file": "elevenlabs/2272b14e1fa21079e96b79d9.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "34a20055f6d6b9c26c8ce279a6995e93c44aa3fd457feb260d27b1c0eb92c092",
+      "revision": "34a20055f6d6b9c2"
+    },
+    "ko-KR:오늘 “물리학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/923119e92a54e8ce5f53bccd.mp3",
+      "duration": 3.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b9f65a0782b500df01f4a6c103a2269701d988eb5d1ba58a4d18e022a3356d6a",
+      "revision": "b9f65a0782b500df"
+    },
+    "ko-KR:오늘 “번” 표현을 연습합니다.": {
+      "file": "elevenlabs/5e0457f98c869fe4fe63f857.mp3",
+      "duration": 2.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "e3708604374b8e946007d6367a5cb680866ff38de4612962f4dda03d732a7cf0",
+      "revision": "e3708604374b8e94"
+    },
+    "zh-TW:次": {
+      "file": "elevenlabs/79faf8452dba1503f94e3d75.mp3",
+      "duration": 0.72,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "6e5f6f84db5f9294340ac1ff7bc3f0ea9f2b9cf729af4b7b48403b08d13d1bfe",
+      "revision": "6e5f6f84db5f9294"
+    },
+    "ko-KR:법학과가": {
+      "file": "elevenlabs/db0b02f037ba704526af347d.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "1c8e131e769c8473e77041f904b7ce8d869447cc316c601b92eaaffb55a7de9f",
+      "revision": "1c8e131e769c8473"
+    },
+    "ko-KR:법학과만": {
+      "file": "elevenlabs/67e4c59920371ffb21654329.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b12c1eb79df37a3529c6cb321b058f126c3e2b6f56a9f07c70d2764bc553f5c4",
+      "revision": "b12c1eb79df37a35"
+    },
+    "ko-KR:오늘 “법학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/54aa33abaf02951d2e7fa02d.mp3",
+      "duration": 3.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "84058b0467ba87593cea3236357079febbc5971224c290870eee0bdfbde18e23",
+      "revision": "84058b0467ba8759"
+    },
+    "ko-KR:오늘 “보려고” 표현을 연습합니다.": {
+      "file": "elevenlabs/143d7881daaeae2eebcf6fc4.mp3",
+      "duration": 3.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "d60c7c89abd414d374a5ebcecb0818d54797d5329fee14ed545051f2d236bc7a",
+      "revision": "d60c7c89abd414d3"
+    },
+    "zh-TW:打算應考": {
+      "file": "elevenlabs/a60efc5f05144ffe798e119b.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "a0f07fc714fa25aad0eb188be3caaa3fc6f60317d07be73a37101f2957a4cc6f",
+      "revision": "a0f07fc714fa25aa"
+    },
+    "ko-KR:오늘 “봤어요” 표현을 연습합니다.": {
+      "file": "elevenlabs/ee58b52c31fd2d775baa3299.mp3",
+      "duration": 3.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8bafa1299744582e353bf34b6a02b93ff1a6e559d4cc02b722483251c4849e86",
+      "revision": "8bafa1299744582e"
+    },
+    "zh-TW:考過了": {
+      "file": "elevenlabs/51ac410cf829ba0db18c1e17.mp3",
+      "duration": 0.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "4f4fca8183cdcd6896aeec5f2644a4294bbbc2c1c2282151424d833f3328b049",
+      "revision": "4f4fca8183cdcd68"
+    },
+    "ko-KR:오늘 “봤지만” 표현을 연습합니다.": {
+      "file": "elevenlabs/ef3ee1e819d04bc2bc4adce1.mp3",
+      "duration": 2.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "ff91ac2fc84ddf494404a5fb30028c9da5e8c2082d72ed74e00326c1793b7bd8",
+      "revision": "ff91ac2fc84ddf49"
+    },
+    "zh-TW:考過，但是": {
+      "file": "elevenlabs/1aea2663c8a3f0a64310970e.mp3",
+      "duration": 1.76,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "c31a87546382828dee31d0fc3e66109c04da0e02494f6b20ad6115e01e75ef83",
+      "revision": "c31a87546382828d"
+    },
+    "ko-KR:오늘 “뵙겠습니다” 표현을 연습합니다.": {
+      "file": "elevenlabs/b9e13cb023b3a215d21b044d.mp3",
+      "duration": 3.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "ec40de17d76ad0782dad29c85d0ad47454f2d87b749ea8236140c540dc0434e3",
+      "revision": "ec40de17d76ad078"
+    },
+    "ko-KR:오늘 “뵙다” 표현을 연습합니다.": {
+      "file": "elevenlabs/65d60afb4601aaa631f92eb0.mp3",
+      "duration": 2.64,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "65835c4aa827064420f90055eda9acd814445338b70b6e2bc565f53cd7da30ee",
+      "revision": "65835c4aa8270644"
+    },
+    "ko-KR:성적이": {
+      "file": "elevenlabs/abc27ad34e8545e81611fca3.mp3",
+      "duration": 0.96,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "4fdf9fc9d662bd90202ce9b06fd045ffcbb87c12295597ccd228e947407b3a7a",
+      "revision": "4fdf9fc9d662bd90"
+    },
+    "ko-KR:성적만": {
+      "file": "elevenlabs/2ef980d23ee5e34ed26c8010.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "bb43ace8e131897f3ff4ec38957b87f0c1d94b3b73eeb073830de4df4328a8b8",
+      "revision": "bb43ace8e131897f"
+    },
+    "ko-KR:성적하고": {
+      "file": "elevenlabs/5fd670beac3857019763a4d8.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "968f7c1ed2e4d8165054206f0d14e41ac1cb9eee727562e6a7310c1c82de2edb",
+      "revision": "968f7c1ed2e4d816"
+    },
+    "ko-KR:오늘 “성적” 표현을 연습합니다.": {
+      "file": "elevenlabs/364cfc7805711d38029f9cf5.mp3",
+      "duration": 3.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b0b5268ed5df49960d0219554702ca98daef2eb14f83f13a04ec5284938de4e0",
+      "revision": "b0b5268ed5df4996"
+    },
+    "ko-KR:수학과가": {
+      "file": "elevenlabs/33898ad03b7f334d52fc11dd.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "64f745dea9074f4364ef856cff0fbfa3cbea057f24c4842ea26cd47ff8793bcf",
+      "revision": "64f745dea9074f43"
+    },
+    "ko-KR:수학과만": {
+      "file": "elevenlabs/95aa7b9e97d7d0a60a1c2b4a.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "91a149ae90128ec78ff48bacfd29c6b006b26e92b510ed6af2493952299583d7",
+      "revision": "91a149ae90128ec7"
+    },
+    "ko-KR:오늘 “수학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/899e23d4d0634fdcc81c943c.mp3",
+      "duration": 3.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "86980d62d7de82420109f695ba13d4794f3d2fb780836c08b50c703aefed7309",
+      "revision": "86980d62d7de8242"
+    },
+    "ko-KR:오늘 “아프겠어요” 표현을 연습합니다.": {
+      "file": "elevenlabs/6c718e32a0ea7a5c3ac888ac.mp3",
+      "duration": 3.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "fd866492b47af9934628093bc4c0445e21d9edfe899601081b02fbaf0d03095c",
+      "revision": "fd866492b47af993"
+    },
+    "ko-KR:영어영문과가": {
+      "file": "elevenlabs/0c314650bd0973013990ed4f.mp3",
+      "duration": 1.6,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "27ba7c5bc6454d52d88168bd44562fb362578e20774fbeb072a77d1f62175ca4",
+      "revision": "27ba7c5bc6454d52"
+    },
+    "ko-KR:영어영문과만": {
+      "file": "elevenlabs/c0bd88310bad58297e2829e2.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "c080f32699c6ba3c069b4d3319234fb858ec0875c046aa6437081d23fa1b500b",
+      "revision": "c080f32699c6ba3c"
+    },
+    "ko-KR:오늘 “영어영문과” 표현을 연습합니다.": {
+      "file": "elevenlabs/18b9eb2742031f1574bd78c7.mp3",
+      "duration": 3.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "0b74709a30cb8aab96f784643cd7bb57582a181e85760003980d6d1956070cd3",
+      "revision": "0b74709a30cb8aab"
+    },
+    "ko-KR:오늘 “오겠습니다” 표현을 연습합니다.": {
+      "file": "elevenlabs/b9c44f8f65807971076eb0b4.mp3",
+      "duration": 3.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "d0ad53599d16c9455a436edb793f51b443107f96e3dfb0a6254360863d9e199b",
+      "revision": "d0ad53599d16c945"
+    },
+    "ko-KR:의학과가": {
+      "file": "elevenlabs/5cbf9553d4c83c1eff08801c.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "b1338dd3f0b20777e48bd3dad62d49a9bccb1bf04c13c626548aaa6ec116ffba",
+      "revision": "b1338dd3f0b20777"
+    },
+    "ko-KR:의학과만": {
+      "file": "elevenlabs/a5068833e393e45dee13c166.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "adade9836456a310b91510dac4699cd1c6947b1a0117351b9dd414cb12e50ae6",
+      "revision": "adade9836456a310"
+    },
+    "ko-KR:오늘 “의학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/690dcab1987dbe44d3046ba7.mp3",
+      "duration": 3.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "a6915f8ec30b98ea424a39b2f3b4ff62b9d76c970326578b5d00a3fe6f4942ca",
+      "revision": "a6915f8ec30b98ea"
+    },
+    "ko-KR:오늘 “작년에” 표현을 연습합니다.": {
+      "file": "elevenlabs/538bf6afe6a5fe9f0d8fb947.mp3",
+      "duration": 3.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "ed96ec122f418010929ffe7502e16168e66bceb1d4d8c116d7fd4b1081a43832",
+      "revision": "ed96ec122f418010"
+    },
+    "ko-KR:전공만": {
+      "file": "elevenlabs/dbfe4ef79a191758537dd7d6.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "885006da55504dbaffe647bb649b8c9413197113f825db91d7f544d1ea39dd52",
+      "revision": "885006da55504dba"
+    },
+    "ko-KR:오늘 “전공” 표현을 연습합니다.": {
+      "file": "elevenlabs/74e43b8c79fc71e06f3e2d1b.mp3",
+      "duration": 3.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "dd563692b07ba80b1b3e2b32d53d5f7adc9e59dc08e0c47e5a5db2c322e75d02",
+      "revision": "dd563692b07ba80b"
+    },
+    "ko-KR:오늘 “전공이” 표현을 연습합니다.": {
+      "file": "elevenlabs/e8036845cc8d312288eb5383.mp3",
+      "duration": 3.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "4a0276be0b4e7e947370c8dacaecc3b0c30fa0ac58a74da1b8bb10079af057d1",
+      "revision": "4a0276be0b4e7e94"
+    },
+    "zh-TW:主修（主格）": {
+      "file": "elevenlabs/3b4efffeca6d3030bc6eb7b5.mp3",
+      "duration": 2.24,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "8421d86317dccc57d8c93cd19eb399d4963619ef611ac60a7a86320203bc54ac",
+      "revision": "8421d86317dccc57"
+    },
+    "ko-KR:오늘 “좋겠습니다” 표현을 연습합니다.": {
+      "file": "elevenlabs/0ff84b965d569f4f47b69864.mp3",
+      "duration": 2.88,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "f187a16770690ed4d600412487658f9d495cfa5069d7706e8bb2c007a1e5a944",
+      "revision": "f187a16770690ed4"
+    },
+    "ko-KR:중어중문과가": {
+      "file": "elevenlabs/19d4cf8deae002e0c02062ff.mp3",
+      "duration": 1.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "2cf987db1be3c5bc488626581e8da65fdb56d8487d6994e266b8b1488f6d8082",
+      "revision": "2cf987db1be3c5bc"
+    },
+    "ko-KR:중어중문과만": {
+      "file": "elevenlabs/75af2ee5f3253de562fcb780.mp3",
+      "duration": 1.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "1352cad94f3d2d46a9ec0fb30df13734b2aabfca972268a3210b5bedc9b686f0",
+      "revision": "1352cad94f3d2d46"
+    },
+    "ko-KR:오늘 “중어중문과” 표현을 연습합니다.": {
+      "file": "elevenlabs/0471f88ab7b23d63cbec228d.mp3",
+      "duration": 3.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "71cf40aab40036f77406c24e94ebd6d15e38e450e623b5abe31962075e81ab91",
+      "revision": "71cf40aab40036f7"
+    },
+    "ko-KR:체육학과가": {
+      "file": "elevenlabs/b9ab1ce47076a74185d9b0a0.mp3",
+      "duration": 1.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "e2ed6e503e2c9c8a2fd4af36138140a03d52e0695c6e52199414415fa42e595d",
+      "revision": "e2ed6e503e2c9c8a"
+    },
+    "ko-KR:체육학과만": {
+      "file": "elevenlabs/c6c02f7a54a689033f2ff2ae.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "87a9ecc9586346ba98fcfe1719eb2aebed36565e25c08b2522ec804ee8ac4bf9",
+      "revision": "87a9ecc9586346ba"
+    },
+    "ko-KR:오늘 “체육학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/418d8be1ded23c7b47a85331.mp3",
+      "duration": 3.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "c3bf440d0ec24dcb67ef4afd2887fa9b82a2f239bba39c35350cce563365152c",
+      "revision": "c3bf440d0ec24dcb"
+    },
+    "ko-KR:오늘 “통과하다” 표현을 연습합니다.": {
+      "file": "elevenlabs/c764f1ada9979a38115cffa6.mp3",
+      "duration": 3.28,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "8ce278625ea1eea27283607087927bb08389aa118ab994cff8df92ee355d47e9",
+      "revision": "8ce278625ea1eea2"
+    },
+    "ko-KR:오늘 “통과하지” 표현을 연습합니다.": {
+      "file": "elevenlabs/b1288f1c2278409cb343d42b.mp3",
+      "duration": 3.44,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "97d4d751497430781248d08aff554947d9c1a61044f8380ddca38287deb6cdf0",
+      "revision": "97d4d75149743078"
+    },
+    "zh-TW:通過（接否定）": {
+      "file": "elevenlabs/e1b71ed9600c6f498f073388.mp3",
+      "duration": 2.24,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "22e02b07c153ea67dcf90b5352806a037048f7b7b2b4810483b9b16413090a17",
+      "revision": "22e02b07c153ea67"
+    },
+    "ko-KR:파티가": {
+      "file": "elevenlabs/b517252582585169cfb5a9c1.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "211b4a90d54d96d84d1b539731a819e6a309e46ef1db79d83ef1808bfd915ca6",
+      "revision": "211b4a90d54d96d8"
+    },
+    "ko-KR:파티만": {
+      "file": "elevenlabs/956894cb89accebdf3a1f44c.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "6545c640446da0bb9dc70f2be0f467dd37bd7aca3b0fbf2d7fa5b4ff4f243287",
+      "revision": "6545c640446da0bb"
+    },
+    "ko-KR:오늘 “파티” 표현을 연습합니다.": {
+      "file": "elevenlabs/5f768dec8dbe8f66c615dba3.mp3",
+      "duration": 3.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "fa05b222c8d01e44e16042dcfef60fb5c4f7619880667bd163e1fefd5651bb06",
+      "revision": "fa05b222c8d01e44"
+    },
+    "ko-KR:오늘 “피곤하겠습니다” 표현을 연습합니다.": {
+      "file": "elevenlabs/07190dc830e5c485d44e9d0f.mp3",
+      "duration": 3.52,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "a812b361e06723b7376c7decde13f19b2a3c88226d2ef516e62bc2a63eb70f26",
+      "revision": "a812b361e06723b7"
+    },
+    "ko-KR:하와이가": {
+      "file": "elevenlabs/58c393f37f80ef9c12a018c1.mp3",
+      "duration": 1.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "3e5fb5810af57719095c7f2f5a79f34cdcd0cede0c409146c4718a96b4f7c862",
+      "revision": "3e5fb5810af57719"
+    },
+    "ko-KR:하와이만": {
+      "file": "elevenlabs/5df1a642c93d04f0f16c4313.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "3e30875a5cdba21d4030df8d9527c6039a440c044cbbd082da584731f3653a94",
+      "revision": "3e30875a5cdba21d"
+    },
+    "ko-KR:오늘 “하와이” 표현을 연습합니다.": {
+      "file": "elevenlabs/6da9fcdcf319e36a0e6ad6a9.mp3",
+      "duration": 3.12,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "26e67ed399e4b4e2b06db26296943048e342a71803e0c83b19afcb28a5cdd141",
+      "revision": "26e67ed399e4b4e2"
+    },
+    "ko-KR:한국어능력시험이": {
+      "file": "elevenlabs/9bf56c45b0872a73dbd06ab5.mp3",
+      "duration": 1.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "9ffba1629506c079650456c744eb960aab1fae67b6ffd019131a9607400d8057",
+      "revision": "9ffba1629506c079"
+    },
+    "ko-KR:한국어능력시험만": {
+      "file": "elevenlabs/400cfb245bad3efef2d15426.mp3",
+      "duration": 1.68,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "6a205dd8a9e6af31c120a64cef0bbead071f73d4e6a7d049a1a1f4df3aaecf68",
+      "revision": "6a205dd8a9e6af31"
+    },
+    "ko-KR:오늘 “한국어능력시험” 표현을 연습합니다.": {
+      "file": "elevenlabs/36d17f02990b7f756d46805d.mp3",
+      "duration": 3.84,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "1c6db88d02ad9acdebdbb53fb5248eeac494db68718b777b14e18868c300050a",
+      "revision": "1c6db88d02ad9acd"
+    },
+    "ko-KR:오늘 “한국어능력시험을” 표현을 연습합니다.": {
+      "file": "elevenlabs/79ff170c29bc711a40f13e64.mp3",
+      "duration": 4.08,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "71bebde5fa2f6190445b2682615cef0a1b9188bdc9eae2ac13fa64718d48c049",
+      "revision": "71bebde5fa2f6190"
+    },
+    "zh-TW:韓語能力測驗（受詞）": {
+      "file": "elevenlabs/e570d012b7b6595ae51025f9.mp3",
+      "duration": 2.72,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "1PsAgGF7PrAQFbHcsrWk",
+      "sha256": "abd46d3c338e26b82a0d5645d29be685243786ecdb2811fd027ffbd5d5a50461",
+      "revision": "abd46d3c338e26b8"
+    },
+    "ko-KR:화학과가": {
+      "file": "elevenlabs/841bd3f30fb0957b98002ef7.mp3",
+      "duration": 1.2,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "ca9e348644461426c04640d8b2296fb7f8aeae5087fe08d3c14762f4bd279e00",
+      "revision": "ca9e348644461426"
+    },
+    "ko-KR:화학과만": {
+      "file": "elevenlabs/152f9724185ee368428a46d9.mp3",
+      "duration": 1.04,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "2d1b737f403418aca50302096707a3425bfefbe5ebd124506e20333dbf3f5a4b",
+      "revision": "2d1b737f403418ac"
+    },
+    "ko-KR:오늘 “화학과” 표현을 연습합니다.": {
+      "file": "elevenlabs/5665ab5744ef2dcba270c24f.mp3",
+      "duration": 3.36,
+      "provider": "ElevenLabs",
+      "model": "eleven_v4",
+      "voice": "XfOUWwmaVeeoarsTYigF",
+      "sha256": "9a03d787adb6bca65f778b3ba5af9823e934c078d4fa6d21eacca92c2bd75827",
+      "revision": "9a03d787adb6bca6"
     }
   }
 }

@@ -2,16 +2,50 @@
   "version": 1,
   "entries": [
     {
-      "key": "ko-KR:밤",
-      "text": "밤",
+      "key": "ko-KR:네",
+      "text": "네",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-11",
-        "b1-19"
+        "b1-36",
+        "l2-1",
+        "l2-2",
+        "l2-3",
+        "l2-4",
+        "l2-5",
+        "b1-1",
+        "b1-2",
+        "b1-3",
+        "b1-4",
+        "b1-5",
+        "b1-7",
+        "b1-9",
+        "b1-13",
+        "b1-14",
+        "b1-15",
+        "b1-16",
+        "b1-17",
+        "b1-19",
+        "b1-23",
+        "b1-25",
+        "b1-27",
+        "b1-29",
+        "b1-30",
+        "b1-31",
+        "b1-32",
+        "b1-33"
       ],
-      "file": "9e8f20b6e04096a4baa56165.mp3"
+      "file": "d9043f58af65c4de5d509274.mp3"
+    },
+    {
+      "key": "ko-KR:번",
+      "text": "번",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "76bd6be297d62f6c4b4d2dc5.mp3"
     },
     {
       "key": "ko-KR:씨",
@@ -19,7 +53,8 @@
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
+        "b1-36",
+        "b1-37",
         "l2-1",
         "b1-1",
         "b1-7",
@@ -36,69 +71,57 @@
         "b1-27",
         "b1-29",
         "b1-30",
-        "b1-33"
+        "b1-33",
+        "b1-34"
       ],
       "file": "c41759fd5edde9629d9c93ec.mp3"
     },
     {
-      "key": "ko-KR:역",
-      "text": "역",
+      "key": "ko-KR:전",
+      "text": "전",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37",
+        "b1-25"
       ],
-      "file": "b2c78acf1aa31c0d51ae052c.mp3"
+      "file": "949524464a9bd0d5c45ad204.mp3"
     },
     {
-      "key": "ko-KR:왜",
-      "text": "왜",
+      "key": "ko-KR:한",
+      "text": "한",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "l2-5",
-        "b1-9",
-        "b1-23",
-        "b1-28",
+        "b1-36",
+        "l2-3",
+        "b1-14",
+        "b1-16",
+        "b1-26"
+      ],
+      "file": "ef04cf801a7d14efedc5363e.mp3"
+    },
+    {
+      "key": "ko-KR:가면",
+      "text": "가면",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37",
+        "b1-26"
+      ],
+      "file": "4843bc2f1299c7ad1d3726d6.mp3"
+    },
+    {
+      "key": "ko-KR:계속",
+      "text": "계속",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37",
         "b1-31"
       ],
-      "file": "043d060bf46e252dd9bbb36f.mp3"
-    },
-    {
-      "key": "ko-KR:이",
-      "text": "이",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35",
-        "l2-3",
-        "b1-13",
-        "b1-26",
-        "b1-29",
-        "b1-32"
-      ],
-      "file": "b9b393429306935f6362fcab.mp3"
-    },
-    {
-      "key": "ko-KR:가끔",
-      "text": "가끔",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "5e0e362f0cc7f0afe85047d8.mp3"
-    },
-    {
-      "key": "ko-KR:가족",
-      "text": "가족",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "69815750f724150213a26823.mp3"
+      "file": "7c4129ffece3fc6b5401b50e.mp3"
     },
     {
       "key": "ko-KR:관우",
@@ -106,7 +129,8 @@
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
+        "b1-36",
+        "b1-37",
         "l2-1",
         "b1-8",
         "b1-21",
@@ -114,224 +138,109 @@
         "b1-25",
         "b1-26",
         "b1-30",
-        "b1-33"
+        "b1-33",
+        "b1-34"
       ],
       "file": "e54dec5384317a7496c7b8ea.mp3"
     },
     {
-      "key": "ko-KR:구두",
-      "text": "구두",
+      "key": "ko-KR:기분",
+      "text": "기분",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
-      ],
-      "file": "f643f25d788867895b360e39.mp3"
-    },
-    {
-      "key": "ko-KR:나라",
-      "text": "나라",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-4"
-      ],
-      "file": "a5abbf5d245acd286346042c.mp3"
-    },
-    {
-      "key": "ko-KR:내년",
-      "text": "내년",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11",
-        "b1-31"
-      ],
-      "file": "725c94a804cd6e42cf16cddd.mp3"
-    },
-    {
-      "key": "ko-KR:단어",
-      "text": "단어",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "2c4d9d5f9754a20a634bb882.mp3"
-    },
-    {
-      "key": "ko-KR:때만",
-      "text": "때만",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "43df47dcd5f48509e71b3896.mp3"
-    },
-    {
-      "key": "ko-KR:많이",
-      "text": "많이",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "l2-2",
-        "l2-6",
-        "b1-26",
-        "b1-27"
-      ],
-      "file": "3feeb1e91d698ea4c56bb3c0.mp3"
-    },
-    {
-      "key": "ko-KR:문화",
-      "text": "문화",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "0ec84e8103e6ef074e6776ba.mp3"
-    },
-    {
-      "key": "ko-KR:민준",
-      "text": "민준",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-7",
-        "b1-9",
-        "b1-13",
-        "b1-14",
-        "b1-21",
-        "b1-23",
-        "b1-24",
-        "b1-27",
-        "b1-29"
-      ],
-      "file": "6cd1d3ba619a4884e1f292c4.mp3"
-    },
-    {
-      "key": "ko-KR:박스",
-      "text": "박스",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35",
-        "b1-16"
-      ],
-      "file": "d16ad92534699c77c3b72895.mp3"
-    },
-    {
-      "key": "ko-KR:반지",
-      "text": "반지",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "a84ece841fe91fbb6a7a92a7.mp3"
-    },
-    {
-      "key": "ko-KR:선물",
-      "text": "선물",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "8f06ae3e378033d60e1d5613.mp3"
-    },
-    {
-      "key": "ko-KR:선편",
-      "text": "선편",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "22dc6a40af2910b8b559516e.mp3"
-    },
-    {
-      "key": "ko-KR:성격",
-      "text": "성격",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "e8be437237909d64255e77f1.mp3"
-    },
-    {
-      "key": "ko-KR:소포",
-      "text": "소포",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "94d36483457c0cfcc2bff550.mp3"
-    },
-    {
-      "key": "ko-KR:씨는",
-      "text": "씨는",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-1",
-        "b1-24",
-        "b1-33"
-      ],
-      "file": "e487c68c90603af9fe7444bf.mp3"
-    },
-    {
-      "key": "ko-KR:아까",
-      "text": "아까",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-12"
-      ],
-      "file": "9b3963ef0e31d95363dc9100.mp3"
-    },
-    {
-      "key": "ko-KR:아침",
-      "text": "아침",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11",
-        "b1-19",
+        "b1-36",
         "b1-22"
       ],
-      "file": "0492ac5279a75b44c9f43e66.mp3"
+      "file": "e9019a6aaa64d82084f02520.mp3"
     },
     {
-      "key": "ko-KR:앞에",
-      "text": "앞에",
+      "key": "ko-KR:냄새",
+      "text": "냄새",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35",
+        "b1-36"
+      ],
+      "file": "eb5d2736471d2cf5d9e99506.mp3"
+    },
+    {
+      "key": "ko-KR:다시",
+      "text": "다시",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "71a690014ff9e4e0c62884ee.mp3"
+    },
+    {
+      "key": "ko-KR:먼저",
+      "text": "먼저",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "d99363699a4c2c84835b8a5b.mp3"
+    },
+    {
+      "key": "ko-KR:봐요",
+      "text": "봐요",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36",
+        "l2-2",
+        "b1-20",
+        "b1-21",
+        "b1-23"
+      ],
+      "file": "cee129b2eae5d8915f945d13.mp3"
+    },
+    {
+      "key": "ko-KR:뵙다",
+      "text": "뵙다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "f7cb7d0bced1b6ba182df1cd.mp3"
+    },
+    {
+      "key": "ko-KR:성적",
+      "text": "성적",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "25992b63029f8f63f62ac9da.mp3"
+    },
+    {
+      "key": "ko-KR:시험",
+      "text": "시험",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36",
         "b1-20"
       ],
-      "file": "2caa8f3ff2cf409c2f73cd6a.mp3"
+      "file": "87b8b8969b3e066a2abc683c.mp3"
     },
     {
-      "key": "ko-KR:연습",
-      "text": "연습",
+      "key": "ko-KR:아주",
+      "text": "아주",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36",
+        "b1-4",
+        "b1-5",
+        "b1-33"
       ],
-      "file": "ef48ae7d457b5a9870d51dd1.mp3"
+      "file": "228b2a2e2eca02e4d7890951.mp3"
     },
     {
       "key": "ko-KR:올해",
@@ -339,93 +248,56 @@
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-11"
+        "b1-36",
+        "b1-11",
+        "b1-34"
       ],
       "file": "96dffc8a12974427ca5dba16.mp3"
     },
     {
-      "key": "ko-KR:용돈",
-      "text": "용돈",
+      "key": "ko-KR:전공",
+      "text": "전공",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "ad2b406bce9d6f6cae3e82b7.mp3"
+      "file": "40b3b7360238b83ec7b7ec82.mp3"
     },
     {
-      "key": "ko-KR:우표",
-      "text": "우표",
+      "key": "ko-KR:파티",
+      "text": "파티",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35",
-        "b1-15"
+        "b1-37"
       ],
-      "file": "35919655b52afe6dd4cc06c1.mp3"
+      "file": "6eb795e56f29d50b692a4f22.mp3"
     },
     {
-      "key": "ko-KR:있을",
-      "text": "있을",
+      "key": "ko-KR:한국",
+      "text": "한국",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37",
+        "b1-1",
+        "b1-3",
+        "b1-6",
+        "b1-9",
+        "b1-11",
+        "b1-12",
+        "b1-14",
+        "b1-17",
+        "b1-21",
+        "b1-24",
+        "b1-30",
+        "b1-31",
+        "b1-32",
+        "b1-33",
+        "travel-korean-essentials"
       ],
-      "file": "df3136dd1644f3e9a7fdef9e.mp3"
-    },
-    {
-      "key": "ko-KR:자주",
-      "text": "자주",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-32"
-      ],
-      "file": "64c16392a83868db7366c1d7.mp3"
-    },
-    {
-      "key": "ko-KR:작년",
-      "text": "작년",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11"
-      ],
-      "file": "a9e6c86333dfe6ddbb527d0d.mp3"
-    },
-    {
-      "key": "ko-KR:택배",
-      "text": "택배",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "cbe97447490cb80d1b6e5635.mp3"
-    },
-    {
-      "key": "ko-KR:편지",
-      "text": "편지",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "2c9d31ddf1ae6d18fcc8cd43.mp3"
-    },
-    {
-      "key": "ko-KR:하기",
-      "text": "하기",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "44657b0c1f93eed74166d6f6.mp3"
+      "file": "ad0a7f2998b05ca918d09ffd.mp3"
     },
     {
       "key": "ko-KR:해요",
@@ -433,46 +305,36 @@
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-35",
+        "b1-36",
         "b1-22",
         "b1-23",
         "b1-25",
         "b1-31",
-        "b1-33"
+        "b1-33",
+        "b1-34",
+        "b1-35"
       ],
       "file": "6141ab26d50f4b1a119f1e1d.mp3"
     },
     {
-      "key": "ko-KR:홍삼",
-      "text": "홍삼",
+      "key": "ko-KR:경제학",
+      "text": "경제학",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "ed9086a590f15dbed3e28711.mp3"
+      "file": "3fd6e0f90a8dff380cd2b179.mp3"
     },
     {
-      "key": "ko-KR:갈 때",
-      "text": "갈 때",
+      "key": "ko-KR:과장님",
+      "text": "과장님",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "66c45c30bc6773d24a15b102.mp3"
-    },
-    {
-      "key": "ko-KR:고맙다",
-      "text": "고맙다",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35",
-        "b1-24"
-      ],
-      "file": "e67520b02e5aebaa5ec19cfe.mp3"
+      "file": "7218ea8ac4630465bc49a58d.mp3"
     },
     {
       "key": "ko-KR:그래요",
@@ -480,15 +342,17 @@
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-35",
+        "b1-36",
+        "b1-37",
         "l2-5",
         "b1-22",
         "b1-23",
         "b1-25",
         "b1-28",
         "b1-31",
-        "b1-33"
+        "b1-33",
+        "b1-34",
+        "b1-35"
       ],
       "file": "103beec6027441b5e757149b.mp3"
     },
@@ -498,114 +362,132 @@
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-35",
+        "b1-36",
+        "b1-37",
         "b1-15",
         "b1-17",
-        "b1-21"
+        "b1-21",
+        "b1-34",
+        "b1-35"
       ],
       "file": "e2005c2832f697189b0c56d0.mp3"
     },
     {
-      "key": "ko-KR:근처에",
-      "text": "근처에",
+      "key": "ko-KR:나중에",
+      "text": "나중에",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35",
-        "b1-20",
-        "b1-22",
-        "b1-26"
+        "b1-36",
+        "b1-37",
+        "b1-22"
       ],
-      "file": "d1dfd9bc5207f6d22cf9467e.mp3"
+      "file": "8b7d85f6d197db3cc8f53bfe.mp3"
     },
     {
-      "key": "ko-KR:날마다",
-      "text": "날마다",
+      "key": "ko-KR:드시다",
+      "text": "드시다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "dca3b55842ee67de9646cd60.mp3"
+      "file": "cce3e081193929f74f9ca3ce.mp3"
     },
     {
-      "key": "ko-KR:다르다",
-      "text": "다르다",
+      "key": "ko-KR:디자인",
+      "text": "디자인",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
-      ],
-      "file": "ad47fbc249ad6d6e4ced1f00.mp3"
-    },
-    {
-      "key": "ko-KR:단어를",
-      "text": "단어를",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "dbfd2c4b1bc9b9c0388834c8.mp3"
-    },
-    {
-      "key": "ko-KR:밤마다",
-      "text": "밤마다",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "c74a8e8fc9b755f087e3ee5d.mp3"
-    },
-    {
-      "key": "ko-KR:보내다",
-      "text": "보내다",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35",
-        "b1-26"
-      ],
-      "file": "3b24a5254e7809419ecb5db2.mp3"
-    },
-    {
-      "key": "ko-KR:보내요",
-      "text": "보내요",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "b4d8af19c1b4fc6744f12876.mp3"
-    },
-    {
-      "key": "ko-KR:소포를",
-      "text": "소포를",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "00bc305196bf05a3f16a5980.mp3"
-    },
-    {
-      "key": "ko-KR:시간이",
-      "text": "시간이",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-7",
-        "b1-18",
-        "b1-22",
-        "b1-25",
-        "b1-26",
-        "b1-27",
+        "b1-37",
         "b1-31"
       ],
-      "file": "e93bcca60e148c06b655107d.mp3"
+      "file": "139a1bbbc5123ceee97af421.mp3"
+    },
+    {
+      "key": "ko-KR:뭐예요",
+      "text": "뭐예요",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37",
+        "b1-29",
+        "travel-korean-essentials"
+      ],
+      "file": "f36c74a29ab458ddf1a4c79b.mp3"
+    },
+    {
+      "key": "ko-KR:법학과",
+      "text": "법학과",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "0e5ab0bc84b9d755732f20ae.mp3"
+    },
+    {
+      "key": "ko-KR:보려고",
+      "text": "보려고",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "b8bc30d6897a1a19ae79150c.mp3"
+    },
+    {
+      "key": "ko-KR:봤어요",
+      "text": "봤어요",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "1003f2a84b04689935966426.mp3"
+    },
+    {
+      "key": "ko-KR:봤지만",
+      "text": "봤지만",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "93671a27d6d6e302fec4868d.mp3"
+    },
+    {
+      "key": "ko-KR:소설책",
+      "text": "소설책",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37",
+        "b1-5"
+      ],
+      "file": "a5d3ca7a5d6bb087a91c234d.mp3"
+    },
+    {
+      "key": "ko-KR:수학과",
+      "text": "수학과",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "7a4c0b6a75f6ecde27d735b9.mp3"
+    },
+    {
+      "key": "ko-KR:싶어요",
+      "text": "싶어요",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37",
+        "travel-korean-essentials"
+      ],
+      "file": "0c89417c3100679315621f66.mp3"
     },
     {
       "key": "ko-KR:아니요",
@@ -613,8 +495,7 @@
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-35",
+        "b1-37",
         "l2-5",
         "b1-1",
         "b1-2",
@@ -629,242 +510,113 @@
         "b1-30",
         "b1-31",
         "b1-32",
-        "b1-33"
+        "b1-33",
+        "b1-34",
+        "b1-35"
       ],
       "file": "117f097d2e3b2541933c1afb.mp3"
     },
     {
-      "key": "ko-KR:없어요",
-      "text": "없어요",
+      "key": "ko-KR:열심히",
+      "text": "열심히",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35",
-        "l2-6",
-        "b1-20",
-        "b1-21",
-        "b1-23",
-        "b1-30"
+        "b1-36",
+        "b1-24"
       ],
-      "file": "ea3986b976536ce50022b679.mp3"
+      "file": "a6c3e45901fa1238ba796ed6.mp3"
     },
     {
-      "key": "ko-KR:연습을",
-      "text": "연습을",
+      "key": "ko-KR:의학과",
+      "text": "의학과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "46684261175889604d682281.mp3"
+      "file": "b9cc3aa4da9efc36ed4f7717.mp3"
     },
     {
-      "key": "ko-KR:외우고",
-      "text": "외우고",
+      "key": "ko-KR:작년에",
+      "text": "작년에",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "7202d1a8c1472ee793deb7de.mp3"
+      "file": "7da3e2262828d0250ca806bc.mp3"
     },
     {
-      "key": "ko-KR:외우다",
-      "text": "외우다",
+      "key": "ko-KR:전공이",
+      "text": "전공이",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "ee1fb7ae9141dfc37d1e916c.mp3"
+      "file": "2e4e51f4261ea5605925588d.mp3"
     },
     {
-      "key": "ko-KR:우체국",
-      "text": "우체국",
+      "key": "ko-KR:하와이",
+      "text": "하와이",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "8a2a3f0439453eb9864de4cc.mp3"
+      "file": "2a469113015d3d716ae6a7f0.mp3"
     },
     {
-      "key": "ko-KR:우체부",
-      "text": "우체부",
+      "key": "ko-KR:화학과",
+      "text": "화학과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "b137fea3e1fcf36bfbfa2321.mp3"
+      "file": "a4ca79a267ef25900233a061.mp3"
     },
     {
-      "key": "ko-KR:우체통",
-      "text": "우체통",
+      "key": "ko-KR:경영학과",
+      "text": "경영학과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "7fde329f08bc2a69720a7aff.mp3"
+      "file": "8d1348d7498bd9593d2166c2.mp3"
     },
     {
-      "key": "ko-KR:운동화",
-      "text": "운동화",
+      "key": "ko-KR:경제학과",
+      "text": "경제학과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "24b2d4a5cf83d9cec061d52c.mp3"
+      "file": "d4c10d16a2722d1a37396b4a.mp3"
     },
     {
-      "key": "ko-KR:이따가",
-      "text": "이따가",
+      "key": "ko-KR:경제학을",
+      "text": "경제학을",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "l2-2"
+        "b1-37"
       ],
-      "file": "9bc0286979d4e114bb17e391.mp3"
+      "file": "99abff9180a37a967a933724.mp3"
     },
     {
-      "key": "ko-KR:이렇게",
-      "text": "이렇게",
+      "key": "ko-KR:공부하고",
+      "text": "공부하고",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-9"
+        "b1-37",
+        "b1-31"
       ],
-      "file": "d80b6ea1e24e7072a6850603.mp3"
-    },
-    {
-      "key": "ko-KR:있어요",
-      "text": "있어요",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35",
-        "b1-20",
-        "b1-21",
-        "b1-22",
-        "b1-23",
-        "b1-25",
-        "b1-26",
-        "b1-30",
-        "b1-32",
-        "b1-33",
-        "travel-korean-essentials"
-      ],
-      "file": "10204253e0eb4803814688fa.mp3"
-    },
-    {
-      "key": "ko-KR:잘해요",
-      "text": "잘해요",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-33"
-      ],
-      "file": "5c4213679669a3ec8f8e1737.mp3"
-    },
-    {
-      "key": "ko-KR:지난달",
-      "text": "지난달",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "ddc63c1e4c9af00ed2daf1c1.mp3"
-    },
-    {
-      "key": "ko-KR:지난주",
-      "text": "지난주",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11",
-        "b1-18"
-      ],
-      "file": "99d1617ed88e1c2951e54fa3.mp3"
-    },
-    {
-      "key": "ko-KR:지하철",
-      "text": "지하철",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35",
-        "b1-21",
-        "travel-korean-essentials"
-      ],
-      "file": "c1d2f16ae1d21c62ca2cb018.mp3"
-    },
-    {
-      "key": "ko-KR:청첩장",
-      "text": "청첩장",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "95788130260f38979c118930.mp3"
-    },
-    {
-      "key": "ko-KR:편의점",
-      "text": "편의점",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35",
-        "l2-5"
-      ],
-      "file": "69ff1fb560bfe4c76620ccff.mp3"
-    },
-    {
-      "key": "ko-KR:항공편",
-      "text": "항공편",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "4bc1f7706bbd6f5c264f18e8.mp3"
-    },
-    {
-      "key": "ko-KR:가족에게",
-      "text": "가족에게",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "92b668ef49a583e63297e38c.mp3"
-    },
-    {
-      "key": "ko-KR:고마워요",
-      "text": "고마워요",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "b24d3b21b4846d122c044e1a.mp3"
-    },
-    {
-      "key": "ko-KR:고백하다",
-      "text": "고백하다",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "a3ba921b66c305b8b21d9cd1.mp3"
+      "file": "9cdc1d7c2c01c3bddb80bf28.mp3"
     },
     {
       "key": "ko-KR:공부해요",
@@ -872,1267 +624,1215 @@
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
+        "b1-37",
         "b1-20",
         "b1-22",
         "b1-24",
-        "b1-31"
+        "b1-31",
+        "b1-34"
       ],
       "file": "88b459eecd01c3b0ba442f7a.mp3"
     },
     {
-      "key": "ko-KR:그렇지만",
-      "text": "그렇지만",
+      "key": "ko-KR:교육학과",
+      "text": "교육학과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35",
-        "b1-6",
-        "b1-13",
-        "b1-30",
+        "b1-37"
+      ],
+      "file": "38fab2ceb0bce9a548b3bb70.mp3"
+    },
+    {
+      "key": "ko-KR:디자인을",
+      "text": "디자인을",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37",
         "b1-31"
       ],
-      "file": "25fb7494652bc41ab1b0a725.mp3"
+      "file": "8002ce508a5eea49dce2dfdc.mp3"
     },
     {
-      "key": "ko-KR:근처에는",
-      "text": "근처에는",
+      "key": "ko-KR:못했어요",
+      "text": "못했어요",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36",
+        "b1-31"
       ],
-      "file": "464be4ab7e5e49b45bdb2c1b.mp3"
+      "file": "bb25dabaef5676c1fff2151d.mp3"
     },
     {
-      "key": "ko-KR:나라마다",
-      "text": "나라마다",
+      "key": "ko-KR:물리학과",
+      "text": "물리학과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "41d8049223da8f4d18436268.mp3"
+      "file": "80ed191c03e0d964ef05b1be.mp3"
     },
     {
-      "key": "ko-KR:다음 달",
-      "text": "다음 달",
+      "key": "ko-KR:체육학과",
+      "text": "체육학과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "7c8797adc8fc959384d62836.mp3"
+      "file": "d0d92e376f116a9222af08da.mp3"
     },
     {
-      "key": "ko-KR:다음 주",
-      "text": "다음 주",
+      "key": "ko-KR:통과하다",
+      "text": "통과하다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-18"
+        "b1-36"
       ],
-      "file": "e379041947b475afb55ff061.mp3"
+      "file": "77ce8eb2f61bbd65b0b19b80.mp3"
     },
     {
-      "key": "ko-KR:동생한테",
-      "text": "동생한테",
+      "key": "ko-KR:통과하지",
+      "text": "통과하지",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "e7a9494c41120fbc4ae02151.mp3"
+      "file": "3af5cbdc329f39327f8ab5d0.mp3"
     },
     {
-      "key": "ko-KR:등기우편",
-      "text": "등기우편",
+      "key": "ko-KR:피곤하다",
+      "text": "피곤하다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36",
+        "b1-9"
       ],
-      "file": "1831286d405a142955bb887b.mp3"
+      "file": "2c27f74144c96c6b47ac7b95.mp3"
     },
     {
-      "key": "ko-KR:먹을 때",
-      "text": "먹을 때",
+      "key": "ko-KR:한국에서",
+      "text": "한국에서",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37",
+        "b1-31"
       ],
-      "file": "f62375f57360ecb8875299a5.mp3"
+      "file": "f515946b641ad9a365523ab9.mp3"
     },
     {
-      "key": "ko-KR:민준에게",
-      "text": "민준에게",
+      "key": "ko-KR:가겠습니다",
+      "text": "가겠습니다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "787e159a85460e5f7b1d66bb.mp3"
+      "file": "ef683899316e203abf3f601a.mp3"
     },
     {
-      "key": "ko-KR:보내려고",
-      "text": "보내려고",
+      "key": "ko-KR:공부하세요",
+      "text": "공부하세요",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "752342e7c9e777882712dd75.mp3"
+      "file": "6b137f726bef6c4be9a827c0.mp3"
     },
     {
-      "key": "ko-KR:사람마다",
-      "text": "사람마다",
+      "key": "ko-KR:공부했어요",
+      "text": "공부했어요",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "ada435a16de8fa0504e09b9b.mp3"
+      "file": "4f177a293b3836515ca98437.mp3"
     },
     {
-      "key": "ko-KR:아침마다",
-      "text": "아침마다",
+      "key": "ko-KR:맛있겠어요",
+      "text": "맛있겠어요",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "fe6a50eb8d162ca1e8920d63.mp3"
+      "file": "d5671e46540049a4f53a88d6.mp3"
     },
     {
-      "key": "ko-KR:언니에게",
-      "text": "언니에게",
+      "key": "ko-KR:먹겠습니다",
+      "text": "먹겠습니다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "4453f111157de29ffc2c9a60.mp3"
+      "file": "0bc2ef7effde3d15326a5e9a.mp3"
     },
     {
-      "key": "ko-KR:오빠에게",
-      "text": "오빠에게",
+      "key": "ko-KR:먹고 싶다",
+      "text": "먹고 싶다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "4881725b636a586f3fb04ab6.mp3"
+      "file": "6bdfbbae52e8339e2bef22ea.mp3"
     },
     {
-      "key": "ko-KR:우체국이",
-      "text": "우체국이",
+      "key": "ko-KR:뵙겠습니다",
+      "text": "뵙겠습니다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "a24b68644dcd8a62e88132ce.mp3"
+      "file": "0064264dcaa372607f8c2d47.mp3"
     },
     {
-      "key": "ko-KR:우편봉투",
-      "text": "우편봉투",
+      "key": "ko-KR:아프겠어요",
+      "text": "아프겠어요",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "7a5d9d92b07c820a7398f647.mp3"
+      "file": "9e75f0854d9b8e4daa5b9b06.mp3"
     },
     {
-      "key": "ko-KR:이번 달",
-      "text": "이번 달",
+      "key": "ko-KR:영어영문과",
+      "text": "영어영문과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "a966e9f7345548b342d61196.mp3"
+      "file": "06614e4fa2fc53113a644004.mp3"
     },
     {
-      "key": "ko-KR:이번 주",
-      "text": "이번 주",
+      "key": "ko-KR:오겠습니다",
+      "text": "오겠습니다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
-        "b1-18"
+        "b1-36"
       ],
-      "file": "cfdac0cc49ca64f4afe8b7e4.mp3"
+      "file": "98dfef26c3e03a2190eccc9a.mp3"
     },
     {
-      "key": "ko-KR:일반우편",
-      "text": "일반우편",
+      "key": "ko-KR:읽고 싶다",
+      "text": "읽고 싶다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "f44d4692031bff61d8245a12.mp3"
+      "file": "915861c8f2851d1f2fda05a5.mp3"
     },
     {
-      "key": "ko-KR:읽을 때",
-      "text": "읽을 때",
+      "key": "ko-KR:좋겠습니다",
+      "text": "좋겠습니다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "0fd094bba8ee201e2b8e654b.mp3"
+      "file": "995d70a5277028de09adeccc.mp3"
     },
     {
-      "key": "ko-KR:입을 때",
-      "text": "입을 때",
+      "key": "ko-KR:중어중문과",
+      "text": "중어중문과",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "0e5b51421b8f15637175b04c.mp3"
+      "file": "49519ced81e06ab55bb867a0.mp3"
     },
     {
-      "key": "ko-KR:조카한테",
-      "text": "조카한테",
+      "key": "ko-KR:공부하겠어요",
+      "text": "공부하겠어요",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "ff23b31cddc157849e27ebfe.mp3"
+      "file": "20bf7b3850abb1e244d563b3.mp3"
     },
     {
-      "key": "ko-KR:중국어를",
-      "text": "중국어를",
+      "key": "ko-KR:사귀고 싶다",
+      "text": "사귀고 싶다",
       "lang": "ko-KR",
       "priority": 0,
       "lessons": [
-        "b1-34",
+        "b1-37"
+      ],
+      "file": "2400f57d6ff05483c3a79892.mp3"
+    },
+    {
+      "key": "ko-KR:시험을 보다",
+      "text": "시험을 보다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "b6f04d3fa46b597ba328b1f7.mp3"
+    },
+    {
+      "key": "ko-KR:고백하고 싶다",
+      "text": "고백하고 싶다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "ab1bf14f5cb3e0f39320f767.mp3"
+    },
+    {
+      "key": "ko-KR:공부하겠습니다",
+      "text": "공부하겠습니다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "fe78d72632964b74c97cdcbc.mp3"
+    },
+    {
+      "key": "ko-KR:다녀오겠습니다",
+      "text": "다녀오겠습니다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "4605fd737ac7a856639870ae.mp3"
+    },
+    {
+      "key": "ko-KR:쓸고 싶어하다",
+      "text": "쓸고 싶어하다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "e4d4d70be2e2c7ef7bd26503.mp3"
+    },
+    {
+      "key": "ko-KR:잘 먹겠습니다",
+      "text": "잘 먹겠습니다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "9bb16ba432427c1b678cfc0e.mp3"
+    },
+    {
+      "key": "ko-KR:컴퓨터 공학과",
+      "text": "컴퓨터 공학과",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "f1a7e6d80c4748d94f8cb923.mp3"
+    },
+    {
+      "key": "ko-KR:피곤하겠습니다",
+      "text": "피곤하겠습니다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "808a9e4368cc81cfa951f946.mp3"
+    },
+    {
+      "key": "ko-KR:한국어능력시험",
+      "text": "한국어능력시험",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "5b8620acabf1ad0da170dff0.mp3"
+    },
+    {
+      "key": "ko-KR:헤어지고 싶다",
+      "text": "헤어지고 싶다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "f4ea1da76e5c5d0efcf1ef0c.mp3"
+    },
+    {
+      "key": "ko-KR:보내고 싶어하다",
+      "text": "보내고 싶어하다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "bcde8af33eaf672a942a9801.mp3"
+    },
+    {
+      "key": "ko-KR:처음 뵙겠습니다",
+      "text": "처음 뵙겠습니다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36",
+        "b1-1"
+      ],
+      "file": "7967a1c69b1e7b1806d844fd.mp3"
+    },
+    {
+      "key": "ko-KR:춤추고 싶어하다",
+      "text": "춤추고 싶어하다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "5e81f1865a3adb7a2f8d4069.mp3"
+    },
+    {
+      "key": "ko-KR:한국어능력시험을",
+      "text": "한국어능력시험을",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "1e25b0c1e2a5daee9b63cdca.mp3"
+    },
+    {
+      "key": "ko-KR:토론하고 싶어하다",
+      "text": "토론하고 싶어하다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "219933f324530c459eb3255e.mp3"
+    },
+    {
+      "key": "ko-KR:말씀 좀 묻겠습니다",
+      "text": "말씀 좀 묻겠습니다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "cdf4aab534c985a41ddcf4cc.mp3"
+    },
+    {
+      "key": "ko-KR:먼저 실례하겠습니다",
+      "text": "먼저 실례하겠습니다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "6434778dc2ce3d6339d5b6dc.mp3"
+    },
+    {
+      "key": "ko-KR:열심히 공부하세요.",
+      "text": "열심히 공부하세요.",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "9393bc6a7da1fb459a1afbbe.mp3"
+    },
+    {
+      "key": "ko-KR:열심히 공부하겠어요.",
+      "text": "열심히 공부하겠어요.",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "6a307211c52aa61238eb8d0d.mp3"
+    },
+    {
+      "key": "ko-KR:노래를 부르고 싶어하다",
+      "text": "노래를 부르고 싶어하다",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "0447de7f2787ff3ef722bbe6.mp3"
+    },
+    {
+      "key": "ko-KR:전 경제학을 공부했어요.",
+      "text": "전 경제학을 공부했어요.",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "80a0af92a45795747c7c004e.mp3"
+    },
+    {
+      "key": "ko-KR:관우 씨, 전공이 뭐예요?",
+      "text": "관우 씨, 전공이 뭐예요?",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "107bf5233f2735e735c07b45.mp3"
+    },
+    {
+      "key": "ko-KR:그래요? 그러면 올해 다시 봐요?",
+      "text": "그래요? 그러면 올해 다시 봐요?",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "f02f509f57160ac24a5ca84b.mp3"
+    },
+    {
+      "key": "ko-KR:관우 씨, 한국어능력시험을 봤어요?",
+      "text": "관우 씨, 한국어능력시험을 봤어요?",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "107155c8e38d415feac73f65.mp3"
+    },
+    {
+      "key": "ko-KR:한국에서 디자인을 공부하고 싶어요.",
+      "text": "한국에서 디자인을 공부하고 싶어요.",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "a72ed845a3e1eb285b854183.mp3"
+    },
+    {
+      "key": "ko-KR:아니요, 한국에서 디자인을 공부하고 싶어요.",
+      "text": "아니요, 한국에서 디자인을 공부하고 싶어요.",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "0b70a254a971d5073a0520f4.mp3"
+    },
+    {
+      "key": "ko-KR:네, 다시 보려고 해요. 열심히 공부하겠어요.",
+      "text": "네, 다시 보려고 해요. 열심히 공부하겠어요.",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "3688e2fd6b83c7d987f5b162.mp3"
+    },
+    {
+      "key": "ko-KR:네, 작년에 한 번 봤지만 통과하지 못했어요.",
+      "text": "네, 작년에 한 번 봤지만 통과하지 못했어요.",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "e092070f874d7b4ceb4df127.mp3"
+    },
+    {
+      "key": "ko-KR:그래요? 그러면 나중에 한국 가면 계속 경제학을 공부해요?",
+      "text": "그래요? 그러면 나중에 한국 가면 계속 경제학을 공부해요?",
+      "lang": "ko-KR",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "c80fa16e1e29e4ec9f0be509.mp3"
+    },
+    {
+      "key": "zh-TW:先",
+      "text": "先",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "18299510f4e2d982d86cb004.mp3"
+    },
+    {
+      "key": "zh-TW:主修",
+      "text": "主修",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "65efca725755c46ec8aaf357.mp3"
+    },
+    {
+      "key": "zh-TW:之後",
+      "text": "之後",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "4968077bbcc141368a8dd322.mp3"
+    },
+    {
+      "key": "zh-TW:心情",
+      "text": "心情",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36",
+        "b1-22"
+      ],
+      "file": "7dd9f2e6545c3a9bcf505919.mp3"
+    },
+    {
+      "key": "zh-TW:想吃",
+      "text": "想吃",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "bdca22aa785415d2192c964f.mp3"
+    },
+    {
+      "key": "zh-TW:想讀",
+      "text": "想讀",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "710c4aee517b580d58420ba1.mp3"
+    },
+    {
+      "key": "zh-TW:成績",
+      "text": "成績",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "bf3f6455742eed7eaae317f3.mp3"
+    },
+    {
+      "key": "zh-TW:氣味",
+      "text": "氣味",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "d1712fa12bb52e8a94a66c3d.mp3"
+    },
+    {
+      "key": "zh-TW:派對",
+      "text": "派對",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "5d14551a7caa0042818b8f99.mp3"
+    },
+    {
+      "key": "zh-TW:疲累",
+      "text": "疲累",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "f6ba7cd5801c68f68d225204.mp3"
+    },
+    {
+      "key": "zh-TW:考試",
+      "text": "考試",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36",
+        "b1-20"
+      ],
+      "file": "b64235f8e23c4f3c9a46662b.mp3"
+    },
+    {
+      "key": "zh-TW:設計",
+      "text": "設計",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-37",
+        "b1-31"
+      ],
+      "file": "b7054d2c8f8406a0cd5e8791.mp3"
+    },
+    {
+      "key": "zh-TW:課長",
+      "text": "課長",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-37"
+      ],
+      "file": "ccf064d5fa6184eeb3ff3e87.mp3"
+    },
+    {
+      "key": "zh-TW:通過",
+      "text": "通過",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36"
+      ],
+      "file": "b834bb17fe2e6d90180287f4.mp3"
+    },
+    {
+      "key": "zh-TW:非常",
+      "text": "非常",
+      "lang": "zh-TW",
+      "priority": 0,
+      "lessons": [
+        "b1-36",
         "b1-33"
       ],
-      "file": "60976b9dd0f0c471cdc7221e.mp3"
+      "file": "9fc4793f1e77fc5019a24f58.mp3"
     },
     {
-      "key": "ko-KR:친구에게",
-      "text": "친구에게",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "92c898fa247337ec9cbe7da9.mp3"
-    },
-    {
-      "key": "ko-KR:친구한테",
-      "text": "친구한테",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "58cbbe15690b0dbf69f39c0f.mp3"
-    },
-    {
-      "key": "ko-KR:필요하다",
-      "text": "필요하다",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "34f9756f8a359993096b09e6.mp3"
-    },
-    {
-      "key": "ko-KR:한국어를",
-      "text": "한국어를",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-9",
-        "b1-22",
-        "b1-28",
-        "b1-31",
-        "b1-33",
-        "travel-korean-essentials"
-      ],
-      "file": "dc8c5d4757b190b436f4556f.mp3"
-    },
-    {
-      "key": "ko-KR:후배한테",
-      "text": "후배한테",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "dc2eb5f4f710db20af8c47cd.mp3"
-    },
-    {
-      "key": "ko-KR:공부할 때",
-      "text": "공부할 때",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "b9213107487160c009159233.mp3"
-    },
-    {
-      "key": "ko-KR:공부합니까",
-      "text": "공부합니까",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "5337adbbc1f212b14f75eb0c.mp3"
-    },
-    {
-      "key": "ko-KR:때문이에요",
-      "text": "때문이에요",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "f278c73530b667cb116b5b40.mp3"
-    },
-    {
-      "key": "ko-KR:얼마 전에",
-      "text": "얼마 전에",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "1b5148a3a9753dbe18bde77d.mp3"
-    },
-    {
-      "key": "ko-KR:얼마 후에",
-      "text": "얼마 후에",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "36424009586b03213ea41a37.mp3"
-    },
-    {
-      "key": "ko-KR:가르쳐 주다",
-      "text": "가르쳐 주다",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "059ab7f2f0b4050f26756352.mp3"
-    },
-    {
-      "key": "ko-KR:그래요? 고마워요.",
-      "text": "그래요? 고마워요.",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "ea7da50aa59f9ec30c2778ce.mp3"
-    },
-    {
-      "key": "ko-KR:아니요, 가끔 해요.",
-      "text": "아니요, 가끔 해요.",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "3fab00f1dc7051b9e357de6f.mp3"
-    },
-    {
-      "key": "ko-KR:날마다 한국어를 공부합니까?",
-      "text": "날마다 한국어를 공부합니까?",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "0d5d7b402c645dc5e6f0734e.mp3"
-    },
-    {
-      "key": "ko-KR:이 근처에는 우체국이 있어요?",
-      "text": "이 근처에는 우체국이 있어요?",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "0f886ae8d82ee0434c9c433b.mp3"
-    },
-    {
-      "key": "ko-KR:가족에게 소포를 보내려고 합니다.",
-      "text": "가족에게 소포를 보내려고 합니다.",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "d040a345bba2c7abfd8c5e59.mp3"
-    },
-    {
-      "key": "ko-KR:그래요? 그러면 왜 이렇게 잘해요?",
-      "text": "그래요? 그러면 왜 이렇게 잘해요?",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "3fd1d579e42c4a55ef543674.mp3"
-    },
-    {
-      "key": "ko-KR:아니요, 시간이 있을 때만 공부해요.",
-      "text": "아니요, 시간이 있을 때만 공부해요.",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "7b697deaa7a98d4bdf0e32b0.mp3"
-    },
-    {
-      "key": "ko-KR:관우 씨, 날마다 한국어를 공부합니까?",
-      "text": "관우 씨, 날마다 한국어를 공부합니까?",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "bea8adc9c1232405feb63cc6.mp3"
-    },
-    {
-      "key": "ko-KR:아니요. 가족에게 소포를 보내려고 해요.",
-      "text": "아니요. 가족에게 소포를 보내려고 해요.",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "734aec870bfe959c9eaedc0e.mp3"
-    },
-    {
-      "key": "ko-KR:그러면 지하철 역 근처에 우체국이 있어요.",
-      "text": "그러면 지하철 역 근처에 우체국이 있어요.",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "f28b60912f872fb097378724.mp3"
-    },
-    {
-      "key": "ko-KR:우체국 없어요. 그렇지만 편의점 앞에 우체통 있어요. 편지 보내요?",
-      "text": "우체국 없어요. 그렇지만 편의점 앞에 우체통 있어요. 편지 보내요?",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "735896a61e4a2d092f761f62.mp3"
-    },
-    {
-      "key": "ko-KR:단어를 많이 외우고 연습을 많이 하기 때문이에요. 민준 씨는 날마다 중국어를 공부해요?",
-      "text": "단어를 많이 외우고 연습을 많이 하기 때문이에요. 민준 씨는 날마다 중국어를 공부해요?",
-      "lang": "ko-KR",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "33345e24125042179b8abdf1.mp3"
-    },
-    {
-      "key": "zh-TW:信",
-      "text": "信",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "0008bc5e3d15d4bb7a9206f9.mp3"
-    },
-    {
-      "key": "zh-TW:上週",
-      "text": "上週",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11"
-      ],
-      "file": "964d10947e8de63f47b3189d.mp3"
-    },
-    {
-      "key": "zh-TW:下週",
-      "text": "下週",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11"
-      ],
-      "file": "afe79420890bf18c8ad8e987.mp3"
-    },
-    {
-      "key": "zh-TW:不同",
-      "text": "不同",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "30c0ea9c1f4e96f25834ec9a.mp3"
-    },
-    {
-      "key": "zh-TW:今年",
-      "text": "今年",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11"
-      ],
-      "file": "ac6eb0362daa718268a5eff7.mp3"
-    },
-    {
-      "key": "zh-TW:信封",
-      "text": "信封",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "6f9730416248ea3480244815.mp3"
-    },
-    {
-      "key": "zh-TW:個性",
-      "text": "個性",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "e00450682b809a5b409eb625.mp3"
-    },
-    {
-      "key": "zh-TW:偶爾",
-      "text": "偶爾",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "0be516c8f1dec47a2ded1c03.mp3"
-    },
-    {
-      "key": "zh-TW:剛剛",
-      "text": "剛剛",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "61a27b77f4feac768baf332d.mp3"
-    },
-    {
-      "key": "zh-TW:包裹",
-      "text": "包裹",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "b1428c5add9254b8780ae08d.mp3"
-    },
-    {
-      "key": "zh-TW:去年",
-      "text": "去年",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11"
-      ],
-      "file": "ba0539240093cf010f2da429.mp3"
-    },
-    {
-      "key": "zh-TW:告白",
-      "text": "告白",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "35bb5f71cad3ab2891565a8e.mp3"
-    },
-    {
-      "key": "zh-TW:喜帖",
-      "text": "喜帖",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "3c62d13d619ff1c55035f657.mp3"
-    },
-    {
-      "key": "zh-TW:單字",
-      "text": "單字",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "d2864db21ca1b7fbfd3194a9.mp3"
-    },
-    {
-      "key": "zh-TW:國家",
-      "text": "國家",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-4"
-      ],
-      "file": "7f2da50c4afe71c14427f65e.mp3"
-    },
-    {
-      "key": "zh-TW:夜晚",
-      "text": "夜晚",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "e270f30d86eed311f117c53c.mp3"
-    },
-    {
-      "key": "zh-TW:宅配",
-      "text": "宅配",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "687f6f7c1dc461af6ad5b86d.mp3"
-    },
-    {
-      "key": "zh-TW:家人",
-      "text": "家人",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "68263f7f480a4553d734bad3.mp3"
-    },
-    {
-      "key": "zh-TW:寄送",
-      "text": "寄送",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35",
-        "b1-26"
-      ],
-      "file": "67d9ea27ac1fe2b0917b8cc5.mp3"
-    },
-    {
-      "key": "zh-TW:感謝",
-      "text": "感謝",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "50d95f45d9c12c2a83795b70.mp3"
-    },
-    {
-      "key": "zh-TW:戒指",
-      "text": "戒指",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "0fb5ed46f8d19024149761da.mp3"
-    },
-    {
-      "key": "zh-TW:教導",
-      "text": "教導",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-35"
-      ],
-      "file": "c2e8f28d58435a1346cdc7fc.mp3"
-    },
-    {
-      "key": "zh-TW:文化",
-      "text": "文化",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34"
-      ],
-      "file": "2596a1395f3f862859def06e.mp3"
-    },
-    {
-      "key": "zh-TW:早上",
-      "text": "早上",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11",
-        "b1-19"
-      ],
-      "file": "d2a23a0154a4070d5a4b9e8f.mp3"
-    },
-    {
-      "key": "zh-TW:明年",
-      "text": "明年",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-11"
-      ],
-      "file": "11e743a0311d89fbf709b2ba.mp3"
-    },
-    {
-      "key": "zh-TW:每天",
-      "text": "每天",
-      "lang": "zh-TW",
-      "priority": 0,
-      "lessons": [
-        "b1-34",
-        "b1-24"
-      ],
-      "file": "5ce67e0bf4850530be322678.mp3"
-    },
-    {
-      "key": "zh-TW:每晚",
-      "text": "每晚",
+      "key": "zh-TW:中文系",
+      "text": "中文系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "b367deb646ea91cc923fdbcc.mp3"
+      "file": "cba269cc2b7d1ee2486f59cd.mp3"
     },
     {
-      "key": "zh-TW:皮鞋",
-      "text": "皮鞋",
+      "key": "zh-TW:企管系",
+      "text": "企管系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "6062b86d68e2f32e9b6ec617.mp3"
+      "file": "5b30fa0572a5ff8be4ba4174.mp3"
     },
     {
-      "key": "zh-TW:禮物",
-      "text": "禮物",
+      "key": "zh-TW:努力地",
+      "text": "努力地",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "69ebc8efc5073903621df857.mp3"
+      "file": "baea67b85785e72fcf7068d1.mp3"
     },
     {
-      "key": "zh-TW:空運",
-      "text": "空運",
+      "key": "zh-TW:化學系",
+      "text": "化學系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "90802daa153f6146e7a2155c.mp3"
+      "file": "06fff561542f0a641f9b1c8a.mp3"
     },
     {
-      "key": "zh-TW:箱子",
-      "text": "箱子",
+      "key": "zh-TW:夏威夷",
+      "text": "夏威夷",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "861948bc84bdc070136ce10e.mp3"
+      "file": "1023ff77c18d804da0c30290.mp3"
     },
     {
-      "key": "zh-TW:紅蔘",
-      "text": "紅蔘",
+      "key": "zh-TW:小說書",
+      "text": "小說書",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37",
+        "b1-5"
       ],
-      "file": "093af71f3eeb0b8c460da6ce.mp3"
+      "file": "e939d2cabb2062be7c282550.mp3"
     },
     {
-      "key": "zh-TW:經常",
-      "text": "經常",
+      "key": "zh-TW:想交往",
+      "text": "想交往",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "d6149e0c693e1b4b4ce6c500.mp3"
+      "file": "296ecbf66d122b98c84860aa.mp3"
     },
     {
-      "key": "zh-TW:練習",
-      "text": "練習",
+      "key": "zh-TW:想分手",
+      "text": "想分手",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "dd933d6adeb613b726d73683.mp3"
+      "file": "f7caa40458f89c33a8bc997a.mp3"
     },
     {
-      "key": "zh-TW:背誦",
-      "text": "背誦",
+      "key": "zh-TW:想告白",
+      "text": "想告白",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "260fafa29019ce66427a2f9c.mp3"
+      "file": "6d55414a66ba505b73f2b69b.mp3"
     },
     {
-      "key": "zh-TW:船運",
-      "text": "船運",
+      "key": "zh-TW:想唱歌",
+      "text": "想唱歌",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "d4473685073c153a6bf30ca8.mp3"
+      "file": "03d5c67ccb2eb4b6b0b643ae.mp3"
     },
     {
-      "key": "zh-TW:這週",
-      "text": "這週",
+      "key": "zh-TW:想打掃",
+      "text": "想打掃",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "b88d40e6b13ea4cba7968259.mp3"
+      "file": "a76d42e340b530c559fb3209.mp3"
     },
     {
-      "key": "zh-TW:郵局",
-      "text": "郵局",
+      "key": "zh-TW:想討論",
+      "text": "想討論",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "512f810f8fff4a7a71ec6a71.mp3"
+      "file": "91e4b7428f9584660da7f4b4.mp3"
     },
     {
-      "key": "zh-TW:郵差",
-      "text": "郵差",
+      "key": "zh-TW:想跳舞",
+      "text": "想跳舞",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "c1656ed86b22ed0b94695c15.mp3"
+      "file": "b12c406572b1414a1d348934.mp3"
     },
     {
-      "key": "zh-TW:郵票",
-      "text": "郵票",
+      "key": "zh-TW:我會來",
+      "text": "我會來",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35",
-        "b1-15"
+        "b1-36"
       ],
-      "file": "9456879de3ed69904117b916.mp3"
+      "file": "41785ac5b51b71a470437fda.mp3"
     },
     {
-      "key": "zh-TW:郵筒",
-      "text": "郵筒",
+      "key": "zh-TW:我會去",
+      "text": "我會去",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "71d470414f81de52de9f997a.mp3"
+      "file": "672493c3ffcf6ff93f5b366c.mp3"
     },
     {
-      "key": "zh-TW:需要",
-      "text": "需要",
+      "key": "zh-TW:我要吃",
+      "text": "我要吃",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "cb329a4f30b5ab44e68ba323.mp3"
+      "file": "52b527302f6ba6bf309472d6.mp3"
     },
     {
-      "key": "zh-TW:上個月",
-      "text": "上個月",
+      "key": "zh-TW:教育系",
+      "text": "教育系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "cbf0d032c9ee3e8e5b72a808.mp3"
+      "file": "e5832d90a8d459db9888f89e.mp3"
     },
     {
-      "key": "zh-TW:下個月",
-      "text": "下個月",
+      "key": "zh-TW:數學系",
+      "text": "數學系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "6912f0c08f888c5d236348ef.mp3"
+      "file": "ff7881bcfa0702903c311e41.mp3"
     },
     {
-      "key": "zh-TW:每個人",
-      "text": "每個人",
+      "key": "zh-TW:法律系",
+      "text": "法律系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "c1873acde2f5062baa44cd8f.mp3"
+      "file": "08b244132769345073bb6072.mp3"
     },
     {
-      "key": "zh-TW:等一下",
-      "text": "等一下",
+      "key": "zh-TW:物理系",
+      "text": "物理系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "054019acc0e8d32224e5cf06.mp3"
+      "file": "7761f494ba186112d726ceff.mp3"
     },
     {
-      "key": "zh-TW:給敏俊",
-      "text": "給敏俊",
+      "key": "zh-TW:經濟學",
+      "text": "經濟學",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "f14df1eba9b089884c3ab716.mp3"
+      "file": "17fce9bdf1f0852042e7f4d2.mp3"
     },
     {
-      "key": "zh-TW:給朋友",
-      "text": "給朋友",
+      "key": "zh-TW:經濟系",
+      "text": "經濟系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "83dc2cb2cabd6dcdec01b20d.mp3"
+      "file": "17726f447a8821eebe982494.mp3"
     },
     {
-      "key": "zh-TW:這個月",
-      "text": "這個月",
+      "key": "zh-TW:英文系",
+      "text": "英文系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "601390b26c7e30f82df492ab.mp3"
+      "file": "9e1bb73b98deb90d0a6960e2.mp3"
     },
     {
-      "key": "zh-TW:運動鞋",
-      "text": "運動鞋",
+      "key": "zh-TW:資工系",
+      "text": "資工系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "78e547c566e169c8d894db3c.mp3"
+      "file": "03b93bd4f63607e13aac34b1.mp3"
     },
     {
-      "key": "zh-TW:零用錢",
-      "text": "零用錢",
+      "key": "zh-TW:醫學系",
+      "text": "醫學系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "dc29eddeb7ee83e31cb84fa9.mp3"
+      "file": "ce963bdc06fa5ddfd1710489.mp3"
     },
     {
-      "key": "zh-TW:不久之前",
-      "text": "不久之前",
+      "key": "zh-TW:體育系",
+      "text": "體育系",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "82a51aa6c3922deebdde4b9d.mp3"
+      "file": "2cc1b17657d83a7a71abf24f.mp3"
     },
     {
-      "key": "zh-TW:不久之後",
-      "text": "不久之後",
+      "key": "zh-TW:初次見面",
+      "text": "初次見面",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36",
+        "b1-1"
       ],
-      "file": "c34ae434051ef62da202661c.mp3"
+      "file": "948c18533cef44dc19662dee.mp3"
     },
     {
-      "key": "zh-TW:去的時候",
-      "text": "去的時候",
+      "key": "zh-TW:參加考試",
+      "text": "參加考試",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "ee69cf189a82099f488646ad.mp3"
+      "file": "e3dc1ab96683c62ce4e469e6.mp3"
     },
     {
-      "key": "zh-TW:吃的時候",
-      "text": "吃的時候",
+      "key": "zh-TW:想必很好",
+      "text": "想必很好",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "00d0ff338415405bd5a8016a.mp3"
+      "file": "92022a65d5357575a2d65a7b.mp3"
     },
     {
-      "key": "zh-TW:掛號郵件",
-      "text": "掛號郵件",
+      "key": "zh-TW:想必很累",
+      "text": "想必很累",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "a6dfd605ada9fe8cbafc9b52.mp3"
+      "file": "290b64509f8683bd85cb5b86.mp3"
     },
     {
-      "key": "zh-TW:普通郵件",
-      "text": "普通郵件",
+      "key": "zh-TW:我出門了",
+      "text": "我出門了",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "e1a026677febb01036c5f123.mp3"
+      "file": "abb03afe938e3f1bdb444be1.mp3"
     },
     {
-      "key": "zh-TW:每個國家",
-      "text": "每個國家",
+      "key": "zh-TW:我開動了",
+      "text": "我開動了",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "62cdffc99ddb03f7a89d3be4.mp3"
+      "file": "c060f8fdf894c177567f4544.mp3"
     },
     {
-      "key": "zh-TW:每天早上",
-      "text": "每天早上",
+      "key": "zh-TW:一定很痛吧",
+      "text": "一定很痛吧",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "05b520e6d730da500a39ab63.mp3"
+      "file": "519ddc602380d51323d93505.mp3"
     },
     {
-      "key": "zh-TW:穿的時候",
-      "text": "穿的時候",
+      "key": "zh-TW:我先失陪了",
+      "text": "我先失陪了",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "23d178b0081ea2469e6d8201.mp3"
+      "file": "e6237223adae1d773a51c7d1.mp3"
     },
     {
-      "key": "zh-TW:讀的時候",
-      "text": "讀的時候",
+      "key": "zh-TW:我會拜見您",
+      "text": "我會拜見您",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "ac505c9f83fa74714133eef6.mp3"
+      "file": "da83ffb0143dee11f5f5e1c1.mp3"
     },
     {
-      "key": "zh-TW:讀書的時候",
-      "text": "讀書的時候",
+      "key": "zh-TW:我會用功讀書",
+      "text": "我會用功讀書",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "4a92d2cd788d16409ebac405.mp3"
+      "file": "2f1fbda1b987cb993eb6e892.mp3"
     },
     {
-      "key": "zh-TW:是嗎？謝謝。",
-      "text": "是嗎？謝謝。",
+      "key": "zh-TW:拜見（長輩）",
+      "text": "拜見（長輩）",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "25f8e4a0c9c53ea1dfbf0506.mp3"
+      "file": "a2e944d9ed821cae98c6c77a.mp3"
     },
     {
-      "key": "zh-TW:給弟弟或妹妹",
-      "text": "給弟弟或妹妹",
+      "key": "zh-TW:看起來很好吃",
+      "text": "看起來很好吃",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "773b28f96e4205597eb35d30.mp3"
+      "file": "ae5a423be6fb19754dde2e84.mp3"
     },
     {
-      "key": "zh-TW:不，我偶爾讀。",
-      "text": "不，我偶爾讀。",
+      "key": "zh-TW:韓語能力測驗",
+      "text": "韓語能力測驗",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "2d710a68fcde95e8ad10c503.mp3"
+      "file": "c9833fd594d3677c8f6cd7d7.mp3"
     },
     {
-      "key": "zh-TW:給學弟妹或後輩",
-      "text": "給學弟妹或後輩",
+      "key": "zh-TW:吃、喝（敬語）",
+      "text": "吃、喝（敬語）",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "103d6a8c5003f5ba564b4001.mp3"
+      "file": "601563f6c08c6902936579f6.mp3"
     },
     {
-      "key": "zh-TW:這附近有郵局嗎？",
-      "text": "這附近有郵局嗎？",
+      "key": "zh-TW:想度過、想寄送",
+      "text": "想度過、想寄送",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "c17fb24eb67ffcffbed47c0e.mp3"
+      "file": "6fe554324ce9f6118796258b.mp3"
     },
     {
-      "key": "zh-TW:給哥哥（女性稱呼）",
-      "text": "給哥哥（女性稱呼）",
+      "key": "zh-TW:想請問您一件事",
+      "text": "想請問您一件事",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "d4b6932999fefff8f476f3bb.mp3"
+      "file": "64bf01e361cf899bb10bc172.mp3"
     },
     {
-      "key": "zh-TW:給姊姊（女性稱呼）",
-      "text": "給姊姊（女性稱呼）",
+      "key": "zh-TW:我讀過經濟學。",
+      "text": "我讀過經濟學。",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "91c0ef4bd1cb11d24e60fb0f.mp3"
+      "file": "263bc1a2c8673262f7bae8b8.mp3"
     },
     {
-      "key": "zh-TW:給姪子女或外甥子女",
-      "text": "給姪子女或外甥子女",
+      "key": "zh-TW:請努力讀書吧。",
+      "text": "請努力讀書吧。",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "52783cb63eedcf0d10faff87.mp3"
+      "file": "ae96b9814db49934185f6903.mp3"
     },
     {
-      "key": "zh-TW:不，我打算寄包裹給家人。",
-      "text": "不，我打算寄包裹給家人。",
+      "key": "zh-TW:不，我想在韓國讀設計。",
+      "text": "不，我想在韓國讀設計。",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-37"
       ],
-      "file": "0bd1635747d4a83b880f3089.mp3"
+      "file": "32a5224b246dec2c52972dbb.mp3"
     },
     {
-      "key": "zh-TW:冠宇先生，你每天都讀韓文嗎？",
-      "text": "冠宇先生，你每天都讀韓文嗎？",
+      "key": "zh-TW:是嗎？那麼今年會再考嗎？",
+      "text": "是嗎？那麼今年會再考嗎？",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "baeb6b51d09f634c172b806b.mp3"
+      "file": "2b3ac6260482526e5f34277f.mp3"
     },
     {
-      "key": "zh-TW:是嗎？那你為什麼說得這麼好？",
-      "text": "是嗎？那你為什麼說得這麼好？",
+      "key": "zh-TW:冠宇先生，你的主修是什麼？",
+      "text": "冠宇先生，你的主修是什麼？",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "fa9cb0a5cce82549eff69c00.mp3"
+      "file": "443777f361481cc9c073ea34.mp3"
     },
     {
-      "key": "zh-TW:那麼，地鐵站附近有一間郵局。",
-      "text": "那麼，地鐵站附近有一間郵局。",
+      "key": "zh-TW:是，去年考過一次，但沒有通過。",
+      "text": "是，去年考過一次，但沒有通過。",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "948f896e82d8aad73da9c0fd.mp3"
+      "file": "1f5bddc865d49d0426977491.mp3"
     },
     {
-      "key": "zh-TW:不，我只有在有時間的時候才讀。",
-      "text": "不，我只有在有時間的時候才讀。",
+      "key": "zh-TW:是，我打算再考。我會努力讀書。",
+      "text": "是，我打算再考。我會努力讀書。",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-36"
       ],
-      "file": "c146fceba64f9fec1e4b179d.mp3"
+      "file": "c42bc6e8dde6422edadea909.mp3"
     },
     {
-      "key": "zh-TW:沒有郵局，不過便利商店前面有郵筒。你要寄信嗎？",
-      "text": "沒有郵局，不過便利商店前面有郵筒。你要寄信嗎？",
+      "key": "zh-TW:冠宇先生，你考過韓語能力測驗嗎？",
+      "text": "冠宇先生，你考過韓語能力測驗嗎？",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-35"
+        "b1-36"
       ],
-      "file": "8a082ac52204a02872ab03f9.mp3"
+      "file": "7d1f643eaa994b93759bbc7b.mp3"
     },
     {
-      "key": "zh-TW:因為我背很多單字，也常常練習。敏俊先生每天都讀中文嗎？",
-      "text": "因為我背很多單字，也常常練習。敏俊先生每天都讀中文嗎？",
+      "key": "zh-TW:是嗎？那以後去了韓國，你會繼續讀經濟學嗎？",
+      "text": "是嗎？那以後去了韓國，你會繼續讀經濟學嗎？",
       "lang": "zh-TW",
       "priority": 0,
       "lessons": [
-        "b1-34"
+        "b1-37"
       ],
-      "file": "f8c1c3a75822bf21af875f7d.mp3"
+      "file": "9e085dc1b6a54e9a8c6905ed.mp3"
     },
     {
       "key": "ko-KR:갈",
@@ -2245,41 +1945,6 @@
         "b1-30"
       ],
       "file": "cf13819da59374494c57f98c.mp3"
-    },
-    {
-      "key": "ko-KR:네",
-      "text": "네",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "l2-1",
-        "l2-2",
-        "l2-3",
-        "l2-4",
-        "l2-5",
-        "b1-1",
-        "b1-2",
-        "b1-3",
-        "b1-4",
-        "b1-5",
-        "b1-7",
-        "b1-9",
-        "b1-13",
-        "b1-14",
-        "b1-15",
-        "b1-16",
-        "b1-17",
-        "b1-19",
-        "b1-23",
-        "b1-25",
-        "b1-27",
-        "b1-29",
-        "b1-30",
-        "b1-31",
-        "b1-32",
-        "b1-33"
-      ],
-      "file": "d9043f58af65c4de5d509274.mp3"
     },
     {
       "key": "ko-KR:넷",
@@ -2528,6 +2193,18 @@
         "b1-20"
       ],
       "file": "56966dfde2a25d725ce8d132.mp3"
+    },
+    {
+      "key": "ko-KR:밤",
+      "text": "밤",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-19",
+        "b1-34"
+      ],
+      "file": "9e8f20b6e04096a4baa56165.mp3"
     },
     {
       "key": "ko-KR:방",
@@ -2796,6 +2473,16 @@
       "file": "b27958f9d7ee1056057ccd9e.mp3"
     },
     {
+      "key": "ko-KR:역",
+      "text": "역",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "b2c78acf1aa31c0d51ae052c.mp3"
+    },
+    {
       "key": "ko-KR:열",
       "text": "열",
       "lang": "ko-KR",
@@ -2855,6 +2542,21 @@
         "b1-12"
       ],
       "file": "c1f0db061241dbda517e6492.mp3"
+    },
+    {
+      "key": "ko-KR:왜",
+      "text": "왜",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "l2-5",
+        "b1-9",
+        "b1-23",
+        "b1-28",
+        "b1-31",
+        "b1-34"
+      ],
+      "file": "043d060bf46e252dd9bbb36f.mp3"
     },
     {
       "key": "ko-KR:요",
@@ -2918,6 +2620,21 @@
       "file": "272faf059aa2298257ba98c2.mp3"
     },
     {
+      "key": "ko-KR:이",
+      "text": "이",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "l2-3",
+        "b1-13",
+        "b1-26",
+        "b1-29",
+        "b1-32",
+        "b1-35"
+      ],
+      "file": "b9b393429306935f6362fcab.mp3"
+    },
+    {
       "key": "ko-KR:일",
       "text": "일",
       "lang": "ko-KR",
@@ -2962,16 +2679,6 @@
         "b1-29"
       ],
       "file": "eb5f1faae86add4971528f45.mp3"
-    },
-    {
-      "key": "ko-KR:전",
-      "text": "전",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-25"
-      ],
-      "file": "949524464a9bd0d5c45ad204.mp3"
     },
     {
       "key": "ko-KR:제",
@@ -3167,19 +2874,6 @@
       "file": "8d35aa0e901c8a1544089e88.mp3"
     },
     {
-      "key": "ko-KR:한",
-      "text": "한",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "l2-3",
-        "b1-14",
-        "b1-16",
-        "b1-26"
-      ],
-      "file": "ef04cf801a7d14efedc5363e.mp3"
-    },
-    {
       "key": "ko-KR:할",
       "text": "할",
       "lang": "ko-KR",
@@ -3210,6 +2904,16 @@
       "file": "a7bbf479c1642cb694fc84b4.mp3"
     },
     {
+      "key": "ko-KR:가끔",
+      "text": "가끔",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "5e0e362f0cc7f0afe85047d8.mp3"
+    },
+    {
       "key": "ko-KR:가다",
       "text": "가다",
       "lang": "ko-KR",
@@ -3219,16 +2923,6 @@
         "b1-21"
       ],
       "file": "67c52fa28ecd9333590c3660.mp3"
-    },
-    {
-      "key": "ko-KR:가면",
-      "text": "가면",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-26"
-      ],
-      "file": "4843bc2f1299c7ad1d3726d6.mp3"
     },
     {
       "key": "ko-KR:가방",
@@ -3299,6 +2993,16 @@
         "b1-18"
       ],
       "file": "28bea5feb95cc2890c88fe80.mp3"
+    },
+    {
+      "key": "ko-KR:가족",
+      "text": "가족",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "69815750f724150213a26823.mp3"
     },
     {
       "key": "ko-KR:가지",
@@ -3443,16 +3147,6 @@
       "file": "16384b7554d0e1dcca8d3654.mp3"
     },
     {
-      "key": "ko-KR:계속",
-      "text": "계속",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-31"
-      ],
-      "file": "7c4129ffece3fc6b5401b50e.mp3"
-    },
-    {
       "key": "ko-KR:고기",
       "text": "고기",
       "lang": "ko-KR",
@@ -3545,6 +3239,16 @@
         "b1-31"
       ],
       "file": "be20ca444e144b4d156d4525.mp3"
+    },
+    {
+      "key": "ko-KR:구두",
+      "text": "구두",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "f643f25d788867895b360e39.mp3"
     },
     {
       "key": "ko-KR:구월",
@@ -3708,16 +3412,6 @@
       "file": "c9e965712834e7b97c247540.mp3"
     },
     {
-      "key": "ko-KR:기분",
-      "text": "기분",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-22"
-      ],
-      "file": "e9019a6aaa64d82084f02520.mp3"
-    },
-    {
       "key": "ko-KR:기차",
       "text": "기차",
       "lang": "ko-KR",
@@ -3790,6 +3484,17 @@
       "file": "5d0f805785f68f310b4b3eda.mp3"
     },
     {
+      "key": "ko-KR:나라",
+      "text": "나라",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-4",
+        "b1-34"
+      ],
+      "file": "a5abbf5d245acd286346042c.mp3"
+    },
+    {
       "key": "ko-KR:나를",
       "text": "나를",
       "lang": "ko-KR",
@@ -3852,6 +3557,18 @@
         "b1-27"
       ],
       "file": "f25077f5b37990cddac7165b.mp3"
+    },
+    {
+      "key": "ko-KR:내년",
+      "text": "내년",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-31",
+        "b1-34"
+      ],
+      "file": "725c94a804cd6e42cf16cddd.mp3"
     },
     {
       "key": "ko-KR:내일",
@@ -3977,6 +3694,16 @@
         "b1-30"
       ],
       "file": "bc187f0d3df7ca90f8b15f21.mp3"
+    },
+    {
+      "key": "ko-KR:단어",
+      "text": "단어",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "2c4d9d5f9754a20a634bb882.mp3"
     },
     {
       "key": "ko-KR:달다",
@@ -4177,6 +3904,16 @@
       "file": "9d99a721531236013464f1c5.mp3"
     },
     {
+      "key": "ko-KR:때만",
+      "text": "때만",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "43df47dcd5f48509e71b3896.mp3"
+    },
+    {
       "key": "ko-KR:라떼",
       "text": "라떼",
       "lang": "ko-KR",
@@ -4267,6 +4004,20 @@
         "b1-6"
       ],
       "file": "e41772da0a5ac6eedeb08908.mp3"
+    },
+    {
+      "key": "ko-KR:많이",
+      "text": "많이",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "l2-2",
+        "l2-6",
+        "b1-26",
+        "b1-27",
+        "b1-34"
+      ],
+      "file": "3feeb1e91d698ea4c56bb3c0.mp3"
     },
     {
       "key": "ko-KR:말해",
@@ -4519,6 +4270,16 @@
       "file": "4318c5759e13acb6ec04afeb.mp3"
     },
     {
+      "key": "ko-KR:문화",
+      "text": "문화",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "0ec84e8103e6ef074e6776ba.mp3"
+    },
+    {
       "key": "ko-KR:물가",
       "text": "물가",
       "lang": "ko-KR",
@@ -4599,6 +4360,25 @@
       "file": "292477e2d537cb91a382f99f.mp3"
     },
     {
+      "key": "ko-KR:민준",
+      "text": "민준",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-7",
+        "b1-9",
+        "b1-13",
+        "b1-14",
+        "b1-21",
+        "b1-23",
+        "b1-24",
+        "b1-27",
+        "b1-29",
+        "b1-34"
+      ],
+      "file": "6cd1d3ba619a4884e1f292c4.mp3"
+    },
+    {
       "key": "ko-KR:민철",
       "text": "민철",
       "lang": "ko-KR",
@@ -4639,6 +4419,17 @@
       "file": "cce5fb8c774bf35729365d66.mp3"
     },
     {
+      "key": "ko-KR:박스",
+      "text": "박스",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-16",
+        "b1-35"
+      ],
+      "file": "d16ad92534699c77c3b72895.mp3"
+    },
+    {
       "key": "ko-KR:밖에",
       "text": "밖에",
       "lang": "ko-KR",
@@ -4647,6 +4438,16 @@
         "b1-22"
       ],
       "file": "4bda5026f2c57aa66a260b07.mp3"
+    },
+    {
+      "key": "ko-KR:반지",
+      "text": "반지",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "a84ece841fe91fbb6a7a92a7.mp3"
     },
     {
       "key": "ko-KR:발이",
@@ -4850,19 +4651,6 @@
         "b1-21"
       ],
       "file": "f7d5f3e695f6157906a663cd.mp3"
-    },
-    {
-      "key": "ko-KR:봐요",
-      "text": "봐요",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "l2-2",
-        "b1-20",
-        "b1-21",
-        "b1-23"
-      ],
-      "file": "cee129b2eae5d8915f945d13.mp3"
     },
     {
       "key": "ko-KR:북쪽",
@@ -5228,6 +5016,16 @@
       "file": "6eb24214f4165420c5917703.mp3"
     },
     {
+      "key": "ko-KR:선물",
+      "text": "선물",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "8f06ae3e378033d60e1d5613.mp3"
+    },
+    {
       "key": "ko-KR:선이",
       "text": "선이",
       "lang": "ko-KR",
@@ -5238,6 +5036,16 @@
       "file": "936b55df24f3f474387c1940.mp3"
     },
     {
+      "key": "ko-KR:선편",
+      "text": "선편",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "22dc6a40af2910b8b559516e.mp3"
+    },
+    {
       "key": "ko-KR:설탕",
       "text": "설탕",
       "lang": "ko-KR",
@@ -5246,6 +5054,16 @@
         "b1-15"
       ],
       "file": "a7e11b83f920a4e606b8b08f.mp3"
+    },
+    {
+      "key": "ko-KR:성격",
+      "text": "성격",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "e8be437237909d64255e77f1.mp3"
     },
     {
       "key": "ko-KR:세일",
@@ -5296,6 +5114,16 @@
         "b1-12"
       ],
       "file": "18f915e0fd2764549a328e84.mp3"
+    },
+    {
+      "key": "ko-KR:소포",
+      "text": "소포",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "94d36483457c0cfcc2bff550.mp3"
     },
     {
       "key": "ko-KR:손을",
@@ -5470,16 +5298,6 @@
       "file": "ad055035c3d19aac3d394d62.mp3"
     },
     {
-      "key": "ko-KR:시험",
-      "text": "시험",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-20"
-      ],
-      "file": "87b8b8969b3e066a2abc683c.mp3"
-    },
-    {
       "key": "ko-KR:식당",
       "text": "식당",
       "lang": "ko-KR",
@@ -5597,6 +5415,30 @@
       "file": "714194a30d96f57e7c7e7e27.mp3"
     },
     {
+      "key": "ko-KR:씨는",
+      "text": "씨는",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-1",
+        "b1-24",
+        "b1-33",
+        "b1-34"
+      ],
+      "file": "e487c68c90603af9fe7444bf.mp3"
+    },
+    {
+      "key": "ko-KR:아까",
+      "text": "아까",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-12",
+        "b1-34"
+      ],
+      "file": "9b3963ef0e31d95363dc9100.mp3"
+    },
+    {
       "key": "ko-KR:아래",
       "text": "아래",
       "lang": "ko-KR",
@@ -5617,18 +5459,6 @@
       "file": "c878642a18ce56eb48bbd916.mp3"
     },
     {
-      "key": "ko-KR:아주",
-      "text": "아주",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-4",
-        "b1-5",
-        "b1-33"
-      ],
-      "file": "228b2a2e2eca02e4d7890951.mp3"
-    },
-    {
       "key": "ko-KR:아직",
       "text": "아직",
       "lang": "ko-KR",
@@ -5639,6 +5469,19 @@
         "b1-30"
       ],
       "file": "a50e55c4a6950a35414a2d69.mp3"
+    },
+    {
+      "key": "ko-KR:아침",
+      "text": "아침",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-19",
+        "b1-22",
+        "b1-34"
+      ],
+      "file": "0492ac5279a75b44c9f43e66.mp3"
     },
     {
       "key": "ko-KR:아홉",
@@ -5699,6 +5542,17 @@
         "l2-2"
       ],
       "file": "a1a041a7eb52cb8d3720ae83.mp3"
+    },
+    {
+      "key": "ko-KR:앞에",
+      "text": "앞에",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-20",
+        "b1-35"
+      ],
+      "file": "2caa8f3ff2cf409c2f73cd6a.mp3"
     },
     {
       "key": "ko-KR:야구",
@@ -5942,6 +5796,16 @@
         "l2-2"
       ],
       "file": "58389e13f4b271a47085e3bd.mp3"
+    },
+    {
+      "key": "ko-KR:연습",
+      "text": "연습",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "ef48ae7d457b5a9870d51dd1.mp3"
     },
     {
       "key": "ko-KR:연필",
@@ -6256,6 +6120,16 @@
       "file": "a89d5ecacebcf92a3b274259.mp3"
     },
     {
+      "key": "ko-KR:용돈",
+      "text": "용돈",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "ad2b406bce9d6f6cae3e82b7.mp3"
+    },
+    {
       "key": "ko-KR:우리",
       "text": "우리",
       "lang": "ko-KR",
@@ -6275,6 +6149,17 @@
         "b1-4"
       ],
       "file": "c88c08f4c69a28e1f29df179.mp3"
+    },
+    {
+      "key": "ko-KR:우표",
+      "text": "우표",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-15",
+        "b1-35"
+      ],
+      "file": "35919655b52afe6dd4cc06c1.mp3"
     },
     {
       "key": "ko-KR:운동",
@@ -6737,6 +6622,16 @@
       "file": "dabc0ed6dd55c6cbebe282f8.mp3"
     },
     {
+      "key": "ko-KR:있을",
+      "text": "있을",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "df3136dd1644f3e9a7fdef9e.mp3"
+    },
+    {
       "key": "ko-KR:자기",
       "text": "자기",
       "lang": "ko-KR",
@@ -6775,6 +6670,28 @@
         "b1-22"
       ],
       "file": "70ce8a9ab3316ac04b2a8301.mp3"
+    },
+    {
+      "key": "ko-KR:자주",
+      "text": "자주",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-32",
+        "b1-34"
+      ],
+      "file": "64c16392a83868db7366c1d7.mp3"
+    },
+    {
+      "key": "ko-KR:작년",
+      "text": "작년",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-34"
+      ],
+      "file": "a9e6c86333dfe6ddbb527d0d.mp3"
     },
     {
       "key": "ko-KR:작다",
@@ -7597,6 +7514,16 @@
       "file": "27c6d747cdabe1246349866a.mp3"
     },
     {
+      "key": "ko-KR:택배",
+      "text": "택배",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "cbe97447490cb80d1b6e5635.mp3"
+    },
+    {
       "key": "ko-KR:택시",
       "text": "택시",
       "lang": "ko-KR",
@@ -7640,6 +7567,16 @@
       "file": "88dbef1b2571367cc5c1ed0d.mp3"
     },
     {
+      "key": "ko-KR:편지",
+      "text": "편지",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "2c9d31ddf1ae6d18fcc8cd43.mp3"
+    },
+    {
       "key": "ko-KR:평후",
       "text": "평후",
       "lang": "ko-KR",
@@ -7678,6 +7615,16 @@
         "b1-12"
       ],
       "file": "e74a2873ef51d98cb267ad37.mp3"
+    },
+    {
+      "key": "ko-KR:하기",
+      "text": "하기",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "44657b0c1f93eed74166d6f6.mp3"
     },
     {
       "key": "ko-KR:하나",
@@ -7770,30 +7717,6 @@
       "file": "a507f37aa32fe2b017de53bc.mp3"
     },
     {
-      "key": "ko-KR:한국",
-      "text": "한국",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-1",
-        "b1-3",
-        "b1-6",
-        "b1-9",
-        "b1-11",
-        "b1-12",
-        "b1-14",
-        "b1-17",
-        "b1-21",
-        "b1-24",
-        "b1-30",
-        "b1-31",
-        "b1-32",
-        "b1-33",
-        "travel-korean-essentials"
-      ],
-      "file": "ad0a7f2998b05ca918d09ffd.mp3"
-    },
-    {
       "key": "ko-KR:할인",
       "text": "할인",
       "lang": "ko-KR",
@@ -7864,6 +7787,16 @@
         "b1-30"
       ],
       "file": "d64891a8819e847a7030f13d.mp3"
+    },
+    {
+      "key": "ko-KR:홍삼",
+      "text": "홍삼",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "ed9086a590f15dbed3e28711.mp3"
     },
     {
       "key": "ko-KR:홍차",
@@ -8034,6 +7967,16 @@
         "b1-2"
       ],
       "file": "9fd3321a1f94af0095bf2103.mp3"
+    },
+    {
+      "key": "ko-KR:갈 때",
+      "text": "갈 때",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "66c45c30bc6773d24a15b102.mp3"
     },
     {
       "key": "ko-KR:갈까요",
@@ -8221,6 +8164,17 @@
         "b1-12"
       ],
       "file": "9d7388e4dba939dd53e3df41.mp3"
+    },
+    {
+      "key": "ko-KR:고맙다",
+      "text": "고맙다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-24",
+        "b1-35"
+      ],
+      "file": "e67520b02e5aebaa5ec19cfe.mp3"
     },
     {
       "key": "ko-KR:고장이",
@@ -8476,6 +8430,19 @@
       "file": "3d1434bb34bba74375b9f025.mp3"
     },
     {
+      "key": "ko-KR:근처에",
+      "text": "근처에",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-20",
+        "b1-22",
+        "b1-26",
+        "b1-35"
+      ],
+      "file": "d1dfd9bc5207f6d22cf9467e.mp3"
+    },
+    {
       "key": "ko-KR:글쎄요",
       "text": "글쎄요",
       "lang": "ko-KR",
@@ -8638,14 +8605,14 @@
       "file": "d38d7dab132082dce8c0b3ec.mp3"
     },
     {
-      "key": "ko-KR:나중에",
-      "text": "나중에",
+      "key": "ko-KR:날마다",
+      "text": "날마다",
       "lang": "ko-KR",
       "priority": 1,
       "lessons": [
-        "b1-22"
+        "b1-34"
       ],
-      "file": "8b7d85f6d197db3cc8f53bfe.mp3"
+      "file": "dca3b55842ee67de9646cd60.mp3"
     },
     {
       "key": "ko-KR:날씨가",
@@ -8801,6 +8768,16 @@
       "file": "02721a0d88f52f8890bb9b78.mp3"
     },
     {
+      "key": "ko-KR:다르다",
+      "text": "다르다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "ad47fbc249ad6d6e4ced1f00.mp3"
+    },
+    {
       "key": "ko-KR:다음에",
       "text": "다음에",
       "lang": "ko-KR",
@@ -8821,6 +8798,16 @@
         "b1-11"
       ],
       "file": "3a60678c46d289f19e3f5cdb.mp3"
+    },
+    {
+      "key": "ko-KR:단어를",
+      "text": "단어를",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "dbfd2c4b1bc9b9c0388834c8.mp3"
     },
     {
       "key": "ko-KR:닭싸움",
@@ -9001,16 +8988,6 @@
         "b1-28"
       ],
       "file": "e897986f4cc35d2a8f93ee4f.mp3"
-    },
-    {
-      "key": "ko-KR:디자인",
-      "text": "디자인",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-31"
-      ],
-      "file": "139a1bbbc5123ceee97af421.mp3"
     },
     {
       "key": "ko-KR:딸기는",
@@ -9509,17 +9486,6 @@
       "file": "c49a40387db5a7961d77f2e7.mp3"
     },
     {
-      "key": "ko-KR:뭐예요",
-      "text": "뭐예요",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-29",
-        "travel-korean-essentials"
-      ],
-      "file": "f36c74a29ab458ddf1a4c79b.mp3"
-    },
-    {
       "key": "ko-KR:뭐해요",
       "text": "뭐해요",
       "lang": "ko-KR",
@@ -9670,6 +9636,16 @@
         "l2-6"
       ],
       "file": "a35a3130d826cf6dc72ea667.mp3"
+    },
+    {
+      "key": "ko-KR:밤마다",
+      "text": "밤마다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "c74a8e8fc9b755f087e3ee5d.mp3"
     },
     {
       "key": "ko-KR:방부터",
@@ -9869,6 +9845,17 @@
       "file": "01d508923d70f34f1fdfe6e8.mp3"
     },
     {
+      "key": "ko-KR:보내다",
+      "text": "보내다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-26",
+        "b1-35"
+      ],
+      "file": "3b24a5254e7809419ecb5db2.mp3"
+    },
+    {
       "key": "ko-KR:보내면",
       "text": "보내면",
       "lang": "ko-KR",
@@ -9877,6 +9864,16 @@
         "b1-26"
       ],
       "file": "0f6f4472f296a558490ba9c6.mp3"
+    },
+    {
+      "key": "ko-KR:보내요",
+      "text": "보내요",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "b4d8af19c1b4fc6744f12876.mp3"
     },
     {
       "key": "ko-KR:보세요",
@@ -10267,14 +10264,14 @@
       "file": "8a13300cad79a3213540fac0.mp3"
     },
     {
-      "key": "ko-KR:소설책",
-      "text": "소설책",
+      "key": "ko-KR:소포를",
+      "text": "소포를",
       "lang": "ko-KR",
       "priority": 1,
       "lessons": [
-        "b1-5"
+        "b1-35"
       ],
-      "file": "a5d3ca7a5d6bb087a91c234d.mp3"
+      "file": "00bc305196bf05a3f16a5980.mp3"
     },
     {
       "key": "ko-KR:손수건",
@@ -10378,6 +10375,23 @@
         "b1-9"
       ],
       "file": "6765950f077345af37d70d1e.mp3"
+    },
+    {
+      "key": "ko-KR:시간이",
+      "text": "시간이",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-7",
+        "b1-18",
+        "b1-22",
+        "b1-25",
+        "b1-26",
+        "b1-27",
+        "b1-31",
+        "b1-34"
+      ],
+      "file": "e93bcca60e148c06b655107d.mp3"
     },
     {
       "key": "ko-KR:시간쯤",
@@ -10552,16 +10566,6 @@
         "b1-18"
       ],
       "file": "2613973c8f2c852fe64a5082.mp3"
-    },
-    {
-      "key": "ko-KR:싶어요",
-      "text": "싶어요",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "travel-korean-essentials"
-      ],
-      "file": "0c89417c3100679315621f66.mp3"
     },
     {
       "key": "ko-KR:씁니까",
@@ -10834,6 +10838,21 @@
       "file": "40ae505d39a5f627a9f8ffff.mp3"
     },
     {
+      "key": "ko-KR:없어요",
+      "text": "없어요",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "l2-6",
+        "b1-20",
+        "b1-21",
+        "b1-23",
+        "b1-30",
+        "b1-35"
+      ],
+      "file": "ea3986b976536ce50022b679.mp3"
+    },
+    {
       "key": "ko-KR:에센스",
       "text": "에센스",
       "lang": "ko-KR",
@@ -10915,6 +10934,16 @@
       "file": "0077f84b8cadc90920bb2fc1.mp3"
     },
     {
+      "key": "ko-KR:연습을",
+      "text": "연습을",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "46684261175889604d682281.mp3"
+    },
+    {
       "key": "ko-KR:열 시",
       "text": "열 시",
       "lang": "ko-KR",
@@ -10923,16 +10952,6 @@
         "b1-19"
       ],
       "file": "4010570de98790511ed5f757.mp3"
-    },
-    {
-      "key": "ko-KR:열심히",
-      "text": "열심히",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-24"
-      ],
-      "file": "a6c3e45901fa1238ba796ed6.mp3"
     },
     {
       "key": "ko-KR:영수증",
@@ -11106,6 +11125,26 @@
       "file": "3e59eda729b3e036a725641c.mp3"
     },
     {
+      "key": "ko-KR:외우고",
+      "text": "외우고",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "7202d1a8c1472ee793deb7de.mp3"
+    },
+    {
+      "key": "ko-KR:외우다",
+      "text": "외우다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "ee1fb7ae9141dfc37d1e916c.mp3"
+    },
+    {
       "key": "ko-KR:요리를",
       "text": "요리를",
       "lang": "ko-KR",
@@ -11147,6 +11186,36 @@
       "file": "88b036c76d07e440fafb2a8b.mp3"
     },
     {
+      "key": "ko-KR:우체국",
+      "text": "우체국",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "8a2a3f0439453eb9864de4cc.mp3"
+    },
+    {
+      "key": "ko-KR:우체부",
+      "text": "우체부",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "b137fea3e1fcf36bfbfa2321.mp3"
+    },
+    {
+      "key": "ko-KR:우체통",
+      "text": "우체통",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "7fde329f08bc2a69720a7aff.mp3"
+    },
+    {
       "key": "ko-KR:운동을",
       "text": "운동을",
       "lang": "ko-KR",
@@ -11177,6 +11246,16 @@
         "b1-22"
       ],
       "file": "b16018da2a589fedcc1cd0ec.mp3"
+    },
+    {
+      "key": "ko-KR:운동화",
+      "text": "운동화",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "24b2d4a5cf83d9cec061d52c.mp3"
     },
     {
       "key": "ko-KR:운전을",
@@ -11411,6 +11490,28 @@
       "file": "f1576e64141c43a28eb7016c.mp3"
     },
     {
+      "key": "ko-KR:이따가",
+      "text": "이따가",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "l2-2",
+        "b1-34"
+      ],
+      "file": "9bc0286979d4e114bb17e391.mp3"
+    },
+    {
+      "key": "ko-KR:이렇게",
+      "text": "이렇게",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-9",
+        "b1-34"
+      ],
+      "file": "d80b6ea1e24e7072a6850603.mp3"
+    },
+    {
       "key": "ko-KR:이번주",
       "text": "이번주",
       "lang": "ko-KR",
@@ -11614,6 +11715,26 @@
       "file": "ba298793a949011fc87b30fe.mp3"
     },
     {
+      "key": "ko-KR:있어요",
+      "text": "있어요",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-20",
+        "b1-21",
+        "b1-22",
+        "b1-23",
+        "b1-25",
+        "b1-26",
+        "b1-30",
+        "b1-32",
+        "b1-33",
+        "b1-35",
+        "travel-korean-essentials"
+      ],
+      "file": "10204253e0eb4803814688fa.mp3"
+    },
+    {
       "key": "ko-KR:있으면",
       "text": "있으면",
       "lang": "ko-KR",
@@ -11664,6 +11785,17 @@
         "b1-33"
       ],
       "file": "6a4687c2e802ddabf8858640.mp3"
+    },
+    {
+      "key": "ko-KR:잘해요",
+      "text": "잘해요",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-33",
+        "b1-34"
+      ],
+      "file": "5c4213679669a3ec8f8e1737.mp3"
     },
     {
       "key": "ko-KR:잠깐만",
@@ -11978,6 +12110,28 @@
       "file": "e3a1c348f16a8b745a5ff9f5.mp3"
     },
     {
+      "key": "ko-KR:지난달",
+      "text": "지난달",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "ddc63c1e4c9af00ed2daf1c1.mp3"
+    },
+    {
+      "key": "ko-KR:지난주",
+      "text": "지난주",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-18",
+        "b1-34"
+      ],
+      "file": "99d1617ed88e1c2951e54fa3.mp3"
+    },
+    {
       "key": "ko-KR:지룽에",
       "text": "지룽에",
       "lang": "ko-KR",
@@ -12006,6 +12160,18 @@
         "b1-26"
       ],
       "file": "ceadce8e9226b15629c6dccf.mp3"
+    },
+    {
+      "key": "ko-KR:지하철",
+      "text": "지하철",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-21",
+        "b1-35",
+        "travel-korean-essentials"
+      ],
+      "file": "c1d2f16ae1d21c62ca2cb018.mp3"
     },
     {
       "key": "ko-KR:직전에",
@@ -12130,6 +12296,16 @@
         "l2-6"
       ],
       "file": "9c0b804acccc7564194eafd2.mp3"
+    },
+    {
+      "key": "ko-KR:청첩장",
+      "text": "청첩장",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "95788130260f38979c118930.mp3"
     },
     {
       "key": "ko-KR:체크인",
@@ -12504,6 +12680,17 @@
       "file": "3e694ada83e1c9ea2e154bc2.mp3"
     },
     {
+      "key": "ko-KR:편의점",
+      "text": "편의점",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "l2-5",
+        "b1-35"
+      ],
+      "file": "69ff1fb560bfe4c76620ccff.mp3"
+    },
+    {
       "key": "ko-KR:하려면",
       "text": "하려면",
       "lang": "ko-KR",
@@ -12692,6 +12879,16 @@
       "file": "5bbd9eb8ae9c9c0cfd690432.mp3"
     },
     {
+      "key": "ko-KR:항공편",
+      "text": "항공편",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "4bc1f7706bbd6f5c264f18e8.mp3"
+    },
+    {
       "key": "ko-KR:햄버거",
       "text": "햄버거",
       "lang": "ko-KR",
@@ -12840,6 +13037,16 @@
       "file": "c740895862896b0c42499784.mp3"
     },
     {
+      "key": "ko-KR:가족에게",
+      "text": "가족에게",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "92b668ef49a583e63297e38c.mp3"
+    },
+    {
       "key": "ko-KR:갔습니다",
       "text": "갔습니다",
       "lang": "ko-KR",
@@ -12962,14 +13169,24 @@
       "file": "b10fc5dbc341cb0a0c8961b2.mp3"
     },
     {
-      "key": "ko-KR:공부하고",
-      "text": "공부하고",
+      "key": "ko-KR:고마워요",
+      "text": "고마워요",
       "lang": "ko-KR",
       "priority": 1,
       "lessons": [
-        "b1-31"
+        "b1-35"
       ],
-      "file": "9cdc1d7c2c01c3bddb80bf28.mp3"
+      "file": "b24d3b21b4846d122c044e1a.mp3"
+    },
+    {
+      "key": "ko-KR:고백하다",
+      "text": "고백하다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "a3ba921b66c305b8b21d9cd1.mp3"
     },
     {
       "key": "ko-KR:공부하다",
@@ -13128,6 +13345,30 @@
       "file": "ece07a02ce1ce02354d9976a.mp3"
     },
     {
+      "key": "ko-KR:그렇지만",
+      "text": "그렇지만",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-6",
+        "b1-13",
+        "b1-30",
+        "b1-31",
+        "b1-35"
+      ],
+      "file": "25fb7494652bc41ab1b0a725.mp3"
+    },
+    {
+      "key": "ko-KR:근처에는",
+      "text": "근처에는",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "464be4ab7e5e49b45bdb2c1b.mp3"
+    },
+    {
       "key": "ko-KR:기숙사에",
       "text": "기숙사에",
       "lang": "ko-KR",
@@ -13196,6 +13437,16 @@
         "b1-19"
       ],
       "file": "2ab8980496fb2607608147b5.mp3"
+    },
+    {
+      "key": "ko-KR:나라마다",
+      "text": "나라마다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "41d8049223da8f4d18436268.mp3"
     },
     {
       "key": "ko-KR:내려가다",
@@ -13330,6 +13581,27 @@
       "file": "36511da1a2b24086feeedff1.mp3"
     },
     {
+      "key": "ko-KR:다음 달",
+      "text": "다음 달",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "7c8797adc8fc959384d62836.mp3"
+    },
+    {
+      "key": "ko-KR:다음 주",
+      "text": "다음 주",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-18",
+        "b1-34"
+      ],
+      "file": "e379041947b475afb55ff061.mp3"
+    },
+    {
       "key": "ko-KR:덕질하다",
       "text": "덕질하다",
       "lang": "ko-KR",
@@ -13403,6 +13675,16 @@
         "b1-20"
       ],
       "file": "e3977ff6659d63378059cd41.mp3"
+    },
+    {
+      "key": "ko-KR:동생한테",
+      "text": "동생한테",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "e7a9494c41120fbc4ae02151.mp3"
     },
     {
       "key": "ko-KR:된장찌개",
@@ -13519,6 +13801,16 @@
       "file": "933d1c7d812f1a2d9918dadb.mp3"
     },
     {
+      "key": "ko-KR:등기우편",
+      "text": "등기우편",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "1831286d405a142955bb887b.mp3"
+    },
+    {
       "key": "ko-KR:등산하다",
       "text": "등산하다",
       "lang": "ko-KR",
@@ -13527,16 +13819,6 @@
         "b1-25"
       ],
       "file": "ba7bdf144c568c8b2212cd34.mp3"
-    },
-    {
-      "key": "ko-KR:디자인을",
-      "text": "디자인을",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-31"
-      ],
-      "file": "8002ce508a5eea49dce2dfdc.mp3"
     },
     {
       "key": "ko-KR:똑같아요",
@@ -13734,6 +14016,16 @@
       "file": "aa5dae4a7fb17a7a45cb87c4.mp3"
     },
     {
+      "key": "ko-KR:먹을 때",
+      "text": "먹을 때",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "f62375f57360ecb8875299a5.mp3"
+    },
+    {
       "key": "ko-KR:먹을까요",
       "text": "먹을까요",
       "lang": "ko-KR",
@@ -13815,16 +14107,6 @@
       "file": "4b740c42a8fe9447f5e363c2.mp3"
     },
     {
-      "key": "ko-KR:못했어요",
-      "text": "못했어요",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-31"
-      ],
-      "file": "bb25dabaef5676c1fff2151d.mp3"
-    },
-    {
       "key": "ko-KR:미국에서",
       "text": "미국에서",
       "lang": "ko-KR",
@@ -13864,6 +14146,16 @@
         "b1-29"
       ],
       "file": "a3ad481d5a3dbaff44434886.mp3"
+    },
+    {
+      "key": "ko-KR:민준에게",
+      "text": "민준에게",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "787e159a85460e5f7b1d66bb.mp3"
     },
     {
       "key": "ko-KR:바디로션",
@@ -13955,6 +14247,16 @@
         "b1-13"
       ],
       "file": "68835bea1abaf596c22da241.mp3"
+    },
+    {
+      "key": "ko-KR:보내려고",
+      "text": "보내려고",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "752342e7c9e777882712dd75.mp3"
     },
     {
       "key": "ko-KR:복습하다",
@@ -14085,6 +14387,16 @@
         "b1-30"
       ],
       "file": "2b545dde1743c8ca2cd340b4.mp3"
+    },
+    {
+      "key": "ko-KR:사람마다",
+      "text": "사람마다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "ada435a16de8fa0504e09b9b.mp3"
     },
     {
       "key": "ko-KR:사이클링",
@@ -14512,6 +14824,16 @@
       "file": "d1f3185cc1eeae20192c8b5c.mp3"
     },
     {
+      "key": "ko-KR:아침마다",
+      "text": "아침마다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "fe6a50eb8d162ca1e8920d63.mp3"
+    },
+    {
       "key": "ko-KR:아픕니까",
       "text": "아픕니까",
       "lang": "ko-KR",
@@ -14637,6 +14959,16 @@
         "l2-2"
       ],
       "file": "35d55f96a63ab9350446f19a.mp3"
+    },
+    {
+      "key": "ko-KR:언니에게",
+      "text": "언니에게",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "4453f111157de29ffc2c9a60.mp3"
     },
     {
       "key": "ko-KR:언제부터",
@@ -14872,6 +15204,16 @@
       "file": "b394992cec90e5b69bdf6f6d.mp3"
     },
     {
+      "key": "ko-KR:오빠에게",
+      "text": "오빠에게",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "4881725b636a586f3fb04ab6.mp3"
+    },
+    {
       "key": "ko-KR:오십 분",
       "text": "오십 분",
       "lang": "ko-KR",
@@ -14952,6 +15294,26 @@
         "b1-27"
       ],
       "file": "ca5883f89e680735284813e0.mp3"
+    },
+    {
+      "key": "ko-KR:우체국이",
+      "text": "우체국이",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "a24b68644dcd8a62e88132ce.mp3"
+    },
+    {
+      "key": "ko-KR:우편봉투",
+      "text": "우편봉투",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "7a5d9d92b07c820a7398f647.mp3"
     },
     {
       "key": "ko-KR:운동하고",
@@ -15049,6 +15411,27 @@
       "file": "f9500075c30e09db0886376c.mp3"
     },
     {
+      "key": "ko-KR:이번 달",
+      "text": "이번 달",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "a966e9f7345548b342d61196.mp3"
+    },
+    {
+      "key": "ko-KR:이번 주",
+      "text": "이번 주",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-18",
+        "b1-34"
+      ],
+      "file": "cfdac0cc49ca64f4afe8b7e4.mp3"
+    },
+    {
       "key": "ko-KR:이상해서",
       "text": "이상해서",
       "lang": "ko-KR",
@@ -15107,6 +15490,16 @@
         "b1-19"
       ],
       "file": "b308585805276e19dd69fea2.mp3"
+    },
+    {
+      "key": "ko-KR:일반우편",
+      "text": "일반우편",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "f44d4692031bff61d8245a12.mp3"
     },
     {
       "key": "ko-KR:일어나다",
@@ -15168,6 +15561,26 @@
         "b1-31"
       ],
       "file": "13160bcb7146fbc093244305.mp3"
+    },
+    {
+      "key": "ko-KR:읽을 때",
+      "text": "읽을 때",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "0fd094bba8ee201e2b8e654b.mp3"
+    },
+    {
+      "key": "ko-KR:입을 때",
+      "text": "입을 때",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "0e5b51421b8f15637175b04c.mp3"
     },
     {
       "key": "ko-KR:있습니까",
@@ -15360,6 +15773,16 @@
       "file": "3a1863673d7b44a75f17a75e.mp3"
     },
     {
+      "key": "ko-KR:조카한테",
+      "text": "조카한테",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "ff23b31cddc157849e27ebfe.mp3"
+    },
+    {
       "key": "ko-KR:졸업하다",
       "text": "졸업하다",
       "lang": "ko-KR",
@@ -15453,6 +15876,17 @@
         "b1-24"
       ],
       "file": "32a3369a99ea8dec5d5b605f.mp3"
+    },
+    {
+      "key": "ko-KR:중국어를",
+      "text": "중국어를",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-33",
+        "b1-34"
+      ],
+      "file": "60976b9dd0f0c471cdc7221e.mp3"
     },
     {
       "key": "ko-KR:지킵니다",
@@ -15609,6 +16043,16 @@
       "file": "bee30c587252ff83bbe81cbf.mp3"
     },
     {
+      "key": "ko-KR:친구에게",
+      "text": "친구에게",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "92c898fa247337ec9cbe7da9.mp3"
+    },
+    {
       "key": "ko-KR:친구하고",
       "text": "친구하고",
       "lang": "ko-KR",
@@ -15620,6 +16064,16 @@
         "b1-30"
       ],
       "file": "cb5cc85da8068a1a1e35d5d7.mp3"
+    },
+    {
+      "key": "ko-KR:친구한테",
+      "text": "친구한테",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "58cbbe15690b0dbf69f39c0f.mp3"
     },
     {
       "key": "ko-KR:카드번호",
@@ -15816,16 +16270,6 @@
       "file": "35c189dd75a64f0e06fc5a2d.mp3"
     },
     {
-      "key": "ko-KR:피곤하다",
-      "text": "피곤하다",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-9"
-      ],
-      "file": "2c27f74144c96c6b47ac7b95.mp3"
-    },
-    {
       "key": "ko-KR:피곤해서",
       "text": "피곤해서",
       "lang": "ko-KR",
@@ -15844,6 +16288,16 @@
         "b1-20"
       ],
       "file": "9d05be6bcc629969f3b9f165.mp3"
+    },
+    {
+      "key": "ko-KR:필요하다",
+      "text": "필요하다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "34f9756f8a359993096b09e6.mp3"
     },
     {
       "key": "ko-KR:학교까지",
@@ -15908,14 +16362,20 @@
       "file": "0a9a971bb94c683b647fdf90.mp3"
     },
     {
-      "key": "ko-KR:한국에서",
-      "text": "한국에서",
+      "key": "ko-KR:한국어를",
+      "text": "한국어를",
       "lang": "ko-KR",
       "priority": 1,
       "lessons": [
-        "b1-31"
+        "b1-9",
+        "b1-22",
+        "b1-28",
+        "b1-31",
+        "b1-33",
+        "b1-34",
+        "travel-korean-essentials"
       ],
-      "file": "f515946b641ad9a365523ab9.mp3"
+      "file": "dc8c5d4757b190b436f4556f.mp3"
     },
     {
       "key": "ko-KR:한잔하다",
@@ -16039,6 +16499,16 @@
       "file": "cd5e3609b8f95f4edbb5748e.mp3"
     },
     {
+      "key": "ko-KR:후배한테",
+      "text": "후배한테",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "dc2eb5f4f710db20af8c47cd.mp3"
+    },
+    {
       "key": "ko-KR:휴대폰이",
       "text": "휴대폰이",
       "lang": "ko-KR",
@@ -16123,6 +16593,16 @@
       "file": "b1d997ed42fec37f343a02c8.mp3"
     },
     {
+      "key": "ko-KR:공부할 때",
+      "text": "공부할 때",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "b9213107487160c009159233.mp3"
+    },
+    {
       "key": "ko-KR:공부할까요",
       "text": "공부할까요",
       "lang": "ko-KR",
@@ -16131,6 +16611,16 @@
         "b1-25"
       ],
       "file": "d303e684e23463e157586c22.mp3"
+    },
+    {
+      "key": "ko-KR:공부합니까",
+      "text": "공부합니까",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "5337adbbc1f212b14f75eb0c.mp3"
     },
     {
       "key": "ko-KR:공부합니다",
@@ -16335,6 +16825,16 @@
         "b1-17"
       ],
       "file": "11840d125d5d7da4eef1a87b.mp3"
+    },
+    {
+      "key": "ko-KR:때문이에요",
+      "text": "때문이에요",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "f278c73530b667cb116b5b40.mp3"
     },
     {
       "key": "ko-KR:라오허지에",
@@ -16998,6 +17498,26 @@
         "b1-18"
       ],
       "file": "1363d1d6abbe99b948300df6.mp3"
+    },
+    {
+      "key": "ko-KR:얼마 전에",
+      "text": "얼마 전에",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "1b5148a3a9753dbe18bde77d.mp3"
+    },
+    {
+      "key": "ko-KR:얼마 후에",
+      "text": "얼마 후에",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "36424009586b03213ea41a37.mp3"
     },
     {
       "key": "ko-KR:얼마입니까",
@@ -17874,6 +18394,16 @@
         "b1-23"
       ],
       "file": "0b26e4976f0776b86f052c65.mp3"
+    },
+    {
+      "key": "ko-KR:가르쳐 주다",
+      "text": "가르쳐 주다",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "059ab7f2f0b4050f26756352.mp3"
     },
     {
       "key": "ko-KR:가오슝입니다",
@@ -20243,16 +20773,6 @@
       "file": "3b0820011f812ef8193a38db.mp3"
     },
     {
-      "key": "ko-KR:처음 뵙겠습니다",
-      "text": "처음 뵙겠습니다",
-      "lang": "ko-KR",
-      "priority": 1,
-      "lessons": [
-        "b1-1"
-      ],
-      "file": "7967a1c69b1e7b1806d844fd.mp3"
-    },
-    {
       "key": "ko-KR:초콜릿 브라우니",
       "text": "초콜릿 브라우니",
       "lang": "ko-KR",
@@ -20993,6 +21513,16 @@
       "file": "3bad55cd7fe6dda7f9053a6b.mp3"
     },
     {
+      "key": "ko-KR:그래요? 고마워요.",
+      "text": "그래요? 고마워요.",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "ea7da50aa59f9ec30c2778ce.mp3"
+    },
+    {
       "key": "ko-KR:김치부터 맛보세요.",
       "text": "김치부터 맛보세요.",
       "lang": "ko-KR",
@@ -21611,6 +22141,16 @@
         "b1-8"
       ],
       "file": "71f518a6b28b40db31e50c33.mp3"
+    },
+    {
+      "key": "ko-KR:아니요, 가끔 해요.",
+      "text": "아니요, 가끔 해요.",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "3fab00f1dc7051b9e357de6f.mp3"
     },
     {
       "key": "ko-KR:아니요. 혼자 가요.",
@@ -23325,6 +23865,16 @@
       "file": "2ce944ea6154c30c40a46024.mp3"
     },
     {
+      "key": "ko-KR:날마다 한국어를 공부합니까?",
+      "text": "날마다 한국어를 공부합니까?",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "0d5d7b402c645dc5e6f0734e.mp3"
+    },
+    {
       "key": "ko-KR:내일 학교에 가지 않습니다.",
       "text": "내일 학교에 가지 않습니다.",
       "lang": "ko-KR",
@@ -23925,6 +24475,16 @@
       "file": "3c0ed9b1d6da784a0291e357.mp3"
     },
     {
+      "key": "ko-KR:이 근처에는 우체국이 있어요?",
+      "text": "이 근처에는 우체국이 있어요?",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "0f886ae8d82ee0434c9c433b.mp3"
+    },
+    {
       "key": "ko-KR:이거 뭐예요? 추천해 주세요.",
       "text": "이거 뭐예요? 추천해 주세요.",
       "lang": "ko-KR",
@@ -24505,6 +25065,16 @@
       "file": "549c17f268354ab15ab054ff.mp3"
     },
     {
+      "key": "ko-KR:가족에게 소포를 보내려고 합니다.",
+      "text": "가족에게 소포를 보내려고 합니다.",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "d040a345bba2c7abfd8c5e59.mp3"
+    },
+    {
       "key": "ko-KR:관우 씨, 다음 달에 한국 가요?",
       "text": "관우 씨, 다음 달에 한국 가요?",
       "lang": "ko-KR",
@@ -24815,6 +25385,16 @@
       "file": "2ec3e729225efd793976c2f3.mp3"
     },
     {
+      "key": "ko-KR:그래요? 그러면 왜 이렇게 잘해요?",
+      "text": "그래요? 그러면 왜 이렇게 잘해요?",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "3fd1d579e42c4a55ef543674.mp3"
+    },
+    {
       "key": "ko-KR:그래요? 그럼 나중에 같이 마셔요.",
       "text": "그래요? 그럼 나중에 같이 마셔요.",
       "lang": "ko-KR",
@@ -25095,6 +25675,16 @@
       "file": "a5ba5dd3b4d69b6ed2aebd14.mp3"
     },
     {
+      "key": "ko-KR:아니요, 시간이 있을 때만 공부해요.",
+      "text": "아니요, 시간이 있을 때만 공부해요.",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "7b697deaa7a98d4bdf0e32b0.mp3"
+    },
+    {
       "key": "ko-KR:아니요, 오늘 학교에 갈 수 없어요.",
       "text": "아니요, 오늘 학교에 갈 수 없어요.",
       "lang": "ko-KR",
@@ -25143,6 +25733,16 @@
         "b1-2"
       ],
       "file": "3e84dfb92ff05a36d1687d34.mp3"
+    },
+    {
+      "key": "ko-KR:관우 씨, 날마다 한국어를 공부합니까?",
+      "text": "관우 씨, 날마다 한국어를 공부합니까?",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "bea8adc9c1232405feb63cc6.mp3"
     },
     {
       "key": "ko-KR:괜찮아요. 이제부터 많이 웃어야겠어요.",
@@ -25285,6 +25885,16 @@
       "file": "78578c407582fbd60c6c98d9.mp3"
     },
     {
+      "key": "ko-KR:아니요. 가족에게 소포를 보내려고 해요.",
+      "text": "아니요. 가족에게 소포를 보내려고 해요.",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "734aec870bfe959c9eaedc0e.mp3"
+    },
+    {
       "key": "ko-KR:음…오늘 삼십일 일이에요. 수요일이에요.",
       "text": "음…오늘 삼십일 일이에요. 수요일이에요.",
       "lang": "ko-KR",
@@ -25353,6 +25963,16 @@
         "b1-6"
       ],
       "file": "743f01b62469c5be3ccdeda3.mp3"
+    },
+    {
+      "key": "ko-KR:그러면 지하철 역 근처에 우체국이 있어요.",
+      "text": "그러면 지하철 역 근처에 우체국이 있어요.",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "f28b60912f872fb097378724.mp3"
     },
     {
       "key": "ko-KR:길이 막히지 않으면 사십 분 정도 걸려요.",
@@ -26235,6 +26855,16 @@
       "file": "cf253fd8ebdc3b1d1c872da7.mp3"
     },
     {
+      "key": "ko-KR:우체국 없어요. 그렇지만 편의점 앞에 우체통 있어요. 편지 보내요?",
+      "text": "우체국 없어요. 그렇지만 편의점 앞에 우체통 있어요. 편지 보내요?",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "735896a61e4a2d092f761f62.mp3"
+    },
+    {
       "key": "ko-KR:세수하다 / 이를 닦다 → 세수하고 이를 닦습니다. / 이를 닦고 세수합니다.",
       "text": "세수하다 / 이를 닦다 → 세수하고 이를 닦습니다. / 이를 닦고 세수합니다.",
       "lang": "ko-KR",
@@ -26273,6 +26903,16 @@
         "b1-13"
       ],
       "file": "2ab8b1bf057860edd2c34eea.mp3"
+    },
+    {
+      "key": "ko-KR:단어를 많이 외우고 연습을 많이 하기 때문이에요. 민준 씨는 날마다 중국어를 공부해요?",
+      "text": "단어를 많이 외우고 연습을 많이 하기 때문이에요. 민준 씨는 날마다 중국어를 공부해요?",
+      "lang": "ko-KR",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "33345e24125042179b8abdf1.mp3"
     },
     {
       "key": "ko-KR:아니요. 열 명만 있습니다. 미국 사람 세 명하고 중국 사람 다섯 명, 그리고 한국 사람 두 명 있습니다.",
@@ -26460,6 +27100,16 @@
         "b1-21"
       ],
       "file": "94f50a0da4f86ae5250ba543.mp3"
+    },
+    {
+      "key": "zh-TW:信",
+      "text": "信",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "0008bc5e3d15d4bb7a9206f9.mp3"
     },
     {
       "key": "zh-TW:個",
@@ -27596,6 +28246,17 @@
       "file": "5085dcf446fde8bcc15c8180.mp3"
     },
     {
+      "key": "zh-TW:上週",
+      "text": "上週",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-34"
+      ],
+      "file": "964d10947e8de63f47b3189d.mp3"
+    },
+    {
       "key": "zh-TW:上面",
       "text": "上面",
       "lang": "zh-TW",
@@ -27659,6 +28320,17 @@
       "file": "3522301e14bb06bb5c8caef8.mp3"
     },
     {
+      "key": "zh-TW:下週",
+      "text": "下週",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-34"
+      ],
+      "file": "afe79420890bf18c8ad8e987.mp3"
+    },
+    {
       "key": "zh-TW:下雨",
       "text": "下雨",
       "lang": "zh-TW",
@@ -27707,6 +28379,16 @@
         "b1-32"
       ],
       "file": "c3826d8e79f0092df95bfc46.mp3"
+    },
+    {
+      "key": "zh-TW:不同",
+      "text": "不同",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "30c0ea9c1f4e96f25834ec9a.mp3"
     },
     {
       "key": "zh-TW:不壞",
@@ -27964,6 +28646,17 @@
       "file": "2b273cf566a0c031a9c02f44.mp3"
     },
     {
+      "key": "zh-TW:今年",
+      "text": "今年",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-34"
+      ],
+      "file": "ac6eb0362daa718268a5eff7.mp3"
+    },
+    {
       "key": "zh-TW:付錢",
       "text": "付錢",
       "lang": "zh-TW",
@@ -28057,6 +28750,26 @@
       "file": "d9ee559518195238ef0dfac6.mp3"
     },
     {
+      "key": "zh-TW:信封",
+      "text": "信封",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "6f9730416248ea3480244815.mp3"
+    },
+    {
+      "key": "zh-TW:個性",
+      "text": "個性",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "e00450682b809a5b409eb625.mp3"
+    },
+    {
       "key": "zh-TW:停車",
       "text": "停車",
       "lang": "zh-TW",
@@ -28065,6 +28778,16 @@
         "b1-7"
       ],
       "file": "ed43f936c4e9527ba394a84c.mp3"
+    },
+    {
+      "key": "zh-TW:偶爾",
+      "text": "偶爾",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "0be516c8f1dec47a2ded1c03.mp3"
     },
     {
       "key": "zh-TW:傍晚",
@@ -28304,6 +29027,16 @@
       "file": "d855d6c7162d373e57433d07.mp3"
     },
     {
+      "key": "zh-TW:剛剛",
+      "text": "剛剛",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "61a27b77f4feac768baf332d.mp3"
+    },
+    {
       "key": "zh-TW:剪刀",
       "text": "剪刀",
       "lang": "zh-TW",
@@ -28323,6 +29056,16 @@
         "b1-29"
       ],
       "file": "8d914d4260bcbd6df32f479d.mp3"
+    },
+    {
+      "key": "zh-TW:包裹",
+      "text": "包裹",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "b1428c5add9254b8780ae08d.mp3"
     },
     {
       "key": "zh-TW:化妝",
@@ -28425,6 +29168,17 @@
       "file": "d2955763afca13f70eff8ee2.mp3"
     },
     {
+      "key": "zh-TW:去年",
+      "text": "去年",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-34"
+      ],
+      "file": "ba0539240093cf010f2da429.mp3"
+    },
+    {
       "key": "zh-TW:可樂",
       "text": "可樂",
       "lang": "zh-TW",
@@ -28507,6 +29261,16 @@
       "file": "36f73a61293782f69dad4f2d.mp3"
     },
     {
+      "key": "zh-TW:告白",
+      "text": "告白",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "35bb5f71cad3ab2891565a8e.mp3"
+    },
+    {
       "key": "zh-TW:咖啡",
       "text": "咖啡",
       "lang": "zh-TW",
@@ -28561,6 +29325,16 @@
       "file": "2755f74a16deba90fd30bcf3.mp3"
     },
     {
+      "key": "zh-TW:喜帖",
+      "text": "喜帖",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "3c62d13d619ff1c55035f657.mp3"
+    },
+    {
       "key": "zh-TW:喜歡",
       "text": "喜歡",
       "lang": "zh-TW",
@@ -28599,6 +29373,16 @@
         "b1-7"
       ],
       "file": "96b82d9788be565819a79d4b.mp3"
+    },
+    {
+      "key": "zh-TW:單字",
+      "text": "單字",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "d2864db21ca1b7fbfd3194a9.mp3"
     },
     {
       "key": "zh-TW:四十",
@@ -28670,6 +29454,17 @@
         "l2-5"
       ],
       "file": "d5ec427c62f36fb755d3c2f8.mp3"
+    },
+    {
+      "key": "zh-TW:國家",
+      "text": "國家",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-4",
+        "b1-34"
+      ],
+      "file": "7f2da50c4afe71c14427f65e.mp3"
     },
     {
       "key": "zh-TW:土地",
@@ -28811,6 +29606,16 @@
         "b1-2"
       ],
       "file": "5c2a988059ccdad62e76cfd9.mp3"
+    },
+    {
+      "key": "zh-TW:夜晚",
+      "text": "夜晚",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "e270f30d86eed311f117c53c.mp3"
     },
     {
       "key": "zh-TW:大學",
@@ -28998,6 +29803,16 @@
       "file": "8687bc2fb33492181db42ecb.mp3"
     },
     {
+      "key": "zh-TW:宅配",
+      "text": "宅配",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "687f6f7c1dc461af6ad5b86d.mp3"
+    },
+    {
       "key": "zh-TW:守護",
       "text": "守護",
       "lang": "zh-TW",
@@ -29039,6 +29854,16 @@
       "file": "31930a690198c9976ff3664e.mp3"
     },
     {
+      "key": "zh-TW:家人",
+      "text": "家人",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "68263f7f480a4553d734bad3.mp3"
+    },
+    {
       "key": "zh-TW:容易",
       "text": "容易",
       "lang": "zh-TW",
@@ -29047,6 +29872,17 @@
         "b1-24"
       ],
       "file": "c9c622aa2d6aede57d0062f5.mp3"
+    },
+    {
+      "key": "zh-TW:寄送",
+      "text": "寄送",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-26",
+        "b1-35"
+      ],
+      "file": "67d9ea27ac1fe2b0917b8cc5.mp3"
     },
     {
       "key": "zh-TW:小學",
@@ -29223,16 +30059,6 @@
       "file": "4bde8ab0b1def0a8e30bec68.mp3"
     },
     {
-      "key": "zh-TW:心情",
-      "text": "心情",
-      "lang": "zh-TW",
-      "priority": 1,
-      "lessons": [
-        "b1-22"
-      ],
-      "file": "7dd9f2e6545c3a9bcf505919.mp3"
-    },
-    {
       "key": "zh-TW:必定",
       "text": "必定",
       "lang": "zh-TW",
@@ -29264,6 +30090,16 @@
       "file": "da88603a2681543b8bb528b8.mp3"
     },
     {
+      "key": "zh-TW:感謝",
+      "text": "感謝",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "50d95f45d9c12c2a83795b70.mp3"
+    },
+    {
       "key": "zh-TW:慢跑",
       "text": "慢跑",
       "lang": "zh-TW",
@@ -29272,6 +30108,16 @@
         "l2-6"
       ],
       "file": "e078e9ef89464894ac51a692.mp3"
+    },
+    {
+      "key": "zh-TW:戒指",
+      "text": "戒指",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "0fb5ed46f8d19024149761da.mp3"
     },
     {
       "key": "zh-TW:截止",
@@ -29517,6 +30363,26 @@
       "file": "9f8ce751cf1c6e89d1674c0b.mp3"
     },
     {
+      "key": "zh-TW:教導",
+      "text": "教導",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "c2e8f28d58435a1346cdc7fc.mp3"
+    },
+    {
+      "key": "zh-TW:文化",
+      "text": "文化",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "2596a1395f3f862859def06e.mp3"
+    },
+    {
       "key": "zh-TW:文章",
       "text": "文章",
       "lang": "zh-TW",
@@ -29568,6 +30434,18 @@
       "file": "9381cba449ff45ad9ca93fb4.mp3"
     },
     {
+      "key": "zh-TW:早上",
+      "text": "早上",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-19",
+        "b1-34"
+      ],
+      "file": "d2a23a0154a4070d5a4b9e8f.mp3"
+    },
+    {
       "key": "zh-TW:早餐",
       "text": "早餐",
       "lang": "zh-TW",
@@ -29588,6 +30466,17 @@
         "b1-20"
       ],
       "file": "1b5acc84a3496e4ea9c85f65.mp3"
+    },
+    {
+      "key": "zh-TW:明年",
+      "text": "明年",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-11",
+        "b1-34"
+      ],
+      "file": "11e743a0311d89fbf709b2ba.mp3"
     },
     {
       "key": "zh-TW:昨天",
@@ -29776,6 +30665,27 @@
         "l2-5"
       ],
       "file": "266655a246bb62ca93b60420.mp3"
+    },
+    {
+      "key": "zh-TW:每天",
+      "text": "每天",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-24",
+        "b1-34"
+      ],
+      "file": "5ce67e0bf4850530be322678.mp3"
+    },
+    {
+      "key": "zh-TW:每晚",
+      "text": "每晚",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "b367deb646ea91cc923fdbcc.mp3"
     },
     {
       "key": "zh-TW:毛巾",
@@ -30237,6 +31147,16 @@
       "file": "f47def250df9832f47cbc879.mp3"
     },
     {
+      "key": "zh-TW:皮鞋",
+      "text": "皮鞋",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "6062b86d68e2f32e9b6ec617.mp3"
+    },
+    {
       "key": "zh-TW:直接",
       "text": "直接",
       "lang": "zh-TW",
@@ -30328,6 +31248,26 @@
       "file": "a54d01d601140bbb5093de04.mp3"
     },
     {
+      "key": "zh-TW:禮物",
+      "text": "禮物",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "69ebc8efc5073903621df857.mp3"
+    },
+    {
+      "key": "zh-TW:空運",
+      "text": "空運",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "90802daa153f6146e7a2155c.mp3"
+    },
+    {
       "key": "zh-TW:穿褲",
       "text": "穿褲",
       "lang": "zh-TW",
@@ -30366,6 +31306,16 @@
         "b1-28"
       ],
       "file": "285bdb562783611c5a48fa58.mp3"
+    },
+    {
+      "key": "zh-TW:箱子",
+      "text": "箱子",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "861948bc84bdc070136ce10e.mp3"
     },
     {
       "key": "zh-TW:簡單",
@@ -30419,6 +31369,16 @@
       "file": "af7775f1adcc53eeeb99a7a4.mp3"
     },
     {
+      "key": "zh-TW:紅蔘",
+      "text": "紅蔘",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "093af71f3eeb0b8c460da6ce.mp3"
+    },
+    {
       "key": "zh-TW:結婚",
       "text": "結婚",
       "lang": "zh-TW",
@@ -30437,6 +31397,16 @@
         "b1-19"
       ],
       "file": "3ecc5b19a50f82a4f342f168.mp3"
+    },
+    {
+      "key": "zh-TW:經常",
+      "text": "經常",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "d6149e0c693e1b4b4ce6c500.mp3"
     },
     {
       "key": "zh-TW:綜藝",
@@ -30470,6 +31440,16 @@
       "file": "571559892865f332b5a8ac26.mp3"
     },
     {
+      "key": "zh-TW:練習",
+      "text": "練習",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "dd933d6adeb613b726d73683.mp3"
+    },
+    {
       "key": "zh-TW:老師",
       "text": "老師",
       "lang": "zh-TW",
@@ -30479,16 +31459,6 @@
         "b1-2"
       ],
       "file": "43ff37c2e4a0c9437723c79e.mp3"
-    },
-    {
-      "key": "zh-TW:考試",
-      "text": "考試",
-      "lang": "zh-TW",
-      "priority": 1,
-      "lessons": [
-        "b1-20"
-      ],
-      "file": "b64235f8e23c4f3c9a46662b.mp3"
     },
     {
       "key": "zh-TW:聰明",
@@ -30509,6 +31479,16 @@
         "b1-17"
       ],
       "file": "41e31b5232c4378dbbc2c8f8.mp3"
+    },
+    {
+      "key": "zh-TW:背誦",
+      "text": "背誦",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "260fafa29019ce66427a2f9c.mp3"
     },
     {
       "key": "zh-TW:胸口",
@@ -30559,6 +31539,16 @@
         "b1-32"
       ],
       "file": "6d6a8869d004608d9d812539.mp3"
+    },
+    {
+      "key": "zh-TW:船運",
+      "text": "船運",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "d4473685073c153a6bf30ca8.mp3"
     },
     {
       "key": "zh-TW:英語",
@@ -30679,16 +31669,6 @@
         "l2-6"
       ],
       "file": "e59d0ef2699f4461df493a42.mp3"
-    },
-    {
-      "key": "zh-TW:設計",
-      "text": "設計",
-      "lang": "zh-TW",
-      "priority": 1,
-      "lessons": [
-        "b1-31"
-      ],
-      "file": "b7054d2c8f8406a0cd5e8791.mp3"
     },
     {
       "key": "zh-TW:說話",
@@ -30865,6 +31845,16 @@
       "file": "598c1822f45c01210873c87c.mp3"
     },
     {
+      "key": "zh-TW:這週",
+      "text": "這週",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "b88d40e6b13ea4cba7968259.mp3"
+    },
+    {
       "key": "zh-TW:週末",
       "text": "週末",
       "lang": "zh-TW",
@@ -30938,6 +31928,47 @@
         "b1-17"
       ],
       "file": "8c5ec0443d927333ff7eabb3.mp3"
+    },
+    {
+      "key": "zh-TW:郵局",
+      "text": "郵局",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "512f810f8fff4a7a71ec6a71.mp3"
+    },
+    {
+      "key": "zh-TW:郵差",
+      "text": "郵差",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "c1656ed86b22ed0b94695c15.mp3"
+    },
+    {
+      "key": "zh-TW:郵票",
+      "text": "郵票",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-15",
+        "b1-35"
+      ],
+      "file": "9456879de3ed69904117b916.mp3"
+    },
+    {
+      "key": "zh-TW:郵筒",
+      "text": "郵筒",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "71d470414f81de52de9f997a.mp3"
     },
     {
       "key": "zh-TW:醫師",
@@ -31094,14 +32125,14 @@
       "file": "ce4b3dc29db14daa02b97094.mp3"
     },
     {
-      "key": "zh-TW:非常",
-      "text": "非常",
+      "key": "zh-TW:需要",
+      "text": "需要",
       "lang": "zh-TW",
       "priority": 1,
       "lessons": [
-        "b1-33"
+        "b1-35"
       ],
-      "file": "9fc4793f1e77fc5019a24f58.mp3"
+      "file": "cb329a4f30b5ab44e68ba323.mp3"
     },
     {
       "key": "zh-TW:鞋子",
@@ -31570,6 +32601,16 @@
       "file": "09508f9bd65a75ba6593e88c.mp3"
     },
     {
+      "key": "zh-TW:上個月",
+      "text": "上個月",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "cbf0d032c9ee3e8e5b72a808.mp3"
+    },
+    {
       "key": "zh-TW:上星期",
       "text": "上星期",
       "lang": "zh-TW",
@@ -31589,6 +32630,16 @@
         "b1-2"
       ],
       "file": "6359f01a3159bb78ba624b3d.mp3"
+    },
+    {
+      "key": "zh-TW:下個月",
+      "text": "下個月",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "6912f0c08f888c5d236348ef.mp3"
     },
     {
       "key": "zh-TW:下星期",
@@ -32488,16 +33539,6 @@
       "file": "09eb5628603578a142fc8065.mp3"
     },
     {
-      "key": "zh-TW:小說書",
-      "text": "小說書",
-      "lang": "zh-TW",
-      "priority": 1,
-      "lessons": [
-        "b1-5"
-      ],
-      "file": "e939d2cabb2062be7c282550.mp3"
-    },
-    {
       "key": "zh-TW:幼稚園",
       "text": "幼稚園",
       "lang": "zh-TW",
@@ -32884,6 +33925,16 @@
       "file": "b40be7c6e787c7150826454a.mp3"
     },
     {
+      "key": "zh-TW:每個人",
+      "text": "每個人",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "c1873acde2f5062baa44cd8f.mp3"
+    },
+    {
       "key": "zh-TW:汗蒸幕",
       "text": "汗蒸幕",
       "lang": "zh-TW",
@@ -33195,6 +34246,16 @@
       "file": "24eb40aefd4b9b20d1bfcf21.mp3"
     },
     {
+      "key": "zh-TW:等一下",
+      "text": "等一下",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "054019acc0e8d32224e5cf06.mp3"
+    },
+    {
       "key": "zh-TW:精華液",
       "text": "精華液",
       "lang": "zh-TW",
@@ -33213,6 +34274,26 @@
         "b1-12"
       ],
       "file": "9e21bbc6fe9d22de5922b723.mp3"
+    },
+    {
+      "key": "zh-TW:給敏俊",
+      "text": "給敏俊",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "f14df1eba9b089884c3ab716.mp3"
+    },
+    {
+      "key": "zh-TW:給朋友",
+      "text": "給朋友",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "83dc2cb2cabd6dcdec01b20d.mp3"
     },
     {
       "key": "zh-TW:網球場",
@@ -33510,6 +34591,16 @@
       "file": "0289eed19f62482835bab79c.mp3"
     },
     {
+      "key": "zh-TW:這個月",
+      "text": "這個月",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "601390b26c7e30f82df492ab.mp3"
+    },
+    {
       "key": "zh-TW:這星期",
       "text": "這星期",
       "lang": "zh-TW",
@@ -33548,6 +34639,16 @@
         "b1-18"
       ],
       "file": "79ca6c346b75b16b3452f63d.mp3"
+    },
+    {
+      "key": "zh-TW:運動鞋",
+      "text": "運動鞋",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "78e547c566e169c8d894db3c.mp3"
     },
     {
       "key": "zh-TW:那個人",
@@ -33650,6 +34751,16 @@
       "file": "27d8a2a6848dfa0a6f1587a5.mp3"
     },
     {
+      "key": "zh-TW:零用錢",
+      "text": "零用錢",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "dc29eddeb7ee83e31cb84fa9.mp3"
+    },
+    {
       "key": "zh-TW:高粱酒",
       "text": "高粱酒",
       "lang": "zh-TW",
@@ -33718,6 +34829,26 @@
         "b1-10"
       ],
       "file": "fa06e1039430a3cb352de806.mp3"
+    },
+    {
+      "key": "zh-TW:不久之前",
+      "text": "不久之前",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "82a51aa6c3922deebdde4b9d.mp3"
+    },
+    {
+      "key": "zh-TW:不久之後",
+      "text": "不久之後",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "c34ae434051ef62da202661c.mp3"
     },
     {
       "key": "zh-TW:不夠漂亮",
@@ -33930,16 +35061,6 @@
       "file": "94e545975397b1af34916021.mp3"
     },
     {
-      "key": "zh-TW:初次見面",
-      "text": "初次見面",
-      "lang": "zh-TW",
-      "priority": 1,
-      "lessons": [
-        "b1-1"
-      ],
-      "file": "948c18533cef44dc19662dee.mp3"
-    },
-    {
       "key": "zh-TW:刮鬍刀片",
       "text": "刮鬍刀片",
       "lang": "zh-TW",
@@ -33980,6 +35101,16 @@
       "file": "7d031af714fc18993dc9ed24.mp3"
     },
     {
+      "key": "zh-TW:去的時候",
+      "text": "去的時候",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "ee69cf189a82099f488646ad.mp3"
+    },
+    {
       "key": "zh-TW:參觀、逛",
       "text": "參觀、逛",
       "lang": "zh-TW",
@@ -34018,6 +35149,16 @@
         "b1-23"
       ],
       "file": "821211dcac8ed532dc1a7bab.mp3"
+    },
+    {
+      "key": "zh-TW:吃的時候",
+      "text": "吃的時候",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "00d0ff338415405bd5a8016a.mp3"
     },
     {
       "key": "zh-TW:咖啡嗎？",
@@ -34240,6 +35381,16 @@
       "file": "50ccb92295a83cf4ff06eb69.mp3"
     },
     {
+      "key": "zh-TW:掛號郵件",
+      "text": "掛號郵件",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "a6dfd605ada9fe8cbafc9b52.mp3"
+    },
+    {
       "key": "zh-TW:搭公車去",
       "text": "搭公車去",
       "lang": "zh-TW",
@@ -34311,6 +35462,16 @@
       "file": "0e6852021152dff60c27a4bd.mp3"
     },
     {
+      "key": "zh-TW:普通郵件",
+      "text": "普通郵件",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "e1a026677febb01036c5f123.mp3"
+    },
+    {
       "key": "zh-TW:書和包包",
       "text": "書和包包",
       "lang": "zh-TW",
@@ -34319,6 +35480,26 @@
         "b1-12"
       ],
       "file": "1dc936dbae97eb71eb5063d3.mp3"
+    },
+    {
+      "key": "zh-TW:每個國家",
+      "text": "每個國家",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "62cdffc99ddb03f7a89d3be4.mp3"
+    },
+    {
+      "key": "zh-TW:每天早上",
+      "text": "每天早上",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "05b520e6d730da500a39ab63.mp3"
     },
     {
       "key": "zh-TW:濃縮咖啡",
@@ -34476,6 +35657,16 @@
       "file": "699096c3a379976c4967cdf0.mp3"
     },
     {
+      "key": "zh-TW:穿的時候",
+      "text": "穿的時候",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "23d178b0081ea2469e6d8201.mp3"
+    },
+    {
       "key": "zh-TW:紅茶拿鐵",
       "text": "紅茶拿鐵",
       "lang": "zh-TW",
@@ -34624,6 +35815,16 @@
         "b1-23"
       ],
       "file": "fdb49b24f198c7dd996fee63.mp3"
+    },
+    {
+      "key": "zh-TW:讀的時候",
+      "text": "讀的時候",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "ac505c9f83fa74714133eef6.mp3"
     },
     {
       "key": "zh-TW:起司蛋糕",
@@ -35569,6 +36770,16 @@
       "file": "56357b5c6b2c8bdc31f2b2b6.mp3"
     },
     {
+      "key": "zh-TW:讀書的時候",
+      "text": "讀書的時候",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "4a92d2cd788d16409ebac405.mp3"
+    },
+    {
       "key": "zh-TW:起來／起床",
       "text": "起來／起床",
       "lang": "zh-TW",
@@ -36121,6 +37332,16 @@
       "file": "6064279c2633d1221b675236.mp3"
     },
     {
+      "key": "zh-TW:是嗎？謝謝。",
+      "text": "是嗎？謝謝。",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "25f8e4a0c9c53ea1dfbf0506.mp3"
+    },
+    {
       "key": "zh-TW:是韓國人嗎？",
       "text": "是韓國人嗎？",
       "lang": "zh-TW",
@@ -36259,6 +37480,16 @@
         "b1-10"
       ],
       "file": "45710327860296193e3fa5c2.mp3"
+    },
+    {
+      "key": "zh-TW:給弟弟或妹妹",
+      "text": "給弟弟或妹妹",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "773b28f96e4205597eb35d30.mp3"
     },
     {
       "key": "zh-TW:老師不是男性",
@@ -36649,6 +37880,16 @@
         "b1-25"
       ],
       "file": "89435d53f8b01a3cbcd480ad.mp3"
+    },
+    {
+      "key": "zh-TW:不，我偶爾讀。",
+      "text": "不，我偶爾讀。",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "2d710a68fcde95e8ad10c503.mp3"
     },
     {
       "key": "zh-TW:不能生活／居住",
@@ -37229,6 +38470,16 @@
         "b1-23"
       ],
       "file": "1005f0f00b7ebdf74be86696.mp3"
+    },
+    {
+      "key": "zh-TW:給學弟妹或後輩",
+      "text": "給學弟妹或後輩",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "103d6a8c5003f5ba564b4001.mp3"
     },
     {
       "key": "zh-TW:給您（謙讓語）",
@@ -38202,6 +39453,16 @@
       "file": "559c6484f372da12bc14ff2c.mp3"
     },
     {
+      "key": "zh-TW:這附近有郵局嗎？",
+      "text": "這附近有郵局嗎？",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "c17fb24eb67ffcffbed47c0e.mp3"
+    },
+    {
       "key": "zh-TW:遠處那個（主格）",
       "text": "遠處那個（主格）",
       "lang": "zh-TW",
@@ -38750,6 +40011,36 @@
         "b1-31"
       ],
       "file": "a85b48c934083ced8937d784.mp3"
+    },
+    {
+      "key": "zh-TW:給哥哥（女性稱呼）",
+      "text": "給哥哥（女性稱呼）",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "d4b6932999fefff8f476f3bb.mp3"
+    },
+    {
+      "key": "zh-TW:給姊姊（女性稱呼）",
+      "text": "給姊姊（女性稱呼）",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "91c0ef4bd1cb11d24e60fb0f.mp3"
+    },
+    {
+      "key": "zh-TW:給姪子女或外甥子女",
+      "text": "給姪子女或外甥子女",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "52783cb63eedcf0d10faff87.mp3"
     },
     {
       "key": "zh-TW:請依實際位置回答。",
@@ -40219,6 +41510,16 @@
       "file": "ab40fd2771cfc4f059803500.mp3"
     },
     {
+      "key": "zh-TW:不，我打算寄包裹給家人。",
+      "text": "不，我打算寄包裹給家人。",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "0bd1635747d4a83b880f3089.mp3"
+    },
+    {
       "key": "zh-TW:不，我沒辦法讀泰國報紙。",
       "text": "不，我沒辦法讀泰國報紙。",
       "lang": "zh-TW",
@@ -40999,6 +42300,16 @@
       "file": "42ca1e012d9c428a78190438.mp3"
     },
     {
+      "key": "zh-TW:冠宇先生，你每天都讀韓文嗎？",
+      "text": "冠宇先生，你每天都讀韓文嗎？",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "baeb6b51d09f634c172b806b.mp3"
+    },
+    {
       "key": "zh-TW:吃了（먹다 → 먹 + 었）",
       "text": "吃了（먹다 → 먹 + 었）",
       "lang": "zh-TW",
@@ -41107,6 +42418,16 @@
         "b1-23"
       ],
       "file": "7fd4da5be01ced33ece772db.mp3"
+    },
+    {
+      "key": "zh-TW:是嗎？那你為什麼說得這麼好？",
+      "text": "是嗎？那你為什麼說得這麼好？",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "fa9cb0a5cce82549eff69c00.mp3"
     },
     {
       "key": "zh-TW:是的，那個人……（請填空）。",
@@ -41239,6 +42560,16 @@
       "file": "79e3db26e5ba1677d4db2a6c.mp3"
     },
     {
+      "key": "zh-TW:那麼，地鐵站附近有一間郵局。",
+      "text": "那麼，地鐵站附近有一間郵局。",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "948f896e82d8aad73da9c0fd.mp3"
+    },
+    {
       "key": "zh-TW:「地板」水？是在地板上的水嗎？",
       "text": "「地板」水？是在地板上的水嗎？",
       "lang": "zh-TW",
@@ -41257,6 +42588,16 @@
         "b1-3"
       ],
       "file": "8ff7c07711fe33e5ec2ccda4.mp3"
+    },
+    {
+      "key": "zh-TW:不，我只有在有時間的時候才讀。",
+      "text": "不，我只有在有時間的時候才讀。",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "c146fceba64f9fec1e4b179d.mp3"
     },
     {
       "key": "zh-TW:冠宇：正熙小姐，東大門在哪裡？",
@@ -42249,6 +43590,16 @@
       "file": "3c93c5f1072c2a785d708926.mp3"
     },
     {
+      "key": "zh-TW:沒有郵局，不過便利商店前面有郵筒。你要寄信嗎？",
+      "text": "沒有郵局，不過便利商店前面有郵筒。你要寄信嗎？",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-35"
+      ],
+      "file": "8a082ac52204a02872ab03f9.mp3"
+    },
+    {
       "key": "zh-TW:表示動作場所的助詞；中文通常翻譯為「在～做～」",
       "text": "表示動作場所的助詞；中文通常翻譯為「在～做～」",
       "lang": "zh-TW",
@@ -42317,6 +43668,16 @@
         "b1-8"
       ],
       "file": "e4d9e5a453536765d8197e78.mp3"
+    },
+    {
+      "key": "zh-TW:因為我背很多單字，也常常練習。敏俊先生每天都讀中文嗎？",
+      "text": "因為我背很多單字，也常常練習。敏俊先生每天都讀中文嗎？",
+      "lang": "zh-TW",
+      "priority": 1,
+      "lessons": [
+        "b1-34"
+      ],
+      "file": "f8c1c3a75822bf21af875f7d.mp3"
     },
     {
       "key": "zh-TW:連結語尾；-고 可表動作順序，也可表示同時具有兩種狀態。",
@@ -43737,14 +45098,6 @@
       "file": "6064db505d631c788005bfd4.mp3"
     },
     {
-      "key": "ko-KR:다시",
-      "text": "다시",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "71a690014ff9e4e0c62884ee.mp3"
-    },
-    {
       "key": "ko-KR:닦다",
       "text": "닦다",
       "lang": "ko-KR",
@@ -44223,14 +45576,6 @@
       "priority": 2,
       "lessons": [],
       "file": "3307ddbeb000ad583523f468.mp3"
-    },
-    {
-      "key": "ko-KR:먼저",
-      "text": "먼저",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "d99363699a4c2c84835b8a5b.mp3"
     },
     {
       "key": "ko-KR:멎는",
@@ -46409,14 +47754,6 @@
       "file": "1f55023af1fe4c87f00ce19b.mp3"
     },
     {
-      "key": "ko-KR:한만",
-      "text": "한만",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "e612b93c9f9ce3bea5b5102d.mp3"
-    },
-    {
       "key": "ko-KR:한복",
       "text": "한복",
       "lang": "ko-KR",
@@ -46439,14 +47776,6 @@
       "priority": 2,
       "lessons": [],
       "file": "298e267d04d023ea86b3ace5.mp3"
-    },
-    {
-      "key": "ko-KR:한이",
-      "text": "한이",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "feffebdbbec8cbf04321ac10.mp3"
     },
     {
       "key": "ko-KR:한입",
@@ -48103,6 +49432,14 @@
       "priority": 2,
       "lessons": [],
       "file": "17dd467b46961886140e4d9b.mp3"
+    },
+    {
+      "key": "ko-KR:냄새만",
+      "text": "냄새만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "aa9363c57a8f2f7d346e1e27.mp3"
     },
     {
       "key": "ko-KR:냄새와",
@@ -49873,14 +51210,6 @@
       "file": "d0ab8ba601f3d4b5c86f095c.mp3"
     },
     {
-      "key": "ko-KR:보려고",
-      "text": "보려고",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "b8bc30d6897a1a19ae79150c.mp3"
-    },
-    {
       "key": "ko-KR:보았다",
       "text": "보았다",
       "lang": "ko-KR",
@@ -50703,6 +52032,22 @@
       "priority": 2,
       "lessons": [],
       "file": "fcb118105928abde1bf37920.mp3"
+    },
+    {
+      "key": "ko-KR:성적만",
+      "text": "성적만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "ea3e01930f2b50c8d46fcc3f.mp3"
+    },
+    {
+      "key": "ko-KR:성적이",
+      "text": "성적이",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "e33abfbdd7230b8d60da9589.mp3"
     },
     {
       "key": "ko-KR:성함이",
@@ -52489,22 +53834,6 @@
       "file": "8cc542a1636eea524d914a5a.mp3"
     },
     {
-      "key": "ko-KR:올해가",
-      "text": "올해가",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "f08ac7df0dc23f598c860e88.mp3"
-    },
-    {
-      "key": "ko-KR:올해만",
-      "text": "올해만",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "009b2254edb9a9fcab23959a.mp3"
-    },
-    {
       "key": "ko-KR:옷을만",
       "text": "옷을만",
       "lang": "ko-KR",
@@ -53647,6 +54976,14 @@
       "priority": 2,
       "lessons": [],
       "file": "2654e385112fc05db83ea172.mp3"
+    },
+    {
+      "key": "ko-KR:전공만",
+      "text": "전공만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "4dfc8d479afe181be5ae2e6c.mp3"
     },
     {
       "key": "ko-KR:전령이",
@@ -54889,6 +56226,22 @@
       "file": "4e27255e8276c4996dca4ce0.mp3"
     },
     {
+      "key": "ko-KR:파티가",
+      "text": "파티가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "24027a151ebde56c040033c9.mp3"
+    },
+    {
+      "key": "ko-KR:파티만",
+      "text": "파티만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "3f20ea6ce6fd516576509ed2.mp3"
+    },
+    {
       "key": "ko-KR:팔월만",
       "text": "팔월만",
       "lang": "ko-KR",
@@ -55193,14 +56546,6 @@
       "file": "557dc26738184a93be4a3e16.mp3"
     },
     {
-      "key": "ko-KR:한국만",
-      "text": "한국만",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "0d51561bbc609bd2458391d7.mp3"
-    },
-    {
       "key": "ko-KR:한국을",
       "text": "한국을",
       "lang": "ko-KR",
@@ -55215,14 +56560,6 @@
       "priority": 2,
       "lessons": [],
       "file": "0dc59820ecbdb1178f1c03d4.mp3"
-    },
-    {
-      "key": "ko-KR:한국이",
-      "text": "한국이",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "0fb046c2da47bb709678b683.mp3"
     },
     {
       "key": "ko-KR:한국인",
@@ -55857,6 +57194,22 @@
       "file": "f0af1b407c3a87dbe0713e36.mp3"
     },
     {
+      "key": "ko-KR:경제학만",
+      "text": "경제학만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "38c7fcf9a85979bac0bffe1e.mp3"
+    },
+    {
+      "key": "ko-KR:경제학이",
+      "text": "경제학이",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "71cfb6b3f867e8b774e9ce99.mp3"
+    },
+    {
       "key": "ko-KR:계산대로",
       "text": "계산대로",
       "lang": "ko-KR",
@@ -55991,6 +57344,22 @@
       "priority": 2,
       "lessons": [],
       "file": "88be46a2606f77be47738492.mp3"
+    },
+    {
+      "key": "ko-KR:과장님만",
+      "text": "과장님만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "0eb00c8d46c84723f1de0a8a.mp3"
+    },
+    {
+      "key": "ko-KR:과장님이",
+      "text": "과장님이",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "310518b7895c84cdef7bd38d.mp3"
     },
     {
       "key": "ko-KR:곽진광만",
@@ -57889,6 +59258,22 @@
       "file": "f89e2a9e46e0d64085e5f39f.mp3"
     },
     {
+      "key": "ko-KR:법학과가",
+      "text": "법학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "25a678da4eb121a5b7c3f503.mp3"
+    },
+    {
+      "key": "ko-KR:법학과만",
+      "text": "법학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "f7a0acbbde3049f1d806dc70.mp3"
+    },
+    {
       "key": "ko-KR:베어물자",
       "text": "베어물자",
       "lang": "ko-KR",
@@ -58529,6 +59914,14 @@
       "file": "8cd08e6ffe06ff192f8a4f6f.mp3"
     },
     {
+      "key": "ko-KR:성적하고",
+      "text": "성적하고",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "a48aa7bcc07dd1bdb1625d74.mp3"
+    },
+    {
       "key": "ko-KR:세상에서",
       "text": "세상에서",
       "lang": "ko-KR",
@@ -58695,6 +60088,22 @@
       "priority": 2,
       "lessons": [],
       "file": "c6d5913c3c263336469a8fee.mp3"
+    },
+    {
+      "key": "ko-KR:수학과가",
+      "text": "수학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "a6878982ad49c090f74e1137.mp3"
+    },
+    {
+      "key": "ko-KR:수학과만",
+      "text": "수학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "1f0c1cfaad36e6d0f59e4d56.mp3"
     },
     {
       "key": "ko-KR:슈퍼마켓",
@@ -59911,6 +61320,22 @@
       "priority": 2,
       "lessons": [],
       "file": "b5448bc1e9d0899cd30c623c.mp3"
+    },
+    {
+      "key": "ko-KR:의학과가",
+      "text": "의학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "80fc48bba2ad1de0755fd2e2.mp3"
+    },
+    {
+      "key": "ko-KR:의학과만",
+      "text": "의학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "e40995b59041c0bbd37ff574.mp3"
     },
     {
       "key": "ko-KR:이것밖에",
@@ -61329,6 +62754,22 @@
       "file": "ef06e3e45363191b4297b9f7.mp3"
     },
     {
+      "key": "ko-KR:하와이가",
+      "text": "하와이가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "b359da8125174571ccb3d7bb.mp3"
+    },
+    {
+      "key": "ko-KR:하와이만",
+      "text": "하와이만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "a76ac99cfef86ac21026a16c.mp3"
+    },
+    {
       "key": "ko-KR:하지만만",
       "text": "하지만만",
       "lang": "ko-KR",
@@ -61399,14 +62840,6 @@
       "priority": 2,
       "lessons": [],
       "file": "12f0579356a6dd3096ced894.mp3"
-    },
-    {
-      "key": "ko-KR:한국하고",
-      "text": "한국하고",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "9eb4bc54ef31881405a8d9d6.mp3"
     },
     {
       "key": "ko-KR:한마디를",
@@ -61583,6 +63016,22 @@
       "priority": 2,
       "lessons": [],
       "file": "c229a15de25962f1bcd6870d.mp3"
+    },
+    {
+      "key": "ko-KR:화학과가",
+      "text": "화학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "6d67d171f59a4052b671ea6b.mp3"
+    },
+    {
+      "key": "ko-KR:화학과만",
+      "text": "화학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "5a48974ff83284db0f5bd4e2.mp3"
     },
     {
       "key": "ko-KR:확인해가",
@@ -61785,6 +63234,46 @@
       "file": "767a9dc73d036d5d516bbbe1.mp3"
     },
     {
+      "key": "ko-KR:경영학과가",
+      "text": "경영학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "b7742621c647457538dde3e7.mp3"
+    },
+    {
+      "key": "ko-KR:경영학과만",
+      "text": "경영학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "97f88b77f42c26ff4c9041fa.mp3"
+    },
+    {
+      "key": "ko-KR:경제학과가",
+      "text": "경제학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "5fb3b8b7c2c1917efc673be4.mp3"
+    },
+    {
+      "key": "ko-KR:경제학과만",
+      "text": "경제학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "8f61a862ff40cd16e5e6ba50.mp3"
+    },
+    {
+      "key": "ko-KR:경제학하고",
+      "text": "경제학하고",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "1e894340006b81197d342d21.mp3"
+    },
+    {
       "key": "ko-KR:계산하면서",
       "text": "계산하면서",
       "lang": "ko-KR",
@@ -61887,6 +63376,22 @@
       "priority": 2,
       "lessons": [],
       "file": "a1e6761b08897e5b9a14eb40.mp3"
+    },
+    {
+      "key": "ko-KR:교육학과가",
+      "text": "교육학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "282cca82bf3938789b058a1d.mp3"
+    },
+    {
+      "key": "ko-KR:교육학과만",
+      "text": "교육학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "3fdfe495c1b26348fd61c9eb.mp3"
     },
     {
       "key": "ko-KR:교통카드를",
@@ -62431,6 +63936,22 @@
       "priority": 2,
       "lessons": [],
       "file": "7e2735b3794bc74b97df1b8c.mp3"
+    },
+    {
+      "key": "ko-KR:물리학과가",
+      "text": "물리학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "becbd92329231c97443747c7.mp3"
+    },
+    {
+      "key": "ko-KR:물리학과만",
+      "text": "물리학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "9c01e010fd3ab5a6525a505d.mp3"
     },
     {
       "key": "ko-KR:미역국하고",
@@ -63625,6 +65146,22 @@
       "file": "902dfd944def2c511cd69162.mp3"
     },
     {
+      "key": "ko-KR:체육학과가",
+      "text": "체육학과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "d1b5d2985333aca560d76c45.mp3"
+    },
+    {
+      "key": "ko-KR:체육학과만",
+      "text": "체육학과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "f371bb3ee7e420193c496a85.mp3"
+    },
+    {
       "key": "ko-KR:체크아웃은",
       "text": "체크아웃은",
       "lang": "ko-KR",
@@ -64297,6 +65834,22 @@
       "file": "034b2b6e2db891816879ec81.mp3"
     },
     {
+      "key": "ko-KR:영어영문과가",
+      "text": "영어영문과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "c0ab0bf057fc61f3e597d6b3.mp3"
+    },
+    {
+      "key": "ko-KR:영어영문과만",
+      "text": "영어영문과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "17886577feccbbac887b44b6.mp3"
+    },
+    {
       "key": "ko-KR:오천이백원만",
       "text": "오천이백원만",
       "lang": "ko-KR",
@@ -64527,6 +66080,22 @@
       "priority": 2,
       "lessons": [],
       "file": "a80b9bfe7ae700fbd661a7da.mp3"
+    },
+    {
+      "key": "ko-KR:중어중문과가",
+      "text": "중어중문과가",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "b4de2b19519ed4ae0017cea0.mp3"
+    },
+    {
+      "key": "ko-KR:중어중문과만",
+      "text": "중어중문과만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "f40e0169971970362783408e.mp3"
     },
     {
       "key": "ko-KR:지하철역하고",
@@ -64783,6 +66352,22 @@
       "priority": 2,
       "lessons": [],
       "file": "7aa7e2f25ddc3546a38a9a40.mp3"
+    },
+    {
+      "key": "ko-KR:한국어능력시험만",
+      "text": "한국어능력시험만",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "5f395f149bc1d3064d08d660.mp3"
+    },
+    {
+      "key": "ko-KR:한국어능력시험이",
+      "text": "한국어능력시험이",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "134d3c4951cb0fc0b91de301.mp3"
     },
     {
       "key": "ko-KR:20분이 걸려요.",
@@ -65065,6 +66650,14 @@
       "file": "191a29f9909d813ebdcac013.mp3"
     },
     {
+      "key": "ko-KR:오늘 “번” 표현을 연습합니다.",
+      "text": "오늘 “번” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "07735a9d7fe0cd93760e8caa.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “병” 표현을 연습합니다.",
       "text": "오늘 “병” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -65295,14 +66888,6 @@
       "priority": 2,
       "lessons": [],
       "file": "1c9f9b57e024c0415927b0c5.mp3"
-    },
-    {
-      "key": "ko-KR:오늘 “전” 표현을 연습합니다.",
-      "text": "오늘 “전” 표현을 연습합니다.",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "c7b15f97b01434b7e55b2310.mp3"
     },
     {
       "key": "ko-KR:오늘 “조” 표현을 연습합니다.",
@@ -65601,14 +67186,6 @@
       "file": "d0050a80e3a97fb0ca5b5924.mp3"
     },
     {
-      "key": "ko-KR:오늘 “계속” 표현을 연습합니다.",
-      "text": "오늘 “계속” 표현을 연습합니다.",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "93c26af7fc7444a8f102145c.mp3"
-    },
-    {
       "key": "ko-KR:오늘 “고기” 표현을 연습합니다.",
       "text": "오늘 “고기” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -65887,6 +67464,14 @@
       "priority": 2,
       "lessons": [],
       "file": "5d4bc0808c946b0559f868a8.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “냄새” 표현을 연습합니다.",
+      "text": "오늘 “냄새” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "9c6175ddf31dc53adb381708.mp3"
     },
     {
       "key": "ko-KR:오늘 “노래” 표현을 연습합니다.",
@@ -66233,6 +67818,14 @@
       "file": "7fb8a15b2883c2c9c1b2bea4.mp3"
     },
     {
+      "key": "ko-KR:오늘 “먼저” 표현을 연습합니다.",
+      "text": "오늘 “먼저” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "1ac6f9b1844c08ceaa44357f.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “며칠” 표현을 연습합니다.",
       "text": "오늘 “며칠” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -66537,6 +68130,14 @@
       "file": "e496cfd969c9620997f0c016.mp3"
     },
     {
+      "key": "ko-KR:오늘 “뵙다” 표현을 연습합니다.",
+      "text": "오늘 “뵙다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "b7f77461829225a4228d71a2.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “북쪽” 표현을 연습합니다.",
       "text": "오늘 “북쪽” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -66815,6 +68416,14 @@
       "priority": 2,
       "lessons": [],
       "file": "7983866d61781e16530b6d06.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “성적” 표현을 연습합니다.",
+      "text": "오늘 “성적” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "438d6de8b3a6a829f5490327.mp3"
     },
     {
       "key": "ko-KR:오늘 “세일” 표현을 연습합니다.",
@@ -67969,6 +69578,14 @@
       "file": "0f11bfb9e67e66fa1efdf1e3.mp3"
     },
     {
+      "key": "ko-KR:오늘 “전공” 표현을 연습합니다.",
+      "text": "오늘 “전공” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "f5838294fe8ff1c8516d03ee.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “점심” 표현을 연습합니다.",
       "text": "오늘 “점심” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -68409,6 +70026,14 @@
       "file": "117088821f1ded452fdb6530.mp3"
     },
     {
+      "key": "ko-KR:오늘 “파티” 표현을 연습합니다.",
+      "text": "오늘 “파티” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "33b033910d7344700b2fad8a.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “팔월” 표현을 연습합니다.",
       "text": "오늘 “팔월” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -68753,6 +70378,14 @@
       "file": "83ca711fb4b6bfb24b32ca79.mp3"
     },
     {
+      "key": "ko-KR:오늘 “경제학” 표현을 연습합니다.",
+      "text": "오늘 “경제학” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "bdb246dc0f18200377cf574e.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “계산서” 표현을 연습합니다.",
       "text": "오늘 “계산서” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -68847,6 +70480,14 @@
       "priority": 2,
       "lessons": [],
       "file": "0f24aa297a309b768da5612c.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “과장님” 표현을 연습합니다.",
+      "text": "오늘 “과장님” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "f516c0a38ec0ded853d9277b.mp3"
     },
     {
       "key": "ko-KR:오늘 “과정에” 표현을 연습합니다.",
@@ -69073,14 +70714,6 @@
       "file": "a686440a0d09834403dcbd24.mp3"
     },
     {
-      "key": "ko-KR:오늘 “나중에” 표현을 연습합니다.",
-      "text": "오늘 “나중에” 표현을 연습합니다.",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "2b7f7a1ec4fec9a47ae0ac1e.mp3"
-    },
-    {
       "key": "ko-KR:오늘 “날짜를” 표현을 연습합니다.",
       "text": "오늘 “날짜를” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -69295,6 +70928,14 @@
       "priority": 2,
       "lessons": [],
       "file": "70b41dc2bb58cda4b2e18cbd.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “드시다” 표현을 연습합니다.",
+      "text": "오늘 “드시다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "4013e6bd8f8f805ab8b282aa.mp3"
     },
     {
       "key": "ko-KR:오늘 “디자인” 표현을 연습합니다.",
@@ -69793,6 +71434,14 @@
       "file": "747bfcc604d5d0f66377d524.mp3"
     },
     {
+      "key": "ko-KR:오늘 “법학과” 표현을 연습합니다.",
+      "text": "오늘 “법학과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "84af8166d0c3fe5bbc81886e.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “베이글” 표현을 연습합니다.",
       "text": "오늘 “베이글” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -69833,6 +71482,14 @@
       "file": "f7cdd40e97dbe3a372b61c07.mp3"
     },
     {
+      "key": "ko-KR:오늘 “보려고” 표현을 연습합니다.",
+      "text": "오늘 “보려고” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "8d03e25d5d224f9ff205c854.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “보세요” 표현을 연습합니다.",
       "text": "오늘 “보세요” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -69855,6 +71512,22 @@
       "priority": 2,
       "lessons": [],
       "file": "5bb0f99b95a3f1559ce380a5.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “봤어요” 표현을 연습합니다.",
+      "text": "오늘 “봤어요” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "24388e82d04146377a0d4edb.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “봤지만” 표현을 연습합니다.",
+      "text": "오늘 “봤지만” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "637bbef282d526cbc46acc0f.mp3"
     },
     {
       "key": "ko-KR:오늘 “북쪽은” 표현을 연습합니다.",
@@ -70087,6 +71760,14 @@
       "priority": 2,
       "lessons": [],
       "file": "ae94fb117dd32866f807f338.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “수학과” 표현을 연습합니다.",
+      "text": "오늘 “수학과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "75d8be63f58e875df15b4221.mp3"
     },
     {
       "key": "ko-KR:오늘 “쉬세요” 표현을 연습합니다.",
@@ -70417,14 +72098,6 @@
       "file": "799cf7eddd27be2053290c4f.mp3"
     },
     {
-      "key": "ko-KR:오늘 “열심히” 표현을 연습합니다.",
-      "text": "오늘 “열심히” 표현을 연습합니다.",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "063b4e70172deae58cc6c6ea.mp3"
-    },
-    {
       "key": "ko-KR:오늘 “영수증” 표현을 연습합니다.",
       "text": "오늘 “영수증” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -70697,6 +72370,14 @@
       "file": "4ad91256f343edda6452b986.mp3"
     },
     {
+      "key": "ko-KR:오늘 “의학과” 표현을 연습합니다.",
+      "text": "오늘 “의학과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "d7cf73f5bb49a995a1c25a68.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “이거는” 표현을 연습합니다.",
       "text": "오늘 “이거는” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -70889,6 +72570,14 @@
       "file": "afec2446c72857794a59a7be.mp3"
     },
     {
+      "key": "ko-KR:오늘 “작년에” 표현을 연습합니다.",
+      "text": "오늘 “작년에” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "949b009a666062725f6e98cf.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “잘하다” 표현을 연습합니다.",
       "text": "오늘 “잘하다” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -70967,6 +72656,14 @@
       "priority": 2,
       "lessons": [],
       "file": "d03e863181bb952e16ee9e39.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “전공이” 표현을 연습합니다.",
+      "text": "오늘 “전공이” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "e3230d6d1911799fcc2dc1a5.mp3"
     },
     {
       "key": "ko-KR:오늘 “전부터” 표현을 연습합니다.",
@@ -71449,6 +73146,14 @@
       "file": "609de09e91ebeb9068374a70.mp3"
     },
     {
+      "key": "ko-KR:오늘 “하와이” 표현을 연습합니다.",
+      "text": "오늘 “하와이” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "d6b5b0205e31a8fa73a65428.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “하지만” 표현을 연습합니다.",
       "text": "오늘 “하지만” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -71559,6 +73264,14 @@
       "priority": 2,
       "lessons": [],
       "file": "a945e2c0094e07c534f6811b.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “화학과” 표현을 연습합니다.",
+      "text": "오늘 “화학과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "9529443d0f6e459b4eea5fe7.mp3"
     },
     {
       "key": "ko-KR:오늘 “확인해” 표현을 연습합니다.",
@@ -71705,6 +73418,22 @@
       "file": "b9f56ce05d458ba7389e2eab.mp3"
     },
     {
+      "key": "ko-KR:오늘 “경영학과” 표현을 연습합니다.",
+      "text": "오늘 “경영학과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "3680ff18520ee454feab8d23.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “경제학과” 표현을 연습합니다.",
+      "text": "오늘 “경제학과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "ac40f03ff5d42348b84e0dc9.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “계좌번호” 표현을 연습합니다.",
       "text": "오늘 “계좌번호” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -71737,14 +73466,6 @@
       "file": "4f6e05ca27ed1621787a9b5c.mp3"
     },
     {
-      "key": "ko-KR:오늘 “공부하고” 표현을 연습합니다.",
-      "text": "오늘 “공부하고” 표현을 연습합니다.",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "0ff9ea707b1d242cfc150fe3.mp3"
-    },
-    {
       "key": "ko-KR:오늘 “공부하다” 표현을 연습합니다.",
       "text": "오늘 “공부하다” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -71775,6 +73496,14 @@
       "priority": 2,
       "lessons": [],
       "file": "6a116b55c99da4d4d9d31392.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “교육학과” 표현을 연습합니다.",
+      "text": "오늘 “교육학과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "9726cd23727f4835909d28c5.mp3"
     },
     {
       "key": "ko-KR:오늘 “교환하다” 표현을 연습합니다.",
@@ -72041,14 +73770,6 @@
       "file": "0c96237276a0fe9c0a313f58.mp3"
     },
     {
-      "key": "ko-KR:오늘 “디자인을” 표현을 연습합니다.",
-      "text": "오늘 “디자인을” 표현을 연습합니다.",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "f0b3331a02ec2ac257a70129.mp3"
-    },
-    {
       "key": "ko-KR:오늘 “똑같아요” 표현을 연습합니다.",
       "text": "오늘 “똑같아요” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -72201,12 +73922,12 @@
       "file": "93cd5291401c8c887bab8762.mp3"
     },
     {
-      "key": "ko-KR:오늘 “못했어요” 표현을 연습합니다.",
-      "text": "오늘 “못했어요” 표현을 연습합니다.",
+      "key": "ko-KR:오늘 “물리학과” 표현을 연습합니다.",
+      "text": "오늘 “물리학과” 표현을 연습합니다.",
       "lang": "ko-KR",
       "priority": 2,
       "lessons": [],
-      "file": "931efa7e37b8482800b21cdb.mp3"
+      "file": "5b4a881551208e61fc69ef1b.mp3"
     },
     {
       "key": "ko-KR:오늘 “미국에서” 표현을 연습합니다.",
@@ -73185,6 +74906,14 @@
       "file": "8465408de51ce8e19e8bf06e.mp3"
     },
     {
+      "key": "ko-KR:오늘 “체육학과” 표현을 연습합니다.",
+      "text": "오늘 “체육학과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "01ddb1334dbf9ffb963061b4.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “초등학교” 표현을 연습합니다.",
       "text": "오늘 “초등학교” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -73337,6 +75066,22 @@
       "file": "55417b8a393c1f337e18e04e.mp3"
     },
     {
+      "key": "ko-KR:오늘 “통과하다” 표현을 연습합니다.",
+      "text": "오늘 “통과하다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "0637402bfc744ea0ad977b29.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “통과하지” 표현을 연습합니다.",
+      "text": "오늘 “통과하지” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "7812e30b25e24b6273a37042.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “퇴근하기” 표현을 연습합니다.",
       "text": "오늘 “퇴근하기” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -73407,14 +75152,6 @@
       "priority": 2,
       "lessons": [],
       "file": "236373056f91f4d7c17cefb2.mp3"
-    },
-    {
-      "key": "ko-KR:오늘 “한국에서” 표현을 연습합니다.",
-      "text": "오늘 “한국에서” 표현을 연습합니다.",
-      "lang": "ko-KR",
-      "priority": 2,
-      "lessons": [],
-      "file": "042eb2056b5b56cd8c2222aa.mp3"
     },
     {
       "key": "ko-KR:오늘 “한잔하다” 표현을 연습합니다.",
@@ -73529,6 +75266,14 @@
       "file": "9b58f977ba3b2fcad16007f6.mp3"
     },
     {
+      "key": "ko-KR:오늘 “가겠습니다” 표현을 연습합니다.",
+      "text": "오늘 “가겠습니다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "e1b5c08269686aac50f8ccb4.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “걸어갑니다” 표현을 연습합니다.",
       "text": "오늘 “걸어갑니다” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -73543,6 +75288,14 @@
       "priority": 2,
       "lessons": [],
       "file": "df10135a1e210a3b558ea677.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “공부하세요” 표현을 연습합니다.",
+      "text": "오늘 “공부하세요” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "c029a3b33a20ffbf28f91a73.mp3"
     },
     {
       "key": "ko-KR:오늘 “공부할까요” 표현을 연습합니다.",
@@ -73575,6 +75328,14 @@
       "priority": 2,
       "lessons": [],
       "file": "399d38507da25df635891278.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “공부했어요” 표현을 연습합니다.",
+      "text": "오늘 “공부했어요” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "8368d24c91040b050c6d8d5b.mp3"
     },
     {
       "key": "ko-KR:오늘 “괜찮습니다” 표현을 연습합니다.",
@@ -73689,6 +75450,14 @@
       "file": "40c4956f85e1b050eb7cb638.mp3"
     },
     {
+      "key": "ko-KR:오늘 “맛있겠어요” 표현을 연습합니다.",
+      "text": "오늘 “맛있겠어요” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "171c336b397218890872cfa4.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “맛있습니다” 표현을 연습합니다.",
       "text": "오늘 “맛있습니다” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -73703,6 +75472,14 @@
       "priority": 2,
       "lessons": [],
       "file": "5000865cb7769b9416d342b3.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “먹겠습니다” 표현을 연습합니다.",
+      "text": "오늘 “먹겠습니다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "73983666ba8eaf10026cec04.mp3"
     },
     {
       "key": "ko-KR:오늘 “며칠이에요” 표현을 연습합니다.",
@@ -73727,6 +75504,14 @@
       "priority": 2,
       "lessons": [],
       "file": "24831de4d597e03113fe3487.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “뵙겠습니다” 표현을 연습합니다.",
+      "text": "오늘 “뵙겠습니다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "b0b9a442abf3df6f4cf1feb5.mp3"
     },
     {
       "key": "ko-KR:오늘 “부산입니다” 표현을 연습합니다.",
@@ -73809,6 +75594,14 @@
       "file": "aadc821a4167a2655ce429e3.mp3"
     },
     {
+      "key": "ko-KR:오늘 “아프겠어요” 표현을 연습합니다.",
+      "text": "오늘 “아프겠어요” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "619b68d9f1d88a0b77feb70b.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “안전벨트를” 표현을 연습합니다.",
       "text": "오늘 “안전벨트를” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -73889,12 +75682,28 @@
       "file": "497d401a486e8174bbef5ecb.mp3"
     },
     {
+      "key": "ko-KR:오늘 “영어영문과” 표현을 연습합니다.",
+      "text": "오늘 “영어영문과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "f5f939afe6f4610dc6ffce7d.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “예약했어요” 표현을 연습합니다.",
       "text": "오늘 “예약했어요” 표현을 연습합니다.",
       "lang": "ko-KR",
       "priority": 2,
       "lessons": [],
       "file": "befadbb92b5f51127e53a552.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “오겠습니다” 표현을 연습합니다.",
+      "text": "오늘 “오겠습니다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "d08beaaf27855e2b78fc9ec3.mp3"
     },
     {
       "key": "ko-KR:오늘 “오천이백원” 표현을 연습합니다.",
@@ -74137,6 +75946,14 @@
       "file": "78da8c791937e55517c6f953.mp3"
     },
     {
+      "key": "ko-KR:오늘 “좋겠습니다” 표현을 연습합니다.",
+      "text": "오늘 “좋겠습니다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "d5fa1fb705ca3bc8a2547d45.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “좋아합니까” 표현을 연습합니다.",
       "text": "오늘 “좋아합니까” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -74159,6 +75976,14 @@
       "priority": 2,
       "lessons": [],
       "file": "eb4bfcacd49857ff9ac85e3a.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “중어중문과” 표현을 연습합니다.",
+      "text": "오늘 “중어중문과” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "837db0ca5ba42f804fe8d5dc.mp3"
     },
     {
       "key": "ko-KR:오늘 “지민입니다” 표현을 연습합니다.",
@@ -74295,6 +76120,14 @@
       "priority": 2,
       "lessons": [],
       "file": "9201f0450e92ec7b985493e7.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “공부하겠어요” 표현을 연습합니다.",
+      "text": "오늘 “공부하겠어요” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "ade489c8563ecc887167fe42.mp3"
     },
     {
       "key": "ko-KR:오늘 “공부했습니다” 표현을 연습합니다.",
@@ -74497,6 +76330,22 @@
       "file": "be926566bec0b075ed005ee8.mp3"
     },
     {
+      "key": "ko-KR:오늘 “공부하겠습니다” 표현을 연습합니다.",
+      "text": "오늘 “공부하겠습니다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "17cb837735cd883b07cf36c7.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “다녀오겠습니다” 표현을 연습합니다.",
+      "text": "오늘 “다녀오겠습니다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "c1b0bf4a8d2c175b8e213e3e.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “만구천백오십사” 표현을 연습합니다.",
       "text": "오늘 “만구천백오십사” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -74537,6 +76386,22 @@
       "file": "0ddac05dfc5369b9383e3e8f.mp3"
     },
     {
+      "key": "ko-KR:오늘 “피곤하겠습니다” 표현을 연습합니다.",
+      "text": "오늘 “피곤하겠습니다” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "fd257059057477dbee7ec814.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “한국어능력시험” 표현을 연습합니다.",
+      "text": "오늘 “한국어능력시험” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "97e5d1154c6fff29bf07da68.mp3"
+    },
+    {
       "key": "ko-KR:오늘 “오만이천원입니다” 표현을 연습합니다.",
       "text": "오늘 “오만이천원입니다” 표현을 연습합니다.",
       "lang": "ko-KR",
@@ -74567,6 +76432,14 @@
       "priority": 2,
       "lessons": [],
       "file": "af90065709b667d97729583d.mp3"
+    },
+    {
+      "key": "ko-KR:오늘 “한국어능력시험을” 표현을 연습합니다.",
+      "text": "오늘 “한국어능력시험을” 표현을 연습합니다.",
+      "lang": "ko-KR",
+      "priority": 2,
+      "lessons": [],
+      "file": "db4583755695a5b22d7c8450.mp3"
     },
     {
       "key": "ko-KR:지하철로 101 빌딩에 가려면 얼마나 걸려요?",
@@ -74689,6 +76562,14 @@
       "file": "031f88f08283cde9580c9990.mp3"
     },
     {
+      "key": "zh-TW:次",
+      "text": "次",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "00f1d1c4ff92ba83a93533f5.mp3"
+    },
+    {
       "key": "zh-TW:洗",
       "text": "洗",
       "lang": "zh-TW",
@@ -74775,14 +76656,6 @@
       "priority": 2,
       "lessons": [],
       "file": "3a1d644d98ce3cabbb48eefc.mp3"
-    },
-    {
-      "key": "zh-TW:之後",
-      "text": "之後",
-      "lang": "zh-TW",
-      "priority": 2,
-      "lessons": [],
-      "file": "4968077bbcc141368a8dd322.mp3"
     },
     {
       "key": "zh-TW:九份",
@@ -75007,6 +76880,14 @@
       "priority": 2,
       "lessons": [],
       "file": "b09f45dbadee0a38ad0a9ce1.mp3"
+    },
+    {
+      "key": "zh-TW:學過",
+      "text": "學過",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "5b013b34d4591bab8e0cf754.mp3"
     },
     {
       "key": "zh-TW:寫嗎",
@@ -75551,6 +77432,14 @@
       "priority": 2,
       "lessons": [],
       "file": "bdb43ed63651caa97e30a874.mp3"
+    },
+    {
+      "key": "zh-TW:再一次",
+      "text": "再一次",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "c5a4b030ae123454872389d6.mp3"
     },
     {
       "key": "zh-TW:出來了",
@@ -76465,6 +78354,14 @@
       "file": "39abaa89eb94742aeec2c9cb.mp3"
     },
     {
+      "key": "zh-TW:考過了",
+      "text": "考過了",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "7929078c0b6b0a05a459a4d9.mp3"
+    },
+    {
       "key": "zh-TW:號碼也",
       "text": "號碼也",
       "lang": "zh-TW",
@@ -77039,6 +78936,14 @@
       "priority": 2,
       "lessons": [],
       "file": "06f4fb3970514993a5bcf45b.mp3"
+    },
+    {
+      "key": "zh-TW:打算應考",
+      "text": "打算應考",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "7aa361faf7bfbf6e80066727.mp3"
     },
     {
       "key": "zh-TW:打算留學",
@@ -77873,6 +79778,14 @@
       "file": "d99ced8e2564098989477537.mp3"
     },
     {
+      "key": "zh-TW:考過，但是",
+      "text": "考過，但是",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "aa3598a66d0d36d1f15a16d6.mp3"
+    },
+    {
       "key": "zh-TW:腳（主語）",
       "text": "腳（主語）",
       "lang": "zh-TW",
@@ -77943,6 +79856,14 @@
       "priority": 2,
       "lessons": [],
       "file": "9d21ae8793b2197f75379ad2.mp3"
+    },
+    {
+      "key": "zh-TW:請用功讀書",
+      "text": "請用功讀書",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "d6c4074b2d3d983f4ae969ec.mp3"
     },
     {
       "key": "zh-TW:請稍等一下",
@@ -78055,6 +79976,14 @@
       "priority": 2,
       "lessons": [],
       "file": "e85689c162d6129bb92e9b75.mp3"
+    },
+    {
+      "key": "zh-TW:主修（主格）",
+      "text": "主修（主格）",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "a7a8397e32a65426ce3b730e.mp3"
     },
     {
       "key": "zh-TW:乳液（主語）",
@@ -79281,6 +81210,14 @@
       "file": "5232f1071a6c7b1066080842.mp3"
     },
     {
+      "key": "zh-TW:經濟學（受詞）",
+      "text": "經濟學（受詞）",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "18e265c8fe68a0f3ea36306b.mp3"
+    },
+    {
       "key": "zh-TW:補習班（主格）",
       "text": "補習班（主格）",
       "lang": "zh-TW",
@@ -79295,6 +81232,14 @@
       "priority": 2,
       "lessons": [],
       "file": "a9db3c6bb864fe50ea202d09.mp3"
+    },
+    {
+      "key": "zh-TW:通過（接否定）",
+      "text": "通過（接否定）",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "d217404c7d4dbe2d92ebd5fc.mp3"
     },
     {
       "key": "zh-TW:郭振光（人名）",
@@ -79559,6 +81504,14 @@
       "priority": 2,
       "lessons": [],
       "file": "c7416c5428f2a9b9bb48d78e.mp3"
+    },
+    {
+      "key": "zh-TW:韓語能力測驗（受詞）",
+      "text": "韓語能力測驗（受詞）",
+      "lang": "zh-TW",
+      "priority": 2,
+      "lessons": [],
+      "file": "434db820366f7e758c057ef1.mp3"
     },
     {
       "key": "zh-TW:16號（讀作 십육일）",
